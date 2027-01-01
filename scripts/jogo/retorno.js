@@ -14,7 +14,7 @@ function mostrarEficacia(multiplicador) {
     el.textContent = texto
     const r = sprite.getBoundingClientRect()
     el.style.left = `${r.left + r.width / 2}px`
-    el.style.top = `${r.top + r.height / 4}px`
+    el.style.top = `${r.top + 8}px`
     document.body.appendChild(el)
     setTimeout(() => el.remove(), 900)
 }
