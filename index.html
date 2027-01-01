@@ -492,18 +492,7 @@
         <span>Escolha seu inicial!</span>
 
         <div class="starter-list">
-
-            <div data-pkmn="litten" onClick="document.getElementById('starter-menu').style.pointerEvents = 'none'; item.charcoal.got++; givePkmn(pkmn.litten,10); voidAnimation('starter-menu','tooltipBoxAppear 0.2s 1 reverse'); setTimeout(() => { document.getElementById('starter-menu').style.display = 'none' }, 150); ">
-                <img src="img/pkmn/sprite/litten.png">Litten<br>Tipo Fire
-            </div>
-
-            <div data-pkmn="turtwig" onClick="document.getElementById('starter-menu').style.pointerEvents = 'none'; item.miracleSeed.got++; givePkmn(pkmn.turtwig,10); voidAnimation('starter-menu','tooltipBoxAppear 0.2s 1 reverse'); setTimeout(() => { document.getElementById('starter-menu').style.display = 'none' }, 150); ">
-                <img src="img/pkmn/sprite/turtwig.png">Turtwig<br>Tipo Grass
-            </div>
-
-            <div data-pkmn="froakie" onClick="document.getElementById('starter-menu').style.pointerEvents = 'none'; item.mysticWater.got++; givePkmn(pkmn.froakie,10); voidAnimation('starter-menu','tooltipBoxAppear 0.2s 1 reverse'); setTimeout(() => { document.getElementById('starter-menu').style.display = 'none' }, 150); ">
-                <img src="img/pkmn/sprite/froakie.png">Froakie<br>Tipo Water
-            </div>
+            <div id="starter-opcoes"></div>
 
         <span style="color: white; background: transparent; padding: 0 2rem;">Dica: toque e segure (ou clique com o botão direito) na maioria das coisas para ver mais informações</span>
 
@@ -1739,6 +1728,7 @@ Guia do jogo
 <script src="scripts/nav.js"></script>
 <script src="scripts/shiny.js"></script>
 <script src="scripts/natures.js"></script>
+<script src="scripts/jogo/iniciais.js"></script>
 <script src="scripts/jogo/progressao.js"></script>
 <script src="scripts/jogo/eventos.js"></script>
 <script src="scripts/jogo/metas.js"></script>

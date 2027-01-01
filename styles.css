@@ -7378,3 +7378,12 @@ transform: translateY(-1rem);
 .aparicao button { font: inherit; border: 0; border-radius: .4rem; padding: .4rem .7rem; cursor: pointer; background: #b58cff; color: #1d1530; }
 .aparicao button:disabled { opacity: .5; cursor: default; }
 .lenda-regiao { text-align: center; font-style: italic; padding: 0 .8rem; color: var(--light2); background: var(--dark2); border-radius: .5rem; padding: .6rem; }
+/* escolha do inicial: 27 opções em três colunas */
+#starter-menu { flex-direction: column; justify-content: flex-start; padding: 1rem 0; box-sizing: border-box; }
+.starter-list { width: 94%; flex-shrink: 0; gap: 1rem; }
+.starter-list #starter-opcoes { display: block; width: 100%; max-width: 30rem; background: transparent; border: 0; outline: 0; box-shadow: none; padding: 0; }
+#starter-opcoes:hover, #starter-opcoes:active { scale: 1; }
+#starter-opcoes h3 { color: var(--light2); margin: .8rem 0 .4rem; text-align: center; }
+#starter-opcoes section { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; }
+.starter-list #starter-opcoes section div { min-width: 0; width: auto; cursor: pointer; font-size: .9rem; }
+.starter-list #starter-opcoes section img { width: 4rem; height: 4rem; object-fit: contain; image-rendering: pixelated; }
