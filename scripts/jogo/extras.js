@@ -175,7 +175,7 @@ function wonderTrade() {
 
         // --- NOVO: Registra o "período" exato em que esta oferta foi criada ---
         const dozeHoras = 43200000;
-        saved.wonderTradeOfferPeriod = Math.floor(Date.now() / dozeHoras);
+        saved.wonderTradeOfferPeriod = Math.floor(Date.now() / 43200000);
         
         saveGame();
     }

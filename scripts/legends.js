@@ -2387,7 +2387,7 @@ function _confirmLegendUnlock(legendId) {
     if (success) {
         if (_legendsCurrentRegion) openLegendsRegion(_legendsCurrentRegion);
         else openLegendsMenu();
-        _showLegendToast(pkmnName + " unlocked for 72 hours!", "success");
+        _showLegendToast(pkmnName + " liberado por 72 horas!", "success");
     } else {
         _showLegendToast("Não foi possível desbloquear. Confira suas Black Apricorns.", "error");
     }
