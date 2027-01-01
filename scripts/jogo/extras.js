@@ -156,11 +156,14 @@ function wonderTrade() {
     // o que chega é sempre um Pokémon que o jogador ainda não tem (enquanto existir algum)
     if (!systemOffer || !pkmn[systemOffer] || pkmn[systemOffer].caught > 0) {
         const podeVir = i => i !== playerOffer && !pkmn[i].hidden && pkmn[i].tagObtainedIn !== "unobtainable"
-            && !["SS", "SSS"].includes(returnPkmnDivision(pkmn[i])) && !MYTHICAL_IDS.includes(i) && !/^mega[A-Z]|Gmax$/.test(i);
+            && !MYTHICAL_IDS.includes(i) && !/^mega[A-Z]|^ultra[A-Z]|Gmax$|Primal$|Stellar$/.test(i);
         const todos = Object.keys(pkmn).filter(podeVir);
         const novos = todos.filter(i => !(pkmn[i].caught > 0));
         systemOffer = arrayPick(novos.length ? novos : todos) || "magikarp";
     }
+
+    // divisões SS e SSS podem vir, mas nunca Shiny
+    if (["SS", "SSS"].includes(returnPkmnDivision(pkmn[systemOffer]))) chosenShiny = false;
 
     saved.wonderTradeOffered = true;
     saved.wonderTradePlayerPkmn = playerOffer;
