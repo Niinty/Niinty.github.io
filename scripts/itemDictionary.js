@@ -993,7 +993,7 @@ item.pokeflute = {
 item.oldGateau = {
     type: "key",
     event: `halloween`,
-    info: function() {return `Item sazonal, dropado aleatoriamente ao derrotar Pokémon selvagens. Expira em ${season[saved.currentSeason].end.month}/${season[saved.currentSeason].end.day}`},
+    info: function() {return `Item sazonal, dropado aleatoriamente ao derrotar Pokémon selvagens. ${season[saved.currentSeason] ? `Expira em ${season[saved.currentSeason].end.month}/${season[saved.currentSeason].end.day}` : `Só aparece durante a temporada`}`},
 }
 
 

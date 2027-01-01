@@ -1453,7 +1453,7 @@ move.bodyPress = {
     moveset: [`normal`, `fighting`, `rock`],
     split: "physical",
     rarity: 3,
-    type: "normal",
+    type: "fighting",
     power: 90,
     info: function() {return `Power increases by x1.2-1.5 if Defense/Special Defense is risen`},
     powerMod : function() { if (team[exploreActiveMember].buffs?.defup2 > 0 || team[exploreActiveMember].buffs?.sdefup2 > 0) { return 1.5} else if (team[exploreActiveMember].buffs?.defup1 > 0 || team[exploreActiveMember].buffs?.sdefup1 > 0) {return 1.2} else return 1 },
@@ -3917,7 +3917,7 @@ move.disarmingVoice = {
 
 move.drainingKiss = {  
     moveset: [`fairy`],
-    split: "physical",
+    split: "special",
     rarity: 2,
     type: "fairy",
     power: 50,
@@ -4147,7 +4147,7 @@ move.eggBomb = {
 
 move.cometPunch = {
     split: "physical",
-    type: "flying",
+    type: "normal",
     power: t4Base/3,
     info: function() {return `Hits 2-5 times`},
     multihit: [2,5],
@@ -4883,7 +4883,7 @@ move.blueFlare = {
 }
 
 move.boltStrike = {
-    split: "special",
+    split: "physical",
     type: "electric",
     power: t4Base-20,
     info: function() {return `30% chance to inflict ${tagParalysis}`},
@@ -5015,7 +5015,7 @@ move.barbBarrage = {
 }
 
 move.barrage = {
-    split: "special",
+    split: "physical",
     type: "grass",
     power: (t4Base+30)/3,
     info: function() {return `Hits 2-5 times`},
@@ -5031,7 +5031,7 @@ move.mysticalPower = {
 }
 
 move.psyshieldBash = {
-    split: "special",
+    split: "physical",
     type: "psychic",
     power: t4Base-20,
     info: function() {return `Increases Defense by 50%`},
@@ -5148,7 +5148,7 @@ move.tropKick = {
 
 move.fireLash = {
     rename: `noxiousLash`,
-    split: "special",
+    split: "physical",
     type: "fire",
     power: t4Base-40,
     info: function() {return `Inflicts ${tagPoisoned}`},
