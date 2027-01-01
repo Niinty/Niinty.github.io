@@ -5753,10 +5753,10 @@ transform: translateY(-1rem);
     width: min(23rem, calc(100vw - 2rem));
     max-height: calc(100vh - 2rem);
     z-index: 1001;
-    background: rgba(5, 18, 76, 0.96);
-    border: 1px solid rgba(255,255,255,0.14);
+    background: var(--dark1);
+    border: 2px solid var(--light2);
     box-shadow: 0 28px 60px rgba(0,0,0,0.35);
-    border-radius: 1.25rem;
+    border-radius: 0.6rem;
     padding: 1rem;
     display: flex;
     justify-content: center;
@@ -5813,7 +5813,7 @@ transform: translateY(-1rem);
 #daily-catch-menu .daily-catch-buttons{
     width: 100%;
     display: grid;
-    grid-template-columns: repeat(2,minmax(10rem,1fr));
+    grid-template-columns: repeat(2, 1fr);
     gap: 0.9rem;
     margin-top: 0.3rem;
     margin-bottom: 0.3rem;
@@ -5833,11 +5833,12 @@ transform: translateY(-1rem);
     pointer-events: none;
 }
 
+#daily-catch-menu .daily-catch-ball-button{ background: var(--light2); color: var(--dark1); cursor: pointer; }
+
 #daily-catch-menu .daily-catch-close{
     width: 100%;
     justify-self: stretch;
-    background: rgba(255,255,255,0.08);
-    border: 1px solid rgba(255,255,255,0.12);
+    background: #D3425F;
     margin-top: 0.5rem;
 }
 

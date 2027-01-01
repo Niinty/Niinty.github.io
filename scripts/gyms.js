@@ -1654,9 +1654,9 @@ function updateGyms() {
 
     // Texto informativo superior
     const infoText = document.createElement("div");
-    infoText.style.cssText = "font-size:0.95rem; text-align:center; color:var(--light1,#e8ddd0); opacity:0.9; font-weight:bold; margin-bottom: 4px;";
+    infoText.style.cssText = "font-size:1rem; text-align:center; color:var(--light2);"
     const regionConfig = GYM_REGIONS.find(r => r.id === gym.region);
-    infoText.innerHTML = `🎲 A Challenger Appears! From ${regionConfig ? regionConfig.icon + " " + regionConfig.name : gym.region.toUpperCase()}:`;
+    infoText.textContent = `A challenger from ${regionConfig ? regionConfig.name : gym.region} appears!`;
     rouletteContainer.appendChild(infoText);
 
     // Renderiza o card do líder sorteado
@@ -1698,12 +1698,10 @@ function updateGyms() {
     rouletteContainer.appendChild(divAreas);
 
     // Botão para sortear outro oponente (Reroll)
-    const rerollBtn = document.createElement("button");
-    rerollBtn.className = "generic-button"; // use as classes de botões do seu CSS padrão se preferir
-    rerollBtn.style.cssText = "padding: 8px 16px; background: #c63333; color: white; border: none; border-radius: 6px; cursor: pointer; font-weight: bold; font-size: 0.9rem; transition: background 0.2s;"
-    rerollBtn.innerHTML = "🔄 Roll Another Leader";
-    rerollBtn.onmouseover = function() { this.style.background = "#e04444"; }
-    rerollBtn.onmouseout = function() { this.style.background = "#c63333"; }
+    const rerollBtn = document.createElement("div");
+    rerollBtn.className = "custom-challenge-button";
+    rerollBtn.style.cssText = "background:var(--light2); color:var(--dark1); width:100%; padding:0.6rem 0; cursor:pointer;"
+    rerollBtn.textContent = "Roll another leader";
     rerollBtn.onclick = function() {
         rollRandomGymLeader();
         updateGyms();
