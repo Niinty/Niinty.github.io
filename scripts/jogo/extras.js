@@ -137,7 +137,7 @@ function wonderTrade() {
     }
 
     // Shiny nunca é pedido na troca: é raro demais para sair por engano
-    const playerPool = Object.keys(pkmn).filter(i => pkmn[i].caught > 0 && !pkmn[i].shiny && !isPkmnEquipped(i));
+    const playerPool = Object.keys(pkmn).filter(i => pkmn[i].caught > 0 && !pkmn[i].shiny && !saved.favorites?.[i] && !isPkmnEquipped(i));
 
     let playerOffer = saved.wonderTradeOffered ? saved.wonderTradePlayerPkmn : null;
     let systemOffer = saved.wonderTradeOffered ? saved.wonderTradeSystemPkmn : null;
@@ -170,6 +170,7 @@ function wonderTrade() {
     saveGame();
 
     const emUso = isPkmnEquipped(playerOffer);
+    const favorito = saved.favorites?.[playerOffer];
 
     // a oferta vence na virada do próximo período de 12 horas
     function formatarTempoAteReset() {
@@ -201,7 +202,7 @@ function wonderTrade() {
                     <span>${format(systemOffer)}<br><small>lvl 1${chosenShiny ? " ✨ Shiny" : ""}</small></span>
                 </div>
             </div>
-            <p>${emUso ? `<strong>${format(playerOffer)}</strong> is in a team, training or genetics. Remove it to trade.` : `Trade <strong>${format(playerOffer)}</strong> for <strong>${format(systemOffer)}</strong>?`}</p>
+            <p>${favorito ? `<strong>${format(playerOffer)}</strong> is a favorite. Unmark the star to trade.` : emUso ? `<strong>${format(playerOffer)}</strong> is in a team, training or genetics. Remove it to trade.` : `Trade <strong>${format(playerOffer)}</strong> for <strong>${format(systemOffer)}</strong>?`}</p>
         </div>
     `;
 
@@ -216,7 +217,7 @@ function wonderTrade() {
 
     document.getElementById("tooltipBottom").innerHTML = `
         <div class="trade-buttons">
-            ${emUso ? "" : `<div onclick="performTrade('${playerOffer}', '${systemOffer}', ${chosenShiny})" class="custom-challenge-button" style="background:#60BE58">Accept</div>`}
+            ${emUso || favorito ? "" : `<div onclick="performTrade('${playerOffer}', '${systemOffer}', ${chosenShiny})" class="custom-challenge-button" style="background:#60BE58">Accept</div>`}
             <div onclick="fecharEGuardar()" class="custom-challenge-button" style="background:#D3425F">Decline</div>
         </div>
     `;
@@ -871,6 +872,18 @@ function seasonCheck() {
 
 }
 
+
+function toggleFavorite(){
+    saved.favorites ??= {}
+    const fav = !saved.favorites[currentEditedPkmn]
+    if (fav) saved.favorites[currentEditedPkmn] = true
+    else delete saved.favorites[currentEditedPkmn]
+    const estrela = document.querySelector("#pkmn-edit-favorite path")
+    estrela.setAttribute("fill", fav ? "#FFD23F" : "none")
+    estrela.setAttribute("stroke", fav ? "#FFD23F" : "currentColor")
+    saveGame()
+    updatePokedex()
+}
 
 function renamePokemon(){
     document.getElementById("tooltipTop").style.display = "none"

@@ -55,7 +55,7 @@ function performTrade(playerOfferId, systemOfferId, isShiny) {
     openMenu();
 
     // confere de novo na hora de aceitar (evita troca repetida ou de um Pokémon que entrou num time)
-    if (saved.wonderTradeClaimed || !(pkmn[playerOfferId].caught > 0) || isPkmnEquipped(playerOfferId)) return;
+    if (saved.wonderTradeClaimed || !(pkmn[playerOfferId].caught > 0) || isPkmnEquipped(playerOfferId) || saved.favorites?.[playerOfferId]) return;
 
     pkmn[playerOfferId].caught = 0;
     const recebido = pkmn[systemOfferId];

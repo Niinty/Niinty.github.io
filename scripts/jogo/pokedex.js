@@ -430,6 +430,7 @@ if (document.getElementById("pokedex-search").value!="") {
         if (pkmn[i].tag=="magenta") markColor = `#CA478F`
         */
 
+        if (saved.favorites?.[i]) nameMarks += `<strong style="color:#FFD23F; margin-left:0.2rem">★</strong>`
         if (pkmn[i].shiny) nameMarks += `<strong style="color:${markColor}; margin-left:0.2rem">✦</strong>`
 
 

@@ -1032,6 +1032,9 @@ frontierArray.sort((a, b) => a.data.tier - b.data.tier);
 
 
         
+    // estrela de favorito (favorito nunca é pedido no Wonder Trade)
+    document.getElementById("pkmn-edit-buttons").innerHTML += `<svg id="pkmn-edit-favorite" onclick="toggleFavorite()" data-help="Favorite" viewBox="0 0 24 24" width="24" height="24"><path fill="${saved.favorites?.[poke.id] ? "#FFD23F" : "none"}" stroke="${saved.favorites?.[poke.id] ? "#FFD23F" : "currentColor"}" stroke-width="1.8" stroke-linejoin="round" d="m12 3l2.700 5.600l6.100.800l-4.500 4.200l1.200 6l-5.500-3l-5.500 3l1.200-6l-4.500-4.200l6.100-.800z"/></svg>`
+
     if (pkmn[currentEditedPkmn].tag) document.getElementById("explore-pkmn-tag").value = pkmn[currentEditedPkmn].tag;
     else document.getElementById("explore-pkmn-tag").value = "none";
 
