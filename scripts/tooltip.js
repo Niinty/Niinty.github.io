@@ -177,6 +177,7 @@ function tooltipData(category, ttdata){
         if (i.type!=="tm") div.innerHTML = `<img style="scale:2" src="img/${meow}/${i.id}.png">`;
         if (i.type=="tm") div.innerHTML = `<img style="scale:2" src="img/${meow}/tm${format(move[i.move].type)}.png">` + tag;
         if (meow == `pkmn/sprite`) div.innerHTML = `<img style="scale:1" src="img/${meow}/${i.id}.png">`;
+        if (areas[ttdata].rewardQtd?.[i.id] > 1) div.innerHTML += `<span>x${areas[ttdata].rewardQtd[i.id]}</span>`;
         document.getElementById("area-preview-items").appendChild(div);
         }
         }

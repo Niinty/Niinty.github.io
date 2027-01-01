@@ -185,6 +185,7 @@ for (let i = 0; i < 4; i++) {
             const rewards = areas[saved.currentArea].reward;
             for (const i of rewards) {
             if (item[i.id]!=undefined) {
+                for (let n = 0; n < (areas[saved.currentArea].rewardQtd?.[i.id] || 1); n++) {
                 let itemId = i.id
                 if ((item[i.id].type=="held" && item[i.id].got>= 20 && item[i.id].heldBonusPkmn==undefined)
                 || (item[i.id].heldBonusPkmn && pkmn[item[i.id].heldBonusPkmn()].caught==0 && item[i.id].got>= 21)
@@ -192,6 +193,7 @@ for (let i = 0; i < 4; i++) {
                 ) itemId = item.bottleCap.id
                 item[itemId].got++
                 item[itemId].newItem++
+                }
             }
             if (pkmn[i.id]!=undefined) {
                 //pkmn[i.id].caught++
