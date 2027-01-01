@@ -36,7 +36,7 @@ function openDecor(){
     for (const i of pkmn[currentDecorPokemon].decorOwned){
         const div = document.createElement("div")
         div.innerHTML = `
-        <span><img src="img/decor/${i}.png"> </span> ${format(i)}
+        <span><img src="img/decor/icon/${i}.png" class="icone-enfeite"> </span> ${format(i)}
         `
 
         document.getElementById("decor-list").appendChild(div)

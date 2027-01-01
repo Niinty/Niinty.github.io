@@ -734,7 +734,7 @@ item.fashionCase = {
         document.getElementById("tooltipTitle").style.display = `none`
         document.getElementById("tooltipBottom").style.display = `none`
         document.getElementById("tooltipMid").style.display = "inline"
-        document.getElementById("tooltipTop").innerHTML = `<img src="img/decor/${pickedDecor}.png" style="scale:2">`
+        document.getElementById("tooltipTop").innerHTML = `<img src="img/decor/icon/${pickedDecor}.png" style="scale:2">`
         document.getElementById("tooltipMid").innerHTML = `
         <div class="genetics-overview-tags" >
         <div style="filter:hue-rotate(100deg)" >${format(pickedDecor)} Decor obtido!</div>
@@ -2114,6 +2114,45 @@ item.topHat = { type: "decor", rarity: `common` }
 item.gentlemanHat = { type: "decor", rarity: `common` } 
 item.silverTiara = { type: "decor", rarity: `common` } 
 
+
+//laços, fitas, flores, chapéus e outros enfeites
+item.redRibbon = { type: "decor", rarity: `common` }
+item.blueRibbon = { type: "decor", rarity: `common` }
+item.pinkRibbon = { type: "decor", rarity: `common` }
+item.purpleRibbon = { type: "decor", rarity: `common` }
+item.goldRibbon = { type: "decor", rarity: `rare` }
+item.whiteRibbon = { type: "decor", rarity: `common` }
+item.blackRibbon = { type: "decor", rarity: `common` }
+item.greenRibbon = { type: "decor", rarity: `common` }
+item.goldMedal = { type: "decor", rarity: `rare` }
+item.silverMedal = { type: "decor", rarity: `common` }
+item.sakuraBlossom = { type: "decor", rarity: `common` }
+item.sunflowerPin = { type: "decor", rarity: `common` }
+item.daisyPin = { type: "decor", rarity: `common` }
+item.flowerCrown = { type: "decor", rarity: `rare` }
+item.heartGlasses = { type: "decor", rarity: `common` }
+item.starGlasses = { type: "decor", rarity: `rare` }
+item.coolShades = { type: "decor", rarity: `common` }
+item.partyHat = { type: "decor", rarity: `common` }
+item.festivalHat = { type: "decor", rarity: `common` }
+item.santaHat = { type: "decor", rarity: `rare` }
+item.strawHat = { type: "decor", rarity: `common` }
+item.trainerCap = { type: "decor", rarity: `common` }
+item.headphones = { type: "decor", rarity: `common` }
+item.angelHalo = { type: "decor", rarity: `rare` }
+item.devilHorns = { type: "decor", rarity: `rare` }
+item.bellCollar = { type: "decor", rarity: `common` }
+item.neckBandana = { type: "decor", rarity: `common` }
+item.luckyClover = { type: "decor", rarity: `common` }
+item.heartPin = { type: "decor", rarity: `common` }
+item.bigStar = { type: "decor", rarity: `rare` }
+item.thunderBadge = { type: "decor", rarity: `rare` }
+item.snowflakePin = { type: "decor", rarity: `common` }
+item.butterflyClip = { type: "decor", rarity: `rare` }
+item.cherryPin = { type: "decor", rarity: `common` }
+item.pumpkinPal = { type: "decor", rarity: `common` }
+item.giftBox = { type: "decor", rarity: `common` }
+item.monocle = { type: "decor", rarity: `common` }
 
 //rare decor
 item.frillyApron = { type: "decor", rarity: `rare` } 

@@ -1291,7 +1291,7 @@ window.addEventListener('load', function() {
 
     pkmnWalkCandidates()
     arceusCheck()
-    assignShopDecor()
+    
     assignShopApricorn()
 
 

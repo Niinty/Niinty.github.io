@@ -1367,41 +1367,11 @@ shop.eventhalloweenCaps = {
 
 //decor
 
-shop.shopDecor1 = {
-    icon: item.googlySpecs.id,
-    price: 10,
-    category: `decor`
-}
-
-shop.shopDecor2 = {
-    icon: item.googlySpecs.id,
-    price: 10,
-    category: `decor`
-}
-
-shop.shopDecor3 = {
-    icon: item.googlySpecs.id,
-    price: 10,
-    category: `decor`
-}
-
-shop.shopDecor4 = {
-    icon: item.googlySpecs.id,
-    price: 10,
-    category: `decor`
-}
-
-shop.shopDecor5 = {
-    icon: item.googlySpecs.id,
-    price: 10,
-    category: `decor`
-}
-
-shop.shopDecor6 = {
-    icon: item.googlySpecs.id,
-    price: 50,
-    currency: item.goldenBottleCap.id,
-    category: `decor`
+// todos os enfeites ficam à venda: comuns por Bottle Caps, raros por Golden Bottle Caps
+for (const id in item) {
+    if (item[id].type !== "decor" || !item[id].rarity) continue
+    const raro = item[id].rarity === "rare"
+    shop[`decor_${id}`] = { icon: id, price: raro ? 15 : 5, ...(raro && { currency: item.goldenBottleCap.id }), category: `decor` }
 }
 
 shop.shopwealthyCoins = {
@@ -1748,43 +1718,6 @@ function assignShopApricorn(){
 
 
 
-saved.lastShopDecorReset = undefined
-saved.shopDecorRotation = undefined
-function assignShopDecor(){
-
-    if (saved.lastShopDecorReset!=rotationEventCurrent){
-    saved.lastShopDecorReset =rotationEventCurrent
-
-
-    const commonDecor = []
-    const rareDecor = []
-
-    for (const i in item){
-        if (item[i].type !== "decor") continue
-        if (item[i].rarity == undefined) continue
-        if (item[i].rarity == "rare") rareDecor.push(i)
-        if (item[i].rarity == "common") commonDecor.push(i)
-    }
-
-
-
-    saved.shopDecorRotation = [...arrayPick(commonDecor,5), arrayPick(rareDecor,1)]
-
-    }
-
-
-    shop.shopDecor1.icon = saved.shopDecorRotation[0]
-    shop.shopDecor2.icon = saved.shopDecorRotation[1]
-    shop.shopDecor3.icon = saved.shopDecorRotation[2]
-    shop.shopDecor4.icon = saved.shopDecorRotation[3]
-    shop.shopDecor5.icon = saved.shopDecorRotation[4]
-    shop.shopDecor6.icon = saved.shopDecorRotation[5]
-
-
-}
-
-
-
 let shopCategory = undefined
 
 function updateItemShop(){
@@ -1826,7 +1759,7 @@ function updateItemShop(){
 
 
     assignShopApricorn()
-    assignShopDecor()
+
 
     document.getElementById("shop-currency").innerHTML = `<img src="img/items/bottleCap.png"> x${item.bottleCap.got}`
     document.getElementById("shop-currency-gold").innerHTML = `<img src="img/items/goldenBottleCap.png"> x${item.goldenBottleCap.got}`
@@ -1966,7 +1899,7 @@ function updateItemShop(){
         x${shop[i].price}
     </strong>
     `;} else if (item[shopItem] && item[shopItem].type=="decor"){ div.innerHTML = `
-    <img src="img/decor/${shop[i].icon}.png" style="scale:1; margin: 0 -2rem;">
+    <img src="img/decor/icon/${shop[i].icon}.png" class="icone-enfeite">
         <span style="padding-left:0.5rem">${name}${stockTag}</span>
     <strong id="shop-currency-${i}">
         <img src="img/items/${currency}.png">
