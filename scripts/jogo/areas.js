@@ -190,8 +190,8 @@ function setWildAreas() {
     div.style.filter = `hue-rotate(${season[i].hue}deg)`
 
 
-    let seasonTimer = `Limited Area Until ${season[saved.currentSeason].end.month}/${season[saved.currentSeason].end.day}`
-    if (saved.temporalSeason != undefined) seasonTimer = `Limited Area Until ${saved.temporalSeason.end.month}/${saved.temporalSeason.end.day}`
+    let seasonFim = saved.temporalSeason?.end || season[i].end
+    let seasonTimer = `Até ${String(seasonFim.day).padStart(2,"0")}/${String(seasonFim.month).padStart(2,"0")}`
 
 
     div.innerHTML = `

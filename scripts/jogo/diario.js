@@ -81,7 +81,7 @@ function desenharHub() {
             <button type="button" class="hub-grande" data-lab="training">Treino<small>Fortaleça um Pokémon: nível, IVs, golpes e Hidden Ability</small></button>
             <button type="button" class="hub-grande" data-lab="genetics">${genetica ? "" : "🔒 "}Genética<small>${genetica ? "Combine dois Pokémon para melhorar um deles" : "Libera ao vencer Elite Four Lance no VS"}</small></button></div>`
     } else {
-        const nomes = { missoes: "Missões", marcos: "Marcos", shiny: "Álbum Shiny", extras: "Extras" }
+        const nomes = { eventos: "Eventos", missoes: "Missões", conquistas: "Conquistas", marcos: "Marcos", shiny: "Álbum Shiny", extras: "Extras" }
         el.innerHTML = `<div class="hub-titulo">Diário</div>
             <div class="hub-abas">${Object.entries(nomes).map(([id, n]) => `<button type="button" data-aba="${id}"${id === _hubAba ? ` class="ativa"` : ""}>${n}</button>`).join("")}</div>
             <div class="hub-lista">${ABAS[_hubAba]()}</div>`

@@ -484,7 +484,7 @@ function dropItem(){
 
     //seasonal drops
     if (saved.currentSeason !== undefined) {
-        if (rng(0.15)){
+        if (rng(0.05)){
             let itemToDrop = item.oldGateau.id
             if (drop == itemToDrop) return
             item[itemToDrop].newItem ++

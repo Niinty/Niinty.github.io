@@ -2250,7 +2250,7 @@ function _buildRegionTickets() {
             '<span class="hitbox"></span>' +
             '<div class="explore-ticket-left">' +
                 '<span class="legends-name">' + region.name + '</span>' +
-                '<strong>' + (soon ? 'Em breve' : list.length + ' Lendários' + (active ? ' · ' + active + ' unlocked' : '')) + '</strong>' +
+                '<strong>' + (soon ? 'Em breve' : list.length + ' Lendários' + (active ? ' · ' + active + (active > 1 ? ' liberados' : ' liberado') : '')) + '</strong>' +
             '</div>' +
             '<div class="explore-ticket-right legends-ticket-right">' +
                 (soon ? '' : '<div class="explore-ticket-bg"></div><img class="explore-ticket-sprite sprite-trim" src="' + _legendSprite(list[0].id) + '">') +
@@ -2262,8 +2262,8 @@ function _buildRegionTickets() {
 function _legendButtonLabel(legend) {
     if (!_isLegendActive(legend.id)) return "Liberar: " + legend.unlockCost + " Apricorn" + (legend.unlockCost > 1 ? "s" : "");
     if (saved.currentArea === LEGENDS_AREA_PREFIX + legend.id) return "Voltar à batalha";
-    if (saved.currentArea !== undefined) return "Finish current battle";
-    return "Battle";
+    if (saved.currentArea !== undefined) return "Termine a batalha atual";
+    return "Batalhar";
 }
 
 function _buildLegendCard(legend) {
@@ -2277,7 +2277,7 @@ function _buildLegendCard(legend) {
     return '<div class="explore-ticket legends-ticket legend-card ' + (active ? 'legend-card--active' : 'legend-card--locked') + '"' +
             ' data-legend-id="' + legend.id + '" style="--legend-color:' + returnTypeColor(type) + '">' +
         '<div class="explore-ticket-left">' +
-            '<span class="legends-name">' + name + ' <small>Lvl ' + legend.battleLevel + ' · HP ×' + legend.hpMultiplier + '</small></span>' +
+            '<span class="legends-name">' + name + ' <small>Nv. ' + legend.battleLevel + ' · HP ×' + legend.hpMultiplier + '</small></span>' +
             '<div class="legends-drops">' + _buildDropsPreview(legend) + '</div>' +
             '<div class="legends-row">' +
                 '<button class="legends-button' + (blocked ? ' legends-button--off' : '') + '" data-legend-id="' + legend.id + '" onclick="_handleLegendCardBtn(this)">' + _legendButtonLabel(legend) + '</button>' +

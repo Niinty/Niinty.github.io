@@ -803,10 +803,8 @@ function seasonalSwitch(){
 
          saved.temporalSeason = {
             season: i,
-            end: {
-                month: endDate.getMonth() + 1,
-                day: endDate.getDate()
-            },
+            ate: endDate.getTime(),
+            end: { month: endDate.getMonth() + 1, day: endDate.getDate() },
         }
 
         seasonCheck()
@@ -852,7 +850,7 @@ function seasonCheck() {
     }
 
     // Check if season changed from undefined to something
-    if (saved.currentSeason === undefined && matchedSeason !== undefined) {
+    if (matchedSeason !== undefined && saved.ultimoEvento !== matchedSeason) {
         newSeason = true;
     }
 
@@ -862,7 +860,7 @@ function seasonCheck() {
         const endDate = saved.temporalSeason.end.month * 100 + saved.temporalSeason.end.day;
 
         // check if today is less than or equal to the end date
-        if (current <= endDate) {
+        if (Date.now() <= (saved.temporalSeason.ate || 0) && season[saved.temporalSeason.season]) {
             matchedSeason = saved.temporalSeason.season;
         } else {
             // temporal season has expired, remove it
@@ -872,6 +870,7 @@ function seasonCheck() {
 
 
     saved.currentSeason = matchedSeason;
+    if (matchedSeason) saved.ultimoEvento = matchedSeason;
 
     if (newSeason) { //executes once per season, resets shop
         console.info(`${format(saved.currentSeason)} season started, shops restocked!`)
