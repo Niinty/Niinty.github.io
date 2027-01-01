@@ -1,3 +1,18 @@
-# https://niinty.github.io/play-chillmoon.github.io/
+# niinty.github.io
 
-Divirta-se! :)
+## Chillmoon (raiz do repositório)
+
+Jogo Pokémon idle em HTML, CSS e JavaScript puro. O progresso fica no navegador (`localStorage`, chave `gameData`).
+
+### Onde fica cada coisa
+
+| Pasta/arquivo | O que tem |
+|---|---|
+| `scripts/jogo/` | Regras e telas: `base`, `batalha-fluxo`, `combate`, `areas`, `pokedex`, `menus`, `efeitos`, `pokemon`, `genetica-treino`, `extras` |
+| `scripts/*Dictionary.js`, `gyms.js`, `legends.js`, `mythicTrades.js` | Dados: Pokémon, golpes, habilidades, itens, áreas, ginásios, lendários |
+| `scripts/balance.js` | Ajustes de dificuldade e bônus de lendários e míticos |
+| `scripts/natures.js`, `shiny.js`, `nav.js` | Naturezas, celebração de Shiny, botão Voltar |
+
+A ordem dos `<script>` no `index.html` importa: não troque sem testar.
+
+Antes de publicar, rode `node tools/verificar.js` (precisa responder "Tudo certo.").

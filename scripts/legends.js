@@ -2058,7 +2058,7 @@ function registerLegendAreas() {
             background: legend.background || "cave",
             difficulty: legend.difficulty,
             level: legend.battleLevel,
-            // explore.js lê spawns.common / spawns.rare — formato obrigatório
+            // os arquivos de scripts/jogo lê spawns.common / spawns.rare — formato obrigatório
             spawns: { rare: [pkmn[legend.id]] },
             trainer: false,
             reward: [],
@@ -2074,7 +2074,7 @@ function registerLegendAreas() {
             legendHpMultiplier:     legend.hpMultiplier,
             legendDmgMultiplier:    legend.damageMultiplier,
 
-            // Chamado pelo explore.js ao derrotar o inimigo (hook padrão de encounterEffect)
+            // Chamado pelo os arquivos de scripts/jogo ao derrotar o inimigo (hook padrão de encounterEffect)
             encounterEffect: function() {
                 _onLegendDefeated(legend.id);
             },

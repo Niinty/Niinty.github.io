@@ -4,7 +4,7 @@
  * SISTEMA DE POKÉBOLAS MÍTICAS E TROCAS NA LOJA
  * =============================================================================
  * Este arquivo centraliza a configuração dos 20 Pokémon míticos trocáveis
- * por pokebolas especiais. É carregado antes de shop.js e explore.js.
+ * por pokebolas especiais. É carregado antes de shop.js e os arquivos de scripts/jogo.
  *
  * Fluxo do jogador:
  * 1. Derrota inimigos em combate (exceto Treino) → chance de dropar uma pokebola

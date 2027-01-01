@@ -1,6 +1,6 @@
 // Comemoração de Shiny: qualquer Pokémon que virar Shiny (ovo, prêmio, Wonder Trade,
 // Genética...) é percebido no momento de salvar e ganha uma revelação em tela cheia.
-const SHINY_POWER = 1.35 // bônus de dano de um Shiny em batalha (usado em explore.js)
+const SHINY_POWER = 1.35 // bônus de dano de um Shiny em batalha (usado em os arquivos de scripts/jogo)
 const shinyQueue = []
 
 function scanNewShinies() {
