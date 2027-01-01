@@ -4445,7 +4445,7 @@ pkmn.porygonZ = {
     },
     hiddenAbility: ability.adaptability,
     signature : move.conversion,
-    lore: ``,
+    lore: `Um programa adicional foi instalado para que pudesse viajar por outras dimensões. Algo deu errado, e seus movimentos ficaram imprevisíveis.`,
 }
 
 // 138 Omanyte → Omastar
@@ -5241,7 +5241,7 @@ pkmn.togekiss = {
     },
     hiddenAbility: ability.sereneGrace,
     signature : move.metronome,
-    lore: ``
+    lore: `Dizem que só aparece onde as pessoas se respeitam e vivem em paz. Onde há conflito, ele simplesmente vai embora.`
 }
 
 // 177 Natu → Xatu
@@ -5355,7 +5355,7 @@ pkmn.azurill = {
     },
     evolve: function() { return { 1: { pkmn: pkmn.marill, level: evolutionLevel1 } } },
     hiddenAbility: ability.hugePower,
-    lore: ``
+    lore: `Usa a cauda cheia de nutrientes como bola: salta nela, gira e a arremessa para fugir de quem o persegue.`
 }
 
 pkmn.marill = {
@@ -5560,7 +5560,7 @@ pkmn.yanmega = {
     },
     hiddenAbility: ability.speedBoost,
     eggMove : move.braveBird,
-    lore: ``
+    lore: `O bater de suas seis asas cria ondas de choque. Em pleno voo, é capaz de carregar um adulto com facilidade.`
 }
 
 // 194 Wooper → Quagsire / Paldean Wooper → Clodsire
@@ -11350,12 +11350,12 @@ pkmn.giratina = {
 pkmn.giratinaOrigin = {
     type: ["ghost","dragon"],
     bst: {
-        hp: 100*1.35,
-        atk: 160*1.35,
+        hp: 150*1.35,
+        atk: 120*1.35,
         def: 100*1.35,
-        satk: 150*1.35,
+        satk: 120*1.35,
         sdef: 100*1.35,
-        spe: 160*1.35,
+        spe: 90*1.35,
     },
     hiddenAbility: ability.stamina,
     signature : move.shadowForce,
@@ -22084,12 +22084,12 @@ pkmn.miraidon = {
 pkmn.walkingWake = {
   type: ["water", "dragon"],
   bst: {
-    hp: 95*1.35,
-    atk: 180*1.35,
-    def: 110*1.35,
-    satk: 190*1.35,
-    sdef: 80*1.35,
-    spe: 100*1.35,
+    hp: 99*1.35,
+    atk: 83*1.35,
+    def: 91*1.35,
+    satk: 125*1.35,
+    sdef: 83*1.35,
+    spe: 109*1.35,
   },
     hiddenAbility: ability.protosynthesis,
     signature : move.sparklingAria,
@@ -22103,7 +22103,7 @@ pkmn.gougingFire = {
         hp: 105*1.35,
         atk: 115*1.35,
         def: 121*1.35,
-        satk: 115*1.35,
+        satk: 65*1.35,
         sdef: 93*1.35,
         spe: 91*1.35,
     },
