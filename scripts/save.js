@@ -4,6 +4,7 @@ saved.firstTimePlaying = true //esta flag se tiene que quitar cuando seleccione 
 
 function saveGame() {
   if (saved.firstTimePlaying == true) return //scary!
+  if (typeof scanNewShinies === "function") scanNewShinies()
   let data = {};
 
   // Variable suelta

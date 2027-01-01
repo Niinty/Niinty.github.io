@@ -19161,7 +19161,7 @@ pkmn.applin = {
     return { 
       1: { pkmn: pkmn.flapple, item: item.leafStone }, 
       2: { pkmn: pkmn.appletun, item: item.dragonFang },
-      // 3: { pkmn: pkmn.dipplin, item: item.oddRock },
+      3: { pkmn: pkmn.dipplin, item: item.oddRock },
     } 
   },
     hiddenAbility: ability.thickFat,

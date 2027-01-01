@@ -1339,7 +1339,7 @@ areas.seafoamIslands = {
     spawns: {
         common : [pkmn.horsea,pkmn.krabby],
         uncommon : [pkmn.psyduck,pkmn.slowpoke],
-        rare : [pkmn.seel]
+        rare : [pkmn.seel, pkmn.phione]
     },
     drops: {
         common : [item.mysteryEgg],

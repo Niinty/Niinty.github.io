@@ -1009,6 +1009,8 @@ function leaveCombat(){
     if (areas[saved.currentArea].spawns.rare && rng(rarePkmnChance)) hatchedPkmn = arrayPick(areas[saved.currentArea].spawns.rare).id
 
     if (areas[saved.currentArea].spawns.common == undefined) hatchedPkmn = arrayPick(areas[saved.currentArea].spawns.rare).id
+    // cada ovo de Unown pode trazer qualquer letra
+    if (hatchedPkmn === "unownA") hatchedPkmn = arrayPick(Object.keys(pkmn).filter(k => k.startsWith("unown")))
 
 
     let divTag = ""
@@ -1063,7 +1065,7 @@ function leaveCombat(){
     if (saved.hideGotPkmn == "true" && divTag=="") continue
 
     divPkmn.innerHTML = `<img class="sprite-trim" src="img/pkmn/sprite/${hatchedPkmn}.png">`+divTag;
-    if (divTag == `<span>✦Shiny✦!</span>`) divPkmn.innerHTML = `<img class="sprite-trim" src="img/pkmn/shiny/${hatchedPkmn}.png">`+divTag;
+    if (divTag == `<span>✦Shiny✦!</span>`) { divPkmn.innerHTML = `<img class="sprite-trim" src="img/pkmn/shiny/${hatchedPkmn}.png">`+divTag; divPkmn.className = "drop-shiny" }
     document.getElementById("area-end-pkmn-list").appendChild(divPkmn);
 
     noPkmn = false
@@ -1140,7 +1142,7 @@ function leaveCombat(){
 
 
     divPkmn.innerHTML = `<img class="sprite-trim" src="img/pkmn/sprite/${i}.png">`+divTag;
-    if (divTag == `<span>✦Shiny✦!</span>`) divPkmn.innerHTML = `<img class="sprite-trim" src="img/pkmn/shiny/${i}.png">`+divTag;
+    if (divTag == `<span>✦Shiny✦!</span>`) { divPkmn.innerHTML = `<img class="sprite-trim" src="img/pkmn/shiny/${i}.png">`+divTag; divPkmn.className = "drop-shiny" }
     document.getElementById("area-end-pkmn-list").appendChild(divPkmn);
 
 
@@ -2773,7 +2775,7 @@ function exploreCombatPlayer() {
         if (testAbility("active",  ability.brittleArmor.id) ) moveBuff("wild",'satkup1',"self")
         }
 
-        if (attacker.shiny==true) totalPower *= 1.35
+        if (attacker.shiny==true) totalPower *= SHINY_POWER
 
 
         //fieldEffects
