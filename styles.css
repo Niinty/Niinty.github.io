@@ -7250,3 +7250,7 @@ transform: translateY(-1rem);
     height: 4rem !important;
     width: 4rem !important;
 }
+
+/* selo de aura dos Lendários e Míticos */
+.aura-chip { color: #3a2600 !important; background: linear-gradient(90deg, #ffe58a, #ffb938) !important; }
+.aura-mythical { color: #2d0a3d !important; background: linear-gradient(90deg, #f7b8ff, #9fd8ff) !important; }

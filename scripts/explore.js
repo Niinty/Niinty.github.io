@@ -552,6 +552,7 @@ for (let t of thresholds) {
     if (saved.currentArea == areas.training.id && pkmn[saved.trainingPokemon].type.includes("dragon")) hpStars /= 1.5
 
     if (  saved.gamemodHard == true && areas[saved.currentArea].type == "vs") hpMultiplier *= 2
+    if (areas[saved.currentArea].type == "vs") hpMultiplier *= campaignFactor(areas[saved.currentArea].level)
 
     wildPkmnHp =
     (100 + (hpStars * 30)
@@ -1918,8 +1919,10 @@ document.addEventListener("selectstart", (e) => {
 
 
 function returnPkmnTypes(id){
-    if (pkmn[id].type[1] != undefined) return `<div style="background:${returnTypeColor(pkmn[id].type[0])}">${format(pkmn[id].type[0])}</div><div style="background:${returnTypeColor(pkmn[id].type[1])}">${format(pkmn[id].type[1])}</div>`
-    else return `<div style="background:${returnTypeColor(pkmn[id].type[0])}">${format(pkmn[id].type[0])}</div>`
+    let html = pkmn[id].type.filter(t => t != undefined).map(t => `<div style="background:${returnTypeColor(t)}">${format(t)}</div>`).join("")
+    const aura = AURA[pkmn[id].rarity]
+    if (aura) html += `<div class="aura-chip aura-${pkmn[id].rarity}" title="Causa ${Math.round((aura.deals-1)*100)}% mais dano e recebe ${Math.round((1-aura.takes)*100)}% menos">✦ ${aura.name}</div>`
+    return html
 }
 
 
@@ -2816,6 +2819,7 @@ function exploreCombatPlayer() {
         }
 
 
+        totalPower *= auraFactor(team[exploreActiveMember].pkmn.id, saved.currentPkmn);
         wildPkmnHp -= totalPower;
 
 
@@ -3254,6 +3258,7 @@ function returnTypeMultipliers(pkmn) {
                 if (wildBuffs.sleep>0 ) totalPower = 0
 
 
+                totalPower *= auraFactor(saved.currentPkmn, team[exploreActiveMember].pkmn.id) * enemyDamageFactor(areas[saved.currentArea]);
                 pkmn[ team[exploreActiveMember].pkmn.id ].playerHp -= totalPower;
 
 
@@ -3627,6 +3632,7 @@ function exploreCombatWild() {
         if (testAbility(`active`,  ability.wonderGuard.id) && typeMultiplier<=1) totalPower*=0.2
 
 
+        totalPower *= auraFactor(saved.currentPkmn, team[exploreActiveMember].pkmn.id) * enemyDamageFactor(areas[saved.currentArea]);
         pkmn[ team[exploreActiveMember].pkmn.id ].playerHp -= totalPower;
 
         let dotDamage = 5
