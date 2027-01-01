@@ -11846,7 +11846,7 @@ for (const i in areas){
     if (areas[i].trainer) areas[i].defeated = false
 
     if (areas[i].type == "wild" && areas[i].level == wildAreaLevel2) {
-        areas[i].unlockDescription = `Defeat Milo in VS s to unlock`
+        areas[i].unlockDescription = `Defeat Milo in VS to unlock`
         areas[i].unlockRequirement = function() { return areas.vsBugCatcherMilo.defeated }
     }
 

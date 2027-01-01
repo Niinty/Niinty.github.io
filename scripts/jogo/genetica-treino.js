@@ -409,7 +409,7 @@ training.level = {
     info: `Fully max a Pokemon's level. Can only be done with less than Level 100`,
     tier: 2,
     color: `#dfc969`,
-    errorText: `Defeat Elite Trainer Cynthia in VS mode to unlock, or alread max level reached`,
+    errorText: `Defeat Elite Trainer Cynthia in VS mode to unlock, or already at max level`,
     condition: function() { if (pkmn[saved.trainingPokemon].level<100 && areas.vsEliteTrainerCynthia.defeated == true) return true },
     effect: function() {
 

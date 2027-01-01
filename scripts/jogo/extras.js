@@ -1268,6 +1268,8 @@ window.addEventListener('load', function() {
 
 
     updateGameVersion()
+    // recarregar depois da primeira luta deixava o tutorial preso na tela e o menu travado
+    if (saved.tutorialStep === "battleEnd") saved.tutorialStep = "none"
     openTutorial()
 
     saved.lastExportReset ??= Date.now();
