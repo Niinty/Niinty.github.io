@@ -858,55 +858,10 @@ function setGuide(){
 }setGuide()
 
 
-function info() {
-  console.info("Type a command for further info");
-  console.table([
-    {command:"infoPkmn()", info:"Modify Pokemon"},
-    {command:"infoItem()", info:"Modify Items"},
-    {command:"infoRotation()", info:"Modify Rotations"},
-    {command:"infoMisc()", info:"Miscellaneous Commands"},
 
-  ]);
 
-}
 
-function infoPkmn(){
-    console.table([
-      {command:"givePkmn(pkmn.NAME, LEVEL)", effect:"Give Pokemon"},
-      {command:"pkmn.NAME.level=LEVEL", effect:"Modify Pokemon level"},
-      {command:"pkmn.NAME.shiny=true", effect:"Modify Pokemon shiny status"},
-      {command:"pkmn.NAME.ivs.hp=NUMBER", effect:"Modify Pokemon ivs (hp, atk, satk, def, sdef, spe)"},
-      {command:"pkmn.NAME.movepool.push(move.NAME.id)", effect:"Add Pokemon Move"},
-      {command:"pkmn.NAME.ability=ability.NAME.id", effect:"Modify Pokemon Ability"},
-      {command:"pkmn.NAME.hiddenAbilityUnlocked=true", effect:"Unlock Hidden Ability"},
-      ]);
-}
 
-function infoItem(){
-    console.table([
-      {command:"item.NAME.got=AMOUNT", effect:"Give Items"},
-      ]);
-}
-
-function infoRotation(){
-    console.table([
-      {command:"rotationWildCurrent=NUMBER", effect:"Modify Wild Rotation"},
-      {command:"rotationDungeonCurrent=NUMBER", effect:"Modify Dungeon Rotation"},
-      {command:"rotationEventCurrent=NUMBER", effect:"Modify Event Rotation"},
-      {command:"rotationFrontierCurrent=NUMBER", effect:"Modify Frontier Rotation"},
-      ]);
-}
-
-function infoMisc(){
-    console.table([
-      {command:"saved.overrideBattleTimer=NUMBER", effect:"Alter Battle Speed (Default 2000)"},
-      {command:"debugGetPkmn(LEVEL,'shiny')", effect:"Get all Pokemon at certain level. Shiny is optional"},
-      {command:"debugSetIvs(NUMBER)", effect:"Set all Pokemon IV's. Maximum 6"},
-      {command:"debugGetItems()", effect:"Get 999 of all items"},
-      {command:"saved.geneticOperation=1", effect:"Complete Genetics Operation"},
-      {command:"getMoveset(pkmn.NAME,LEVEL)", effect:"Generates a table of possible Pokemon moves"},
-      ]);
-}
 
 
 

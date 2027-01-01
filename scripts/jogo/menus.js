@@ -1007,6 +1007,7 @@ function loop() {
 
     if (elapsed > 0.1) {
         afkSeconds += elapsed;
+        if (typeof comecouAusencia === "function") comecouAusencia(elapsed);
 
         /*
         const elapsedDifference = (timeNow - saved.lastExportReset) / 1000;

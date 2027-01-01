@@ -84,7 +84,7 @@ function setWildPkmn(){
         }
     }
 
-    if (currentTrainingWave<=0) {  training[areas.training.currentTraining].effect(); leaveCombat(); setTrainingMenu(); return }
+    if (currentTrainingWave<=0) {  training[areas.training.currentTraining].effect(); metaEvento("treino"); leaveCombat(); setTrainingMenu(); return }
 
     } else if (saved.currentArea == areas.frontierSpiralingTower.id) {
     document.getElementById(`spiraling-indicator`).style.display = `flex`
@@ -249,6 +249,8 @@ for (let i = 0; i < 4; i++) {
             if (areas[saved.currentArea].encounter && areas[saved.currentArea].unlockRequirement && !areas[saved.currentArea].unlockRequirement() ) saved.autoRefight = false
             if ( saved.currentArea == areas.training.id && /move|iv1|iv2|iv3/.test(areas.training.currentTraining) && training[areas.training.currentTraining].condition() != true ) saved.autoRefight = false
 
+            metaEvento("treinador")
+            if (isGymLeaderWin) metaEvento("ginasio")
             if (isGymLeaderWin) onGymLeaderDefeated(trainerArea)
             else areas[saved.currentArea].defeated = true;
 
@@ -336,7 +338,7 @@ for (let t of thresholds) {
     if (saved.currentArea == areas.training.id && pkmn[saved.trainingPokemon].type.includes("dragon")) hpStars /= 1.5
 
     if (  saved.gamemodHard == true && areas[saved.currentArea].type == "vs") hpMultiplier *= 2
-    if (areas[saved.currentArea].type == "vs") hpMultiplier *= campaignFactor(areas[saved.currentArea].level)
+    if (areas[saved.currentArea].type == "vs") hpMultiplier *= campaignFactor(areas[saved.currentArea].level) * (AJUSTE_CHEFE[saved.currentArea] || 1)
 
     wildPkmnHp =
     (100 + (hpStars * 30)
@@ -845,6 +847,7 @@ function leaveCombat(){
     divPkmn.dataset.pkmnEditor = hatchedPkmn
 
     pkmn[hatchedPkmn].caught++
+    metaEvento("obter")
 
     if (saved.hideGotPkmn == "true" && divTag=="") continue
 
@@ -897,7 +900,7 @@ function leaveCombat(){
         
     // Define a chance: olha para o post-it do Pokémon. Se tiver fromGym, usa 5%. Se não, usa o padrão.
     // O jogo olha se o Pokémon tem o nosso carimbo
-    const chanceFinalShiny = pkmn[i].isGymReward ? (0.05) : shinyPkmnChanceEncounter;
+    const chanceFinalShiny = pkmn[i].isGymReward ? (0.05) : shinyPkmnChanceEncounter * multiplicadorCacada();
 
     // Roda a roleta
     if (rng(chanceFinalShiny) || pkmn[i].shiny === true){ 
@@ -919,6 +922,7 @@ function leaveCombat(){
 
 
     pkmn[i].caught++
+    metaEvento("obter")
     pkmn[i].newPokemon = undefined
 
 
@@ -1250,6 +1254,7 @@ for (let i = activeBars; i < hpBars.length; i++) {
     if (saved.currentArea == areas.frontierSpiralingTower.id) {
     saved.currentSpiralFloor++
     saved.maxSpiralFloor = Math.max(saved.maxSpiralFloor,saved.currentSpiralFloor)
+    torreSubiu(saved.currentSpiralFloor)
     document.getElementById(`spiraling-current-floor`).textContent = `Floor: ${saved.currentSpiralFloor}`
     document.getElementById(`spiraling-highest-floor`).innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48"><defs><mask id="SVGIz3eBe9X"><g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"><path d="M8 44h8m-4 0V4"/><path fill="#555555" d="M40 6H12v16h28l-4-8z"/></g></mask></defs><path fill="currentColor" d="M0 0h48v48H0z" mask="url(#SVGIz3eBe9X)"/></svg>Highest Floor: ${saved.maxSpiralFloor}`
     }
@@ -1280,6 +1285,7 @@ for (let i = activeBars; i < hpBars.length; i++) {
             dropItem()
         }
         if (tryDropMythicBall()) updateItemsGot()
+        selvagemDerrotado()
     }
     //document.getElementById(`pkmn-movebox-wild-${exploreCombatWildTurn}-bar`).style.transition = "0s linear"
     //document.getElementById(`pkmn-movebox-wild-${exploreCombatWildTurn}-bar`).style.width = "0%";

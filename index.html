@@ -448,7 +448,7 @@
             onclick='document.getElementById("tooltipTop").style.display = `none`
         document.getElementById("tooltipTitle").innerHTML = `Game Modifiers`
         document.getElementById("tooltipMid").style.display = `none`
-        document.getElementById("tooltipBottom").innerHTML = `Right Click/Long press to see the details<div id="tooltip-modifiers-list"><div style="pointer-events:none; background:#AD5957; color:white">Desafios</div> <div data-help="ModNuzloke"><span>Modo Nuzlocke</span> <input type="checkbox" id="checkbox-mode-nuzloke" onclick="updateSettings(true)"></div>  <div data-help="ModHard"><span>Modo Difícil</span> <input type="checkbox" id="checkbox-mode-hard" onclick="updateSettings(true)"></div> <div style="pointer-events:none; background:#57AD5D; color:white">Trapaças</div>  <div data-help="ModNoIvs"><span>Sem IVs</span><input type="checkbox" id="checkbox-mode-ivs" onclick="updateSettings(true)"></div>  <div data-help="ModAfk"><span>AFK mais longo</span><input type="checkbox" id="checkbox-mode-afk" onclick="updateSettings(true)"></div> </div>`
+        document.getElementById("tooltipBottom").innerHTML = `Right Click/Long press to see the details<div id="tooltip-modifiers-list"><div style="pointer-events:none; background:#AD5957; color:white">Desafios</div> <div data-help="ModNuzloke"><span>Modo Nuzlocke</span> <input type="checkbox" id="checkbox-mode-nuzloke" onclick="updateSettings(true)"></div>  <div data-help="ModHard"><span>Modo Difícil</span> <input type="checkbox" id="checkbox-mode-hard" onclick="updateSettings(true)"></div> <div style="pointer-events:none; background:#57AD5D; color:white">Facilidades</div>  <div data-help="ModNoIvs"><span>Sem IVs</span><input type="checkbox" id="checkbox-mode-ivs" onclick="updateSettings(true)"></div>  <div data-help="ModAfk"><span>AFK mais longo</span><input type="checkbox" id="checkbox-mode-afk" onclick="updateSettings(true)"></div> </div>`
         openTooltip(); updateSettings()'
         
         >Modificadores</div>
@@ -1036,6 +1036,8 @@ Guia do jogo
 
        </div>
 
+       <div id="hub-menu" style="display: none;" class="season-background"></div>
+
        <div id="gyms-menu" style="display: none;" class="season-background">
         <div id="gyms-menu-header">
             <span data-help="Ginásios">Ginásios
@@ -1451,6 +1453,32 @@ Guia do jogo
         <img src="img/items/friedFood.png"> 38:21
     </div>
 
+    <div id="menu-ocultos" style="display:none">
+        <div class="menu-item" id="menu-item-training" onClick="switchMenu('training')">
+            <img src="img/items/blackBelt.png">
+            <span>Treino</span>
+        </div>
+        <div class="menu-item" id="menu-item-genetics" onClick="switchMenu('genetics')">
+            <img src="img/items/dnaSplicer.png">
+            <span>Genética</span>
+        </div>
+        <div class="menu-item" id="menu-mystery-gift" onClick="claimMysteryGift()">
+            <img src="img/items/gift.png">
+            <span>Mystery Gift</span>
+        </div>
+        <div class="menu-item" id="menu-export-reward" onClick="claimExportReward()">
+            <img src="img/items/parcel.png">
+            <span>Bônus de Backup</span>
+        </div>
+        <div class="menu-item" id="menu-wonder-trade" onClick="wonderTrade()">
+            <img src="img/items/beastball.png">
+            <span>Wonder Trade</span>
+        </div>
+        <div class="menu-item" id="menu-daily-catch" onClick="claimDailyCatch()">
+            <img src="img/items/safariball.png">
+            <span>Captura Diária</span>
+        </div>
+    </div>
     <div id="menu-items">
 
 
@@ -1493,11 +1521,17 @@ Guia do jogo
             <img src="img/items/maxPotion.png">
             <span>Poke-Mart</span>
         </div>
-
-        <div class="menu-item" id="menu-item-training" onClick="switchMenu('training')">
-            <img src="img/items/blackBelt.png">
-            <span>Treino</span>
+        <div class="menu-item" id="menu-item-lab" onClick="abrirHub('lab')">
+            <img src="img/items/dnaSplicer.png" class="menu-icone-img" alt="">
+            <span>Laboratório</span>
         </div>
+        <div class="menu-item" id="menu-item-diario" onClick="abrirHub('diario')">
+            <img src="img/items/bottleCap.png" class="menu-icone-img" alt="">
+            <b id="menu-diario-aviso"></b>
+            <span>Diário</span>
+        </div>
+
+        
 
         <!--
 
@@ -1508,30 +1542,15 @@ Guia do jogo
 
         -->
 
-        <div class="menu-item" id="menu-item-genetics" onClick="switchMenu('genetics')">
-            <img src="img/items/dnaSplicer.png">
-            <span>Genética</span>
-        </div>
+        
 
-        <div class="menu-item" id="menu-mystery-gift" onClick="claimMysteryGift()">
-            <img src="img/items/gift.png">
-            <span>Mystery Gift</span>
-        </div>
+        
 
-        <div class="menu-item" id="menu-export-reward" onClick="claimExportReward()">
-            <img src="img/items/parcel.png">
-            <span>Bônus de Backup</span>
-        </div>
+        
 
-        <div class="menu-item" id="menu-wonder-trade" onClick="wonderTrade()">
-            <img src="img/items/beastball.png">
-            <span>Wonder Trade</span>
-        </div>
+        
 
-        <div class="menu-item" id="menu-daily-catch" onClick="claimDailyCatch()">
-            <img src="img/items/safariball.png">
-            <span>Captura Diária</span>
-        </div>
+        
 
         <!-- <div class="menu-item" id="menu-dimension" onClick="switchMenu('dimension')">
             <img src="img/items/megaChunk.png">
@@ -1561,6 +1580,7 @@ Guia do jogo
 
 
         
+        <div id="menu-proximo"></div>
     </div>
 
     </div></div>
@@ -1719,6 +1739,9 @@ Guia do jogo
 <script src="scripts/nav.js"></script>
 <script src="scripts/shiny.js"></script>
 <script src="scripts/natures.js"></script>
+<script src="scripts/jogo/metas.js"></script>
+<script src="scripts/jogo/diario.js"></script>
+<script src="scripts/jogo/retorno.js"></script>
 <script src="scripts/HackTimer.js"></script>
 <script src="scripts/fuse.js"></script>
 

@@ -25,6 +25,10 @@ function campaignFactor(level) {
     return 1.15; // o fim de jogo já era difícil
 }
 
+// chefes que ficavam impossíveis com o multiplicador cheio
+const AJUSTE_CHEFE = { vsPokemonProfessorOak: 0.65 };
+
 function enemyDamageFactor(area) {
+    if (area === areas.vsPokemonProfessorOak) return 0.88;
     return area?.type === "vs" ? 1 + (campaignFactor(area.level) - 1) / 2 : 1;
 }

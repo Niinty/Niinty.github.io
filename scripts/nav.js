@@ -1,6 +1,6 @@
 // Navegação entre telas: um único botão "Voltar" que sobe um nível por vez.
 const NAV_SCREENS = ["explore-menu", "vs-menu", "gyms-menu", "legends-menu", "item-menu", "team-menu",
-    "pokedex-menu", "shop-menu", "training-menu", "genetics-menu", "dictionary-menu", "guide-menu", "settings-menu"]
+    "pokedex-menu", "shop-menu", "training-menu", "genetics-menu", "dictionary-menu", "guide-menu", "settings-menu", "hub-menu"]
 
 const navEl = id => document.getElementById(id)
 const navShown = el => !!el && el.style.display !== "none" && getComputedStyle(el).display !== "none"

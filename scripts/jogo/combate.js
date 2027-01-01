@@ -413,6 +413,8 @@ function exploreCombatPlayer() {
 
         if ( nextMove.id == move.freezeDry.id && pkmn[saved.currentPkmn].type.includes("water") ) typeMultiplier *= 1.5
 
+        if (totalPower > 0 && nextMove.power > 0) mostrarEficacia(typeMultiplier)
+
 
         totalPower *= typeMultiplier
 

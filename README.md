@@ -16,3 +16,7 @@ Jogo Pokémon idle em HTML, CSS e JavaScript puro. O progresso fica no navegador
 A ordem dos `<script>` no `index.html` importa: não troque sem testar.
 
 Antes de publicar, rode `node tools/verificar.js` (precisa responder "Tudo certo.").
+
+- `scripts/jogo/metas.js`: missões diárias, marcos da Pokédex, prêmios da Torre e caçada de Shiny.
+- `scripts/jogo/diario.js`: telas Diário e Laboratório e liberação gradual do menu.
+- `scripts/jogo/retorno.js`: aviso de golpe super efetivo, motivo da derrota e resumo do tempo fora.

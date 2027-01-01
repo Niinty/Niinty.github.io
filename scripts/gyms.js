@@ -5,11 +5,19 @@
  * =============================================================================
  */
 
-const GYM_BASE_HP_MULTIPLIER = 4
 
-// Configurações de Dificuldade Customizável (Ajuste aqui como quiser)
-const GYM_CUSTOM_LEVEL = 150       // Nível fixo ou base para os líderes sorteados
-const GYM_CUSTOM_HP_MULT = 20      // Multiplicador de HP customizado para o desafio
+// Dificuldade por região: nível e multiplicador de HP do primeiro ao último líder.
+const GYM_CURVA = {
+    kanto:  { nivel: [10, 55],   hp: [2, 3.2] },
+    johto:  { nivel: [55, 75],   hp: [3.2, 3.8] },
+    hoenn:  { nivel: [72, 90],   hp: [3.8, 4.2] },
+    sinnoh: { nivel: [88, 100],  hp: [4.2, 4.8] },
+    unova:  { nivel: [100, 112], hp: [4.8, 5.3] },
+    kalos:  { nivel: [112, 122], hp: [5.3, 5.8] },
+    alola:  { nivel: [122, 134], hp: [5.8, 6.5] },
+    galar:  { nivel: [134, 142], hp: [6.5, 7.2] },
+    paldea: { nivel: [142, 150], hp: [7.2, 8] },
+};
 
 // Regiões disponíveis no menu de Ginásios
 const GYM_REGIONS = [
@@ -25,12 +33,9 @@ const GYM_REGIONS = [
     { id: "paldea", name: "Paldea", color: "#E07B5A", icon: "🟠" },
 ];
 
-// Estado interno — Armazena o líder atualmente sorteado
-var _currentRandomGymLeader = null;
+// Região aberta na tela de insígnias
+var _regiaoAberta = null;
 
-const GYM_LEVEL_CAP = 300
-const GYM_SCALE_PER_DEFEAT = 1.02 
-const GYM_BADGE_DROP_CHANCE = 0.3 
 
 const GYMS_LEADERS = [
     {
@@ -1546,57 +1551,86 @@ const GYMS_LEADERS = [
     
 ]
 
-function getGymMaxDifficulty() {
-    return typeof tier4difficulty !== "undefined" ? tier4difficulty : 600
+function gymsDaRegiao(regiao) {
+    return GYMS_LEADERS.filter(g => g.region === regiao)
 }
 
-function getGymDefeatCount(area) {
-    return area.gymDefeatCount || 0
+// nível, HP e tamanho do time de um líder, pela posição dele no mapa
+function gymStats(gym) {
+    const lista = gymsDaRegiao(gym.region)
+    const i = lista.indexOf(gym)
+    const t = lista.length > 1 ? i / (lista.length - 1) : 1
+    const c = GYM_CURVA[gym.region] || GYM_CURVA.paldea
+    return {
+        nivel: Math.round(c.nivel[0] + (c.nivel[1] - c.nivel[0]) * t),
+        hp: +(c.hp[0] + (c.hp[1] - c.hp[0]) * t).toFixed(1),
+        // em Kanto os primeiros líderes usam menos Pokémon
+        time: gym.region === "kanto" ? Math.min(6, 2 + Math.floor(i / 2)) : 6,
+    }
 }
 
-// Retorna a dificuldade customizada definida no topo do script
 function getGymEffectiveLevel(area) {
-    return GYM_CUSTOM_LEVEL;
+    return area.level
 }
 
 function getGymEffectiveHpMultiplier(area) {
-    return GYM_CUSTOM_HP_MULT;
+    return area.gymHp
 }
 
-// Sorteia um líder de qualquer região da lista global GYMS_LEADERS
-function rollRandomGymLeader() {
-    const randomIndex = Math.floor(Math.random() * GYMS_LEADERS.length);
-    _currentRandomGymLeader = GYMS_LEADERS[randomIndex];
+const temInsignia = gym => areas[gym.areaId]?.defeated === true
+const regiaoCompleta = regiao => gymsDaRegiao(regiao).every(temInsignia)
+const regioesComGym = () => GYM_REGIONS.filter(r => gymsDaRegiao(r.id).length > 0)
+
+function regiaoAberta(regiao) {
+    const lista = regioesComGym()
+    const i = lista.findIndex(r => r.id === regiao)
+    return i <= 0 || regiaoCompleta(lista[i - 1].id) || gymsDaRegiao(regiao).some(temInsignia)
 }
+
+function gymAberto(gym) {
+    if (temInsignia(gym)) return true
+    const lista = gymsDaRegiao(gym.region)
+    const i = lista.indexOf(gym)
+    return regiaoAberta(gym.region) && (i === 0 || temInsignia(lista[i - 1]))
+}
+
+function darPremio(premio) {
+    for (const [id, qtd] of Object.entries(premio)) {
+        if (!item[id]) continue
+        item[id].got += qtd
+        item[id].newItem += qtd
+    }
+}
+
+const PREMIO_REGIAO = { blackApricorn: 5, goldenBottleCap: 15, bottleCap: 25 }
 
 function onGymLeaderDefeated(area) {
-    // 1. Drop Garantido do Ticket
-    const ticketId = "autoRefightTicket";
-    if (item[ticketId] !== undefined) {
-        item[ticketId].got++;
-        item[ticketId].newItem++;
+    const gym = GYMS_LEADERS.find(g => areas[g.areaId] === area)
+    const primeira = !area.defeated
+
+    darPremio({ autoRefightTicket: 1 })
+
+    // um Pokémon do líder vem como recompensa, com chance maior de Shiny
+    const slots = []
+    for (let i = 1; i <= 6; i++) if (area.team?.[`slot${i}`]) slots.push(area.team[`slot${i}`])
+    if (slots.length > 0) {
+        const escolhido = slots[Math.floor(Math.random() * slots.length)]
+        escolhido.newPokemon = true
+        escolhido.isGymReward = true
     }
 
-    // 2. Identifica o Pokémon da recompensa e CARIMBA ele
-    if (area.team) {
-        const validSlots = [];
-        for (let i = 1; i <= 6; i++) {
-            if (area.team[`slot${i}`]) {
-                validSlots.push(area.team[`slot${i}`]);
-            }
-        }
+    area.gymDefeatCount = (area.gymDefeatCount || 0) + 1
+    area.defeated = true
 
-        if (validSlots.length > 0) {
-            const chosenPkmn = validSlots[Math.floor(Math.random() * validSlots.length)];
-            
-            chosenPkmn.newPokemon = true; // O sinalizador original do seu jogo
-            chosenPkmn.isGymReward = true; // O NOSSO carimbo para os 10%
+    if (gym && primeira) {
+        darPremio({ bottleCap: 3, goldenBottleCap: 2 })
+        saved.premiosRegiao ??= {}
+        if (regiaoCompleta(gym.region) && !saved.premiosRegiao[gym.region]) {
+            saved.premiosRegiao[gym.region] = true
+            darPremio(PREMIO_REGIAO)
+            if (typeof aviso === "function") aviso(`Todas as insígnias de ${GYM_REGIONS.find(r => r.id === gym.region).name}! Prêmio especial na mochila.`)
         }
     }
-
-    area.gymDefeatCount = getGymDefeatCount(area) + 1;
-    area.defeated = true;
-    _currentRandomGymLeader = null;
 }
 
 /** Força o registro inicial de todas as áreas */
@@ -1604,111 +1638,72 @@ function registerGymLeaders() {
     for (const gym of GYMS_LEADERS) {
         let area = areas[gym.areaId]
         if (!area) {
-            areas[gym.areaId] = buildGymAreaFromConfig(gym)
-            area = areas[gym.areaId]
-            area.id = gym.areaId
+            area = areas[gym.areaId] = { id: gym.areaId, defeated: false, gymDefeatCount: 0 }
         }
-        area.isGym = true
-        area.trainer = true
-        area.type = "vs"
-        area.team = gym.team
-        area.name = gym.name
-        area.sprite = gym.sprite
-        area.background = gym.background
-        area.level = GYM_CUSTOM_LEVEL
+        const st = gymStats(gym)
+        const time = {}
+        for (let i = 1; i <= st.time; i++) {
+            if (!gym.team[`slot${i}`]) continue
+            time[`slot${i}`] = gym.team[`slot${i}`]
+            time[`slot${i}Moves`] = gym.team[`slot${i}Moves`]
+        }
+        Object.assign(area, { isGym: true, trainer: true, type: "vs", team: time, name: gym.name,
+            sprite: gym.sprite, background: gym.background, level: st.nivel, gymHp: st.hp })
     }
 }
 
-function buildGymAreaFromConfig(gym) {
-    return {
-        name: gym.name || "Gym Leader",
-        background: gym.background || "gym",
-        sprite: gym.sprite || "brock",
-        trainer: true,
-        type: "vs",
-        level: GYM_CUSTOM_LEVEL,
-        gymDefeatCount: 0,
-        team: gym.team
-    }
+function enfrentarGym(areaId) {
+    saved.currentAreaBuffer = areaId
+    document.getElementById("preview-team-exit").style.display = "flex"
+    document.getElementById("team-menu").style.zIndex = "50"
+    document.getElementById("team-menu").style.display = "flex"
+    document.getElementById("menu-button-parent").style.display = "none"
+    updatePreviewTeam()
+    afkSeconds = 0
+    document.getElementById("gyms-menu").style.display = "none"
 }
 
-/** Renderiza a tela de Boss Roulette (Líder de Ginásio Aleatório) */
+/** Tela do mapa de insígnias */
 function updateGyms() {
     const listing = document.getElementById("gyms-listing")
     if (!listing) return
-
     listing.innerHTML = ""
     document.getElementById("gyms-menu-header").style.backgroundImage = "url(img/bg/gym.png)"
 
-    // Se não houver um líder sorteado no momento, sorteia um agora
-    if (!_currentRandomGymLeader) {
-        rollRandomGymLeader();
-    }
+    const regioes = regioesComGym()
+    if (!_regiaoAberta) _regiaoAberta = (regioes.find(r => !regiaoCompleta(r.id)) || regioes[0]).id
 
-    const gym = _currentRandomGymLeader;
-    const area = areas[gym.areaId];
+    const total = GYMS_LEADERS.filter(temInsignia).length
+    const abas = regioes.map(r => {
+        const aberta = regiaoAberta(r.id)
+        return `<button type="button" class="gym-aba${r.id === _regiaoAberta ? " ativa" : ""}${aberta ? "" : " travada"}" data-regiao="${r.id}">${aberta ? "" : "🔒 "}${r.name}${regiaoCompleta(r.id) ? " ✔" : ""}</button>`
+    }).join("")
 
-    // Cria container para centralizar a interface da Roleta
-    const rouletteContainer = document.createElement("div");
-    rouletteContainer.style.cssText = "display:flex; flex-direction:column; gap:12px; padding:12px; align-items:center;"
+    const lista = gymsDaRegiao(_regiaoAberta)
+    const feitas = lista.filter(temInsignia).length
+    const cartoes = lista.map(gym => {
+        const st = gymStats(gym)
+        const aberto = gymAberto(gym)
+        const ganho = temInsignia(gym)
+        return `<div class="gym-cartao${aberto ? "" : " travado"}${ganho ? " ganho" : ""}" data-gym="${gym.areaId}"${aberto ? ` data-trainer="${gym.areaId}"` : ""}>
+            <img class="sprite-trim" src="img/trainers/${gym.sprite}.png" alt="">
+            <div><strong>${aberto ? gym.name : "???"}</strong><span>${gym.city || ""}</span>
+            <small>Nível ${st.nivel} · ${st.time} Pokémon</small></div>
+            <b>${ganho ? "🏅" : aberto ? "Lutar" : "🔒"}</b></div>`
+    }).join("")
 
-    // Texto informativo superior
-    const infoText = document.createElement("div");
-    infoText.style.cssText = "font-size:1rem; text-align:center; color:var(--light2);"
-    const regionConfig = GYM_REGIONS.find(r => r.id === gym.region);
-    infoText.textContent = `Um desafiante de ${regionConfig ? regionConfig.name : gym.region} apareceu!`;
-    rouletteContainer.appendChild(infoText);
+    const premio = saved.premiosRegiao?.[_regiaoAberta] ? "Prêmio da região recebido ✔"
+        : "Complete a região: 5 Black Apricorns, 15 Golden Bottle Caps e 25 Bottle Caps"
 
-    // Renderiza o card do líder sorteado
-    const divAreas = document.createElement("div")
-    divAreas.className = "vs-card"
-    divAreas.dataset.trainer = gym.areaId
-    divAreas.style.width = "100%"
+    listing.innerHTML = `<div class="gym-mapa">
+        <div class="gym-abas">${abas}</div>
+        <div class="gym-resumo"><strong>${feitas}/${lista.length} insígnias</strong> <span>(${total}/${GYMS_LEADERS.length} no total)</span>
+            <div class="meta-barra"><i style="width:${100 * feitas / lista.length}%"></i></div><small>${premio}</small></div>
+        ${regiaoAberta(_regiaoAberta) ? "" : `<div class="gym-resumo">Complete a região anterior para abrir esta.</div>`}
+        ${cartoes}</div>`
 
-    divAreas.addEventListener("click", () => {
-        saved.currentAreaBuffer = gym.areaId
-        document.getElementById("preview-team-exit").style.display = "flex"
-        document.getElementById("team-menu").style.zIndex = "50"
-        document.getElementById("team-menu").style.display = "flex"
-        document.getElementById("menu-button-parent").style.display = "none"
-        updatePreviewTeam()
-        afkSeconds = 0
-        document.getElementById("gyms-menu").style.display = "none"
-    })
-
-    const regionColor = regionConfig ? regionConfig.color : "#888888";
-
-    divAreas.innerHTML = `
-        <span class="hitbox"></span>
-        <img class="vs-card-flair" src="img/icons/pokeball.svg">
-        <div class="vs-card-bg" style="border-left: 5px solid ${regionColor}"></div>
-        <span class="explore-ticket-left" style="z-index: 2;">
-            <span style="font-size:1.3rem">${area.name}</span>
-            <span style="font-size:0.9rem; opacity:0.85">${gym.city || ""}</span>
-            <span>
-                <strong style="font-size:1rem; background:#8B6914">Nível ${GYM_CUSTOM_LEVEL}</strong>
-                <strong style="font-size:0.85rem; background:#725AA4; margin-left:0.2rem">HP x${GYM_CUSTOM_HP_MULT}</strong>
-            </span>
-        </span>
-        <div></div>
-        <div class="vs-card-left">
-            <img class="sprite-trim" src="img/trainers/${area.sprite}.png">
-        </div>
-    `
-    rouletteContainer.appendChild(divAreas);
-
-    // Botão para sortear outro oponente (Reroll)
-    const rerollBtn = document.createElement("div");
-    rerollBtn.className = "custom-challenge-button";
-    rerollBtn.style.cssText = "background:var(--light2); color:var(--dark1); width:100%; padding:0.6rem 0; cursor:pointer;"
-    rerollBtn.textContent = "Sortear outro líder";
-    rerollBtn.onclick = function() {
-        rollRandomGymLeader();
-        updateGyms();
-    }
-    rouletteContainer.appendChild(rerollBtn);
-
-    listing.appendChild(rouletteContainer);
+    listing.querySelectorAll(".gym-aba").forEach(b => b.onclick = () => { _regiaoAberta = b.dataset.regiao; updateGyms() })
+    listing.querySelectorAll(".gym-cartao:not(.travado)").forEach(c => c.onclick = () => enfrentarGym(c.dataset.gym))
 }
 
 // Inicializa

@@ -219,6 +219,7 @@ if (mod==="end"){
 
 
     let summaryTags = ""
+    metaEvento("genetica")
 
     pkmn[saved.geneticHost].level = 1
     pkmn[saved.geneticHost].exp = 1
@@ -936,31 +937,8 @@ function returnHighestStat(pokemon) { //ignores hp bst, used for beast boost etc
 }
 
 
-function debugSetIvs(number){
-    for (const i in pkmn){
-        pkmn[i].ivs.hp = number
-        pkmn[i].ivs.atk = number
-        pkmn[i].ivs.def = number
-        pkmn[i].ivs.sdef = number
-        pkmn[i].ivs.satk = number
-        pkmn[i].ivs.spe = number
-    }
-}
 
-function debugGetPkmn(level,mod){
-    for (const i in pkmn){
-        givePkmn(pkmn[i],level)
-        if (mod === "shiny") pkmn[i].shiny = true
-        if (mod === "ha") pkmn[i].hiddenAbilityUnlocked = true
-        if (mod === "starsign") pkmn[i].starsignList = [`sol`,`luna`,`pluto`,`ceres`,`terra`,`eris`]
-    }
-}
 
-function debugGetItems(){
-    for (const i in item){
-        item[i].got = 999
-    }
-}
 
 
 function testAbility(target,id){
