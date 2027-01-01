@@ -1,7 +1,7 @@
 // Lendários e Míticos: recebem a "aura" em batalha (causam mais dano e sofrem menos).
 const AURA = {
-    mythical:  { name: "Mítico",   deals: 1.25, takes: 0.80 },
-    legendary: { name: "Lendário", deals: 1.15, takes: 0.88 },
+    mythical:  { name: "Mythical",   deals: 1.25, takes: 0.80 },
+    legendary: { name: "Legendary", deals: 1.15, takes: 0.88 },
 };
 
 const MYTHICAL_IDS = ["mew","celebi","jirachi","deoxys","deoxysAttack","deoxysDefense","deoxysSpeed","phione","manaphy","darkrai","megaDarkrai","shaymin","shayminSky","arceus","victini","keldeo","keldeoResolute","meloetta","meloettaPirouette","genesect","diancie","megaDiancie","hoopa","hoopaUnbound","volcanion","magearna","magearnaOriginal","megaMagearna","megaMagearnaOriginal","marshadow","zeraora","megaZeraora","meltan","melmetal","melmetalGmax","zarude","zarudeDada","pecharunt"];

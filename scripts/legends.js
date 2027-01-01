@@ -2194,7 +2194,7 @@ var _legendsTimerInterval = null;
 
 function openLegendsMenu() {
     _legendsCurrentRegion = null;
-    _openLegendsScreen("Lendários", _buildRegionTickets());
+    _openLegendsScreen("Legends", _buildRegionTickets());
 }
 
 function openLegendsRegion(regionId) {
@@ -2250,7 +2250,7 @@ function _buildRegionTickets() {
             '<span class="hitbox"></span>' +
             '<div class="explore-ticket-left">' +
                 '<span class="legends-name">' + region.name + '</span>' +
-                '<strong>' + (soon ? 'Em breve' : list.length + ' Lendários' + (active ? ' · ' + active + (active > 1 ? ' liberados' : ' liberado') : '')) + '</strong>' +
+                '<strong>' + (soon ? 'Em breve' : list.length + ' Legends' + (active ? ' · ' + active + (active > 1 ? ' liberados' : ' liberado') : '')) + '</strong>' +
             '</div>' +
             '<div class="explore-ticket-right legends-ticket-right">' +
                 (soon ? '' : '<div class="explore-ticket-bg"></div><img class="explore-ticket-sprite sprite-trim" src="' + _legendSprite(list[0].id) + '">') +
@@ -2261,7 +2261,7 @@ function _buildRegionTickets() {
 
 function _legendButtonLabel(legend) {
     if (!_isLegendActive(legend.id)) return "Liberar: " + legend.unlockCost + " Apricorn" + (legend.unlockCost > 1 ? "s" : "");
-    if (saved.currentArea === LEGENDS_AREA_PREFIX + legend.id) return "Voltar à batalha";
+    if (saved.currentArea === LEGENDS_AREA_PREFIX + legend.id) return "Back to battle";
     if (saved.currentArea !== undefined) return "Termine a batalha atual";
     return "Batalhar";
 }
@@ -2348,21 +2348,21 @@ function _showLegendUnlockConfirm(legendId) {
     var have     = _getApricornCount();
 
     if (have < legend.unlockCost) {
-        _showLegendToast("Black Apricorns insuficientes (precisa de " + legend.unlockCost + ", você tem " + have + ")", "error");
+        _showLegendToast("Not enough Black Apricorns (need " + legend.unlockCost + ", have " + have + ")", "error");
         return;
     }
 
     // A tela continua aberta por baixo: fechar o aviso devolve para a região
     document.getElementById("tooltipTop").style.display = "none";
-    document.getElementById("tooltipTitle").innerHTML = "Lendários";
+    document.getElementById("tooltipTitle").innerHTML = "Legends";
     document.getElementById("tooltipMid").innerHTML = `
         <div style="display:flex; flex-direction:column; align-items:center; gap:10px; padding:10px 0">
             <img src="img/pkmn/sprite/${legendId}.png" style="width:64px; image-rendering:pixelated">
             <div style="font-size:1rem; font-weight:700">${pkmnName}</div>
             <div style="font-size:0.85rem; opacity:0.8; text-align:center">
-                Gastar <strong>${legend.unlockCost} Black Apricorn(s)</strong> para liberar ${pkmnName} por <strong>72 horas</strong>?
+                Gastar <strong>${legend.unlockCost} Black Apricorn(s)</strong> to release ${pkmnName} por <strong>72 horas</strong>?
             </div>
-            <div style="font-size:0.8rem; opacity:0.6">Você tem: ${have} Black Apricorn(s)</div>
+            <div style="font-size:0.8rem; opacity:0.6">You have: ${have} Black Apricorn(s)</div>
         </div>
     `;
     document.getElementById("tooltipBottom").innerHTML = `
@@ -2389,7 +2389,7 @@ function _confirmLegendUnlock(legendId) {
         else openLegendsMenu();
         _showLegendToast(pkmnName + " liberado por 72 horas!", "success");
     } else {
-        _showLegendToast("Não foi possível desbloquear. Confira suas Black Apricorns.", "error");
+        _showLegendToast("Could not unlock. Check your Black Apricorns.", "error");
     }
 }
 
@@ -2404,7 +2404,7 @@ function _startLegendBattle(legendId) {
 
     // Bloqueia se já estiver em batalha (Wild, VS, Frontier, etc.)
     if (saved.currentArea !== undefined) {
-        _showLegendToast("Termine a batalha atual antes de desafiar um lendário!", "error");
+        _showLegendToast("Finish the current battle before challenging a legend!", "error");
         return;
     }
 
@@ -2552,5 +2552,5 @@ function legendsLoad(dataObj) {
 function registerLegends() {
     initLegendsData();
     registerLegendAreas();
-    console.log("[Legends] Sistema inicializado. Lendários registrados:", LEGENDS_LIST.map(function(l){ return l.id; }));
+    console.log("[Legends] System started. Legends registered:", LEGENDS_LIST.map(function(l){ return l.id; }));
 }

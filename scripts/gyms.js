@@ -45,7 +45,7 @@ const GYMS_LEADERS = [
         city: "Pewter City",
         sprite: "brock",
         background: "gym",
-        description: "Especialista em Pokémon do tipo Pedra.",
+        description: "Rock-type Pokémon specialist.",
         team: {
             slot1 : pkmn.onix, slot1Moves : [move.rockWrecker.id, move.stoneEdge.id, move.powerGem.id, move.rockSlide.id],
             slot2 : pkmn.golem, slot2Moves : [move.meteorBeam.id, move.powerGem.id, move.rockSlide.id, move.smackDown.id],
@@ -62,7 +62,7 @@ const GYMS_LEADERS = [
         city: "Cerulean City",
         sprite: "misty",
         background: "gym",
-        description: "Especialista em Pokémon do tipo Água.",
+        description: "Water-type Pokémon specialist.",
         team: {
             slot1 : pkmn.lapras, slot1Moves : [move.iceBall.id, move.surf.id, move.glaciate.id, move.scald.id],
             slot2 : pkmn.cloyster, slot2Moves : [move.glaciate.id, move.mountainGale.id, move.snipeShot.id, move.tripleAxel.id],
@@ -79,7 +79,7 @@ const GYMS_LEADERS = [
         city: "Vermilion City",
         sprite: "ltsurge",
         background: "gym",
-        description: "Especialista em Pokémon do tipo Electric.",
+        description: "Electric-type Pokémon specialist.",
         team: {
             slot1 : pkmn.raichu, slot1Moves : [move.thunder.id, move.boltStrike.id, move.thunderPunch.id, move.wildCharge.id],
             slot2 : pkmn.jolteon, slot2Moves : [move.zapCannon.id, move.wildCharge.id, move.electroBall.id, move.voltTackle.id],
@@ -96,7 +96,7 @@ const GYMS_LEADERS = [
         city: "Celadon City",
         sprite: "erika",
         background: "gym",
-        description: "Especialista em Pokémon do tipo Grass.",
+        description: "Grass-type Pokémon specialist.",
         team: {
             slot1 : pkmn.vileplume, slot1Moves : [move.trailblaze.id, move.sludge.id, move.razorLeaf.id, move.chloroblast.id],
             slot2 : pkmn.venusaur, slot2Moves : [move.seedFlare.id, move.toxic.id, move.cottonGuard.id, move.trailblaze.id],
@@ -113,7 +113,7 @@ const GYMS_LEADERS = [
         city: "Fuchsia City",
         sprite: "koga",
         background: "gym",
-        description: "Especialista em Pokémon do tipo Poison.",
+        description: "Poison-type Pokémon specialist.",
         team: {
             slot1 : pkmn.gengar, slot1Moves : [move.moongeistBeam.id, move.toxic.id, move.phantomForce.id, move.venoshock.id],
             slot2 : pkmn.muk, slot2Moves : [move.sludge.id, move.hyperBeam.id, move.toxic.id, move.crossPoison.id],
@@ -130,7 +130,7 @@ const GYMS_LEADERS = [
         city: "Fuchsia City",
         sprite: "janine",
         background: "gym",
-        description: "Especialista em Pokémon do tipo Poison.",
+        description: "Poison-type Pokémon specialist.",
         team: {
             slot1 : pkmn.weezing, slot1Moves : [move.sludgeBomb.id, move.toxic.id, move.crossPoison.id, move.venoshock.id],
             slot2 : pkmn.victreebel, slot2Moves : [move.sludge.id, move.drumBeating.id, move.poisonJab.id, move.trailblaze.id],
@@ -147,7 +147,7 @@ const GYMS_LEADERS = [
         city: "Saffron City",
         sprite: "sabrina",
         background: "gym",
-        description: "Especialista em Pokémon do tipo Psychic.",
+        description: "Psychic-type Pokémon specialist.",
         team: {
             slot1 : pkmn.alakazam, slot1Moves : [move.amnesia.id, move.psychic.id, move.twinBeam.id, move.kinesis.id],
             slot2 : pkmn.starmie, slot2Moves : [move.amnesia.id, move.lusterPurge.id, move.surf.id, move.prismaticLaser.id],
@@ -164,7 +164,7 @@ const GYMS_LEADERS = [
         city: "Cinnabar City",
         sprite: "blaine",
         background: "gym",
-        description: "Especialista em Pokémon do tipo Fire.",
+        description: "Fire-type Pokémon specialist.",
         team: {
             slot1 : pkmn.charizard, slot1Moves : [move.flamethrower.id, move.firePunch.id, move.fireBlast.id, move.flareBlitz.id],
             slot2 : pkmn.arcanine, slot2Moves : [move.fireFang.id, move.fireSpin.id, move.flamethrower.id, move.flareBlitz.id],
@@ -182,7 +182,7 @@ const GYMS_LEADERS = [
         sprite: "giovanni",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Ground.",
+        description: "Ground-type Pokémon specialist.",
         team: {
             slot1 : pkmn.nidoking, slot1Moves : [move.crossPoison.id,move.poisonClaw.id, move.sludgeWave.id, move.toxicThread.id],
             slot2 : pkmn.golem, slot2Moves : [move.highHorsepower.id, move.earthquake.id, move.magnitude.id, move.sandstorm.id],
@@ -201,7 +201,7 @@ const GYMS_LEADERS = [
         sprite: "cissy",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Water.",
+        description: "Water-type Pokémon specialist.",
         team: {
             slot1 : pkmn.lapras, slot1Moves : [move.iceBall.id, move.surf.id, move.glaciate.id, move.scald.id],
             slot2 : pkmn.cloyster, slot2Moves : [move.glaciate.id, move.mountainGale.id, move.snipeShot.id, move.tripleAxel.id],
@@ -221,7 +221,7 @@ const GYMS_LEADERS = [
         sprite: "falkner",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Flying.",
+        description: "Flying-type Pokémon specialist.",
         team: {
             slot1: pkmn.skarmory, slot1Moves: [move.flyingPress.id, move.aeroblast.id, move.braveBird.id, move.hurricane.id],
             slot2: pkmn.crobat, slot2Moves: [move.bounce.id, move.fly.id, move.drillPeck.id, move.aeroblast.id],
@@ -239,7 +239,7 @@ const GYMS_LEADERS = [
         sprite: "bugsy",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Inseto.",
+        description: "Bug-type Pokémon specialist.",
         team: {
             slot1: pkmn.scizor, slot1Moves: [move.xScissor.id, move.silverWind.id, move.bugBuzz.id, move.struggleBug.id],
             slot2: pkmn.heracross, slot2Moves: [move.noRetreat.id, move.signalBeam.id, move.megahorn.id, move.attackOrder.id],
@@ -257,7 +257,7 @@ const GYMS_LEADERS = [
         sprite: "whitney",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Normal.",
+        description: "Normal-type Pokémon specialist.",
         team: {
             slot1: pkmn.miltank, slot1Moves: [move.hyperDrill.id, move.triAttack.id, move.relicSong.id, move.howl.id],
             slot2: pkmn.blissey, slot2Moves: [move.populationBomb.id, move.beakBlast.id, move.crushGrip.id, move.revelationDance.id],
@@ -275,7 +275,7 @@ const GYMS_LEADERS = [
         sprite: "morty",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Ghost.",
+        description: "Ghost-type Pokémon specialist.",
         team: {
             slot1: pkmn.shedinja, slot1Moves: [move.shadowForce.id, move.moongeistBeam.id, move.spectralThief.id, move.phantomForce.id],
             slot2: pkmn.misdreavus, slot2Moves: [move.rageFist.id, move.shadowBall.id, move.trickOrTreat.id, move.mysticalPower.id],
@@ -293,7 +293,7 @@ const GYMS_LEADERS = [
         sprite: "chuck",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Lutador.",
+        description: "Fighting-type Pokémon specialist.",
         team: {
             slot1: pkmn.heracross, slot1Moves: [move.noRetreat.id, move.signalBeam.id, move.megahorn.id, move.attackOrder.id],
             slot2: pkmn.ursaring, slot2Moves: [move.relicSong.id, move.hyperDrill.id, move.beakBlast.id, move.crushGrip.id],
@@ -312,7 +312,7 @@ const GYMS_LEADERS = [
         sprite: "jasmine",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Steel.",
+        description: "Steel-type Pokémon specialist.",
         team: {
             slot1: pkmn.steelix, slot1Moves: [move.anchorShot.id, move.earthquake.id, move.sunsteelStrike.id, move.dig.id],
             slot2: pkmn.scizor, slot2Moves: [move.xScissor.id, move.silverWind.id, move.bugBuzz.id, move.struggleBug.id],
@@ -331,7 +331,7 @@ const GYMS_LEADERS = [
         sprite: "pryce",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Ice.",
+        description: "Ice-type Pokémon specialist.",
         team: {
             slot1: pkmn.delibird, slot1Moves: [move.iceBall.id, move.glaciate.id, move.iceHammer.id, move.freezeDry.id],
             slot2: pkmn.lapras, slot2Moves: [move.snowscape.id, move.tripleAxel.id, move.glaciate.id, move.surf.id],
@@ -350,7 +350,7 @@ const GYMS_LEADERS = [
         sprite: "clair",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Dragon.",
+        description: "Dragon-type Pokémon specialist.",
         team: {
             slot1: pkmn.kingdra, slot1Moves: [move.hydroCannon.id, move.surf.id, move.spacialRend.id, move.scald.id],
             slot2: pkmn.charizard, slot2Moves: [move.dragonDarts.id, move.roarOfTime.id, move.torchSong.id, move.blueFlare.id],
@@ -370,7 +370,7 @@ const GYMS_LEADERS = [
         sprite: "roxanne",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Rock.",
+        description: "Rock-type Pokémon specialist.",
         team: {
             slot1: pkmn.cradily, slot1Moves: [move.rockWrecker.id, move.barrage.id, move.stoneEdge.id, move.cottonGuard.id],
             slot2: pkmn.aggron, slot2Moves: [move.rockPolish.id, move.gigatonHammer.id, move.stoneEdge.id, move.sunsteelStrike.id],
@@ -389,7 +389,7 @@ const GYMS_LEADERS = [
         sprite: "brawly",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Lutador.",
+        description: "Fighting-type Pokémon specialist.",
         team: {
             slot1: pkmn.breloom, slot1Moves: [move.drumBeating.id, move.thunderousKick.id, move.tropKick.id, move.dynamicPunch.id],
             slot2: pkmn.hariyama, slot2Moves: [move.meteorAssault.id, move.closeCombat.id, move.noRetreat.id, move.ironDefense.id],
@@ -408,7 +408,7 @@ const GYMS_LEADERS = [
         sprite: "wattson",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Electric.",
+        description: "Electric-type Pokémon specialist.",
         team: {
             slot1: pkmn.manectric, slot1Moves: [move.zingZap.id, move.voltTackle.id, move.thunderCage.id, move.auraWheel.id],
             slot2: pkmn.plusle, slot2Moves: [move.boltStrike.id, move.zapCannon.id, move.ionise.id, move.electroBall.id],
@@ -427,7 +427,7 @@ const GYMS_LEADERS = [
         sprite: "flannery",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Fire.",
+        description: "Fire-type Pokémon specialist.",
         team: {
             slot1: pkmn.blaziken, slot1Moves: [move.bitterBlade.id, move.thunderousKick.id, move.vCreate.id, move.dynamicPunch.id],
             slot2: pkmn.torkoal, slot2Moves: [move.willOWisp.id, move.pyroBall.id, move.mindBlown.id, move.inferno.id],
@@ -445,7 +445,7 @@ const GYMS_LEADERS = [
         sprite: "norman",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Normal.",
+        description: "Normal-type Pokémon specialist.",
         team: {
             slot1: pkmn.slaking, slot1Moves: [move.howl.id, move.beakBlast.id, move.gigaImpact.id, move.meFirst.id],
             slot2: pkmn.exploud, slot2Moves: [move.crushGrip.id, move.boomburst.id, move.headCharge.id, move.acupressure.id],
@@ -463,7 +463,7 @@ const GYMS_LEADERS = [
         sprite: "winona",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Flying.",
+        description: "Flying-type Pokémon specialist.",
         team: {
             slot1: pkmn.pelipper, slot1Moves: [move.tripleDive.id, move.aeroblast.id, move.razorShell.id, move.chatter.id],
             slot2: pkmn.swellow, slot2Moves: [move.headCharge.id, move.fly.id, move.meFirst.id, move.braveBird.id],
@@ -481,7 +481,7 @@ const GYMS_LEADERS = [
         sprite: "tateandliza",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Psychic.",
+        description: "Psychic-type Pokémon specialist.",
         team: {
             slot1: pkmn.claydol, slot1Moves: [move.psyshieldBash.id, move.boneRush.id, move.mistBall.id, move.sandsearStorm.id],
             slot2: pkmn.metagross, slot2Moves: [move.psychic.id, move.kingsShield.id, move.zenHeadbut.id, move.shiftGear.id],
@@ -499,7 +499,7 @@ const GYMS_LEADERS = [
         sprite: "wallace",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Water.",
+        description: "Water-type Pokémon specialist.",
         team: {
             slot1: pkmn.walrein, slot1Moves: [move.hydroCannon.id, move.aquaStep.id, move.tripleDive.id, move.sparklingAria.id],
             slot2: pkmn.sharpedo, slot2Moves: [move.fieryWrath.id, move.snipeShot.id, move.darkestLariat.id, move.razorShell.id],
@@ -517,7 +517,7 @@ const GYMS_LEADERS = [
         sprite: "juan",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Water.",
+        description: "Water-type Pokémon specialist.",
         team: {
             slot1: pkmn.swampert, slot1Moves: [move.boneRush.id, move.sparklingAria.id, move.sandsearStorm.id, move.tripleDive.id],
             slot2: pkmn.milotic, slot2Moves: [move.hydroCannon.id, move.scald.id, move.snipeShot.id, move.razorShell.id],
@@ -537,7 +537,7 @@ const GYMS_LEADERS = [
         sprite: "roark",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Rock.",
+        description: "Rock-type Pokémon specialist.",
         team: {
             slot1: pkmn.tyranitar, slot1Moves: [move.clangingScales.id, move.ruination.id, move.fieryWrath.id, move.dragonDarts.id],
             slot2: pkmn.rhyperior, slot2Moves: [move.stoneEdge.id, move.rockTomb.id, move.thunder.id, move.earthquake.id],
@@ -555,7 +555,7 @@ const GYMS_LEADERS = [
         sprite: "gardenia",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Grass.",
+        description: "Grass-type Pokémon specialist.",
         team: {
             slot1: pkmn.sceptile, slot1Moves: [move.barrage.id, move.tropKick.id, move.chloroblast.id, move.magicalLeaf.id],
             slot2: pkmn.venusaur, slot2Moves: [move.seedFlare.id, move.toxic.id, move.cottonGuard.id, move.trailblaze.id],
@@ -573,7 +573,7 @@ const GYMS_LEADERS = [
         sprite: "maylene",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Fighting.",
+        description: "Fighting-type Pokémon specialist.",
         team: {
             slot1: pkmn.lucario, slot1Moves: [move.hiJumpKick.id, move.anchorShot.id, move.flyingPress.id, move.dynamicPunch.id],
             slot2: pkmn.infernape, slot2Moves: [move.noRetreat.id, move.hiJumpKick.id, move.brutalClaw.id, move.bitterBlade.id],
@@ -591,7 +591,7 @@ const GYMS_LEADERS = [
         sprite: "crasherWake",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Water.",
+        description: "Water-type Pokémon specialist.",
         team: {
             slot1: pkmn.milotic, slot1Moves: [move.hydroCannon.id, move.scald.id, move.snipeShot.id, move.razorShell.id],
             slot2: pkmn.swampert, slot2Moves: [move.boneRush.id, move.sparklingAria.id, move.sandsearStorm.id, move.tripleDive.id],
@@ -609,7 +609,7 @@ const GYMS_LEADERS = [
         sprite: "fantina",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Ghost.",
+        description: "Ghost-type Pokémon specialist.",
         team: {
             slot1: pkmn.gengar, slot1Moves: [move.moongeistBeam.id, move.toxic.id, move.phantomForce.id, move.venoshock.id],
             slot2: pkmn.dusknoir, slot2Moves: [move.shadowForce.id, move.rageFist.id, move.trickOrTreat.id, move.shadowBall.id],
@@ -627,7 +627,7 @@ const GYMS_LEADERS = [
         sprite: "byron",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Steel.",
+        description: "Steel-type Pokémon specialist.",
         team: {
             slot1: pkmn.metagross, slot1Moves: [move.psychic.id, move.kingsShield.id, move.zenHeadbut.id, move.shiftGear.id],
             slot2: pkmn.heatran, slot2Moves: [move.anchorShot.id, move.bitterBlade.id, move.ionise.id, move.overheat.id],
@@ -645,7 +645,7 @@ const GYMS_LEADERS = [
         sprite: "candice",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Ice.",
+        description: "Ice-type Pokémon specialist.",
         team: {
             slot1: pkmn.weavile, slot1Moves: [move.iceBall.id, move.glaciate.id, move.iceHammer.id, move.freezeDry.id],
             slot2: pkmn.mamoswine, slot2Moves: [move.iceHammer.id, move.glaciate.id, move.freezeDry.id, move.foamShot.id],
@@ -663,7 +663,7 @@ const GYMS_LEADERS = [
         sprite: "volkner",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Electric.",
+        description: "Electric-type Pokémon specialist.",
         team: {
             slot1: pkmn.magnezone, slot1Moves: [move.ionise.id, move.flashCannon.id, move.electroBall.id, move.thunder.id],
             slot2: pkmn.electivire, slot2Moves: [move.auraWheel.id, move.thunder.id, move.boltStrike.id, move.discharge.id],
@@ -683,7 +683,7 @@ const GYMS_LEADERS = [
         sprite: "cilan",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Grass.",
+        description: "Grass-type Pokémon specialist.",
         team: {
             slot1: pkmn.leafeon, slot1Moves: [move.seedFlare.id, move.tropKick.id, move.kinesis.id, move.chloroblast.id],
             slot2: pkmn.sceptile, slot2Moves: [move.barrage.id, move.tropKick.id, move.chloroblast.id, move.magicalLeaf.id],
@@ -701,7 +701,7 @@ const GYMS_LEADERS = [
         sprite: "chili",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Fire.",
+        description: "Fire-type Pokémon specialist.",
         team: {
             slot1: pkmn.volcarona, slot1Moves: [move.xScissor.id, move.flamethrower.id, move.bugBuzz.id, move.brutalClaw.id],
             slot2: pkmn.blaziken, slot2Moves: [move.bitterBlade.id, move.thunderousKick.id, move.vCreate.id, move.dynamicPunch.id],
@@ -719,7 +719,7 @@ const GYMS_LEADERS = [
         sprite: "cress",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Water.",
+        description: "Water-type Pokémon specialist.",
         team: {
             slot1: pkmn.samurott, slot1Moves: [move.sparklingAria.id, move.snipeShot.id, move.tripleDive.id, move.razorShell.id],
             slot2: pkmn.sharpedo, slot2Moves: [move.fieryWrath.id, move.snipeShot.id, move.darkestLariat.id, move.razorShell.id],
@@ -737,7 +737,7 @@ const GYMS_LEADERS = [
         sprite: "lenora",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Normal.",
+        description: "Normal-type Pokémon specialist.",
         team: {
             slot1: pkmn.slaking, slot1Moves: [move.beakBlast.id, move.relicSong.id, move.sketch.id, move.howl.id],
             slot2: pkmn.snorlax, slot2Moves: [move.relicSong.id, move.hyperDrill.id, move.beakBlast.id, move.crushGrip.id],
@@ -755,7 +755,7 @@ const GYMS_LEADERS = [
         sprite: "burgh",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Bug.",
+        description: "Bug-type Pokémon specialist.",
         team: {
             slot1: pkmn.scolipede, slot1Moves: [move.megahorn.id, move.quiverDance.id, move.xScissor.id, move.silverWind.id],
             slot2: pkmn.volcarona, slot2Moves: [move.xScissor.id, move.flamethrower.id, move.bugBuzz.id, move.brutalClaw.id],
@@ -773,7 +773,7 @@ const GYMS_LEADERS = [
         sprite: "elesa",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Electric.",
+        description: "Electric-type Pokémon specialist.",
         team: {
             slot1: pkmn.eelektross, slot1Moves: [move.ionise.id, move.voltTackle.id, move.boltStrike.id, move.auraWheel.id],
             slot2: pkmn.electivire, slot2Moves: [move.auraWheel.id, move.thunder.id, move.zingZap.id, move.thunderPunch.id],
@@ -791,7 +791,7 @@ const GYMS_LEADERS = [
         sprite: "clay",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Ground.",
+        description: "Ground-type Pokémon specialist.",
         team: {
             slot1: pkmn.archeops, slot1Moves: [move.dig.id, move.earthPower.id, move.earthquake.id, move.boneRush.id],
             slot2: pkmn.garchomp, slot2Moves: [move.boneRush.id, move.sandsearStorm.id, move.earthquake.id, move.earthPower.id],
@@ -809,7 +809,7 @@ const GYMS_LEADERS = [
         sprite: "skyla",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Flying.",
+        description: "Flying-type Pokémon specialist.",
         team: {
             slot1: pkmn.sigilyph, slot1Moves: [move.fly.id, move.aeroblast.id, move.spacialRend.id, move.chatter.id],
             slot2: pkmn.mandibuzz, slot2Moves: [move.flyingPress.id, move.fly.id, move.dragonAscent.id, move.aeroblast.id],
@@ -827,7 +827,7 @@ const GYMS_LEADERS = [
         sprite: "brycen",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Ice.",
+        description: "Ice-type Pokémon specialist.",
         team: {
             slot1: pkmn.beartic, slot1Moves: [move.iceBall.id, move.glaciate.id, move.iceHammer.id, move.freezeDry.id],
             slot2: pkmn.mamoswine, slot2Moves: [move.iceHammer.id, move.glaciate.id, move.freezeDry.id, move.foamShot.id],
@@ -845,7 +845,7 @@ const GYMS_LEADERS = [
         sprite: "drayden",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Dragon.",
+        description: "Dragon-type Pokémon specialist.",
         team: {
             slot1: pkmn.haxorus, slot1Moves: [move.roarOfTime.id, move.aeroblast.id, move.spacialRend.id, move.chatter.id],
             slot2: pkmn.garchomp, slot2Moves: [move.boneRush.id, move.sandsearStorm.id, move.earthquake.id, move.earthPower.id],
@@ -865,7 +865,7 @@ const GYMS_LEADERS = [
         sprite: "viola",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Bug.",
+        description: "Bug-type Pokémon specialist.",
         team: {
             slot1: pkmn.forretress, slot1Moves: [move.quiverDance.id, move.xScissor.id, move.attackOrder.id, move.silverWind.id],
             slot2: pkmn.volcarona, slot2Moves: [move.xScissor.id, move.flamethrower.id, move.bugBuzz.id, move.brutalClaw.id],
@@ -883,7 +883,7 @@ const GYMS_LEADERS = [
         sprite: "grant",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Rock.",
+        description: "Rock-type Pokémon specialist.",
         team: {
             slot1: pkmn.tyranitar, slot1Moves: [move.clangingScales.id, move.ruination.id, move.fieryWrath.id, move.dragonDarts.id],
             slot2: pkmn.aurorus, slot2Moves: [move.meteorBeam.id, move.powerGem.id, move.rockSlide.id, move.smackDown.id],
@@ -901,7 +901,7 @@ const GYMS_LEADERS = [
         sprite: "korrina",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Fighting.",
+        description: "Fighting-type Pokémon specialist.",
         team: {
             slot1: pkmn.lucario, slot1Moves: [move.hiJumpKick.id, move.anchorShot.id, move.flyingPress.id, move.dynamicPunch.id],
             slot2: pkmn.infernape, slot2Moves: [move.noRetreat.id, move.hiJumpKick.id, move.brutalClaw.id, move.bitterBlade.id],
@@ -919,7 +919,7 @@ const GYMS_LEADERS = [
         sprite: "ramos",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Grass.",
+        description: "Grass-type Pokémon specialist.",
         team: {
             slot1: pkmn.victreebel, slot1Moves: [move.appleAcid.id, move.noxiousTorque.id, move.seedBomb.id, move.toxic.id],
             slot2: pkmn.ferrothorn, slot2Moves: [move.barrage.id, move.kingsShield.id, move.magicalLeaf.id, move.shiftGear.id],
@@ -937,7 +937,7 @@ const GYMS_LEADERS = [
         sprite: "clemont",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Electric.",
+        description: "Electric-type Pokémon specialist.",
         team: {
             slot1: pkmn.heliolisk, slot1Moves: [move.ionise.id, move.voltTackle.id, move.boltStrike.id, move.auraWheel.id],
             slot2: pkmn.raichu, slot2Moves: [move.auraWheel.id, move.thunder.id, move.zingZap.id, move.thunderPunch.id],
@@ -955,7 +955,7 @@ const GYMS_LEADERS = [
         sprite: "valerie",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Fairy.",
+        description: "Fairy-type Pokémon specialist.",
         team: {
             slot1: pkmn.aromatisse, slot1Moves: [move.lightOfRuin.id, move.dazzlingGleam.id, move.moonblast.id, move.playRough.id],
             slot2: pkmn.togekiss, slot2Moves: [move.charm.id, move.dazzlingGleam.id, move.chatter.id, move.dragonAscent.id],
@@ -973,7 +973,7 @@ const GYMS_LEADERS = [
         sprite: "olympia",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Psychic.",
+        description: "Psychic-type Pokémon specialist.",
         team: {
             slot1: pkmn.delphox, slot1Moves: [move.calmMind.id, move.psychic.id, move.shadowBall.id, move.zenHeadbut.id],
             slot2: pkmn.espeon, slot2Moves: [move.amnesia.id, move.mistBall.id, move.psybeam.id, move.prismaticLaser.id],
@@ -991,7 +991,7 @@ const GYMS_LEADERS = [
         sprite: "wulfric",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Ice.",
+        description: "Ice-type Pokémon specialist.",
         team: {
             slot1: pkmn.aurorus, slot1Moves: [move.glaciate.id, move.freezeDry.id, move.tripleAxel.id, move.clangingScales.id],
             slot2: pkmn.mamoswine, slot2Moves: [move.iceHammer.id, move.glaciate.id, move.freezeDry.id, move.foamShot.id],
@@ -1011,7 +1011,7 @@ const GYMS_LEADERS = [
         sprite: "hala",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Fighting.",
+        description: "Fighting-type Pokémon specialist.",
         team: {
             slot1: pkmn.lucario, slot1Moves: [move.hiJumpKick.id, move.anchorShot.id, move.flyingPress.id, move.dynamicPunch.id],
             slot2: pkmn.infernape, slot2Moves: [move.noRetreat.id, move.hiJumpKick.id, move.brutalClaw.id, move.bitterBlade.id],
@@ -1029,7 +1029,7 @@ const GYMS_LEADERS = [
         sprite: "olivia",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Rock.",
+        description: "Rock-type Pokémon specialist.",
         team: {
             slot1: pkmn.tyranitar, slot1Moves: [move.clangingScales.id, move.ruination.id, move.fieryWrath.id, move.dragonDarts.id],
             slot2: pkmn.lycanrocMidnight, slot2Moves: [move.meteorBeam.id, move.powerGem.id, move.rockSlide.id, move.smackDown.id],
@@ -1047,7 +1047,7 @@ const GYMS_LEADERS = [
         sprite: "nanu",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Dark.",
+        description: "Dark-type Pokémon specialist.",
         team: {
             slot1: pkmn.malamar, slot1Moves: [move.fieryWrath.id, move.darkestLariat.id, move.ruination.id, move.falseSurrender.id],
             slot2: pkmn.hydreigon, slot2Moves: [move.fieryWrath.id, move.dragonEnergy.id, move.darkestLariat.id, move.dragonDarts.id],
@@ -1065,7 +1065,7 @@ const GYMS_LEADERS = [
         sprite: "hapu",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Ground.",
+        description: "Ground-type Pokémon specialist.",
         team: {
             slot1: pkmn.mudsdale, slot1Moves: [move.boneRush.id, move.sandsearStorm.id, move.earthquake.id, move.earthPower.id],
             slot2: pkmn.garchomp, slot2Moves: [move.boneRush.id, move.sandsearStorm.id, move.earthquake.id, move.earthPower.id],
@@ -1083,7 +1083,7 @@ const GYMS_LEADERS = [
         sprite: "ilima",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Normal.",
+        description: "Normal-type Pokémon specialist.",
         team: {
             slot1: pkmn.miltank, slot1Moves: [move.hyperDrill.id, move.triAttack.id, move.relicSong.id, move.howl.id],
             slot2: pkmn.slaking, slot2Moves: [move.beakBlast.id, move.relicSong.id, move.sketch.id, move.howl.id],
@@ -1101,7 +1101,7 @@ const GYMS_LEADERS = [
         sprite: "lana",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Water.",
+        description: "Water-type Pokémon specialist.",
         team: {
             slot1: pkmn.primarina, slot1Moves: [move.sparklingAria.id, move.snipeShot.id, move.tripleDive.id, move.razorShell.id],
             slot2: pkmn.brionne, slot2Moves: [move.hydroCannon.id, move.scald.id, move.snipeShot.id, move.razorShell.id],
@@ -1119,7 +1119,7 @@ const GYMS_LEADERS = [
         sprite: "kiawe",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Fire.",
+        description: "Fire-type Pokémon specialist.",
         team: {
             slot1: pkmn.turtonator, slot1Moves: [move.fireBlast.id, move.flameBurst.id, move.vCreate.id, move.flamethrower.id],
             slot2: pkmn.salazzle, slot2Moves: [move.fireFang.id, move.fireSpin.id, move.flamethrower.id, move.flareBlitz.id],
@@ -1137,7 +1137,7 @@ const GYMS_LEADERS = [
         sprite: "mallow",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Grass.",
+        description: "Grass-type Pokémon specialist.",
         team: {
             slot1: pkmn.victreebel, slot1Moves: [move.appleAcid.id, move.noxiousTorque.id, move.seedBomb.id, move.toxic.id],
             slot2: pkmn.ferrothorn, slot2Moves: [move.barrage.id, move.kingsShield.id, move.magicalLeaf.id, move.shiftGear.id],
@@ -1155,7 +1155,7 @@ const GYMS_LEADERS = [
         sprite: "sophocles",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Electric.",
+        description: "Electric-type Pokémon specialist.",
         team: {
             slot1: pkmn.vikavolt, slot1Moves: [move.ionise.id, move.voltTackle.id, move.boltStrike.id, move.auraWheel.id],
             slot2: pkmn.charjabug, slot2Moves: [move.boltStrike.id, move.zingZap.id, move.voltTackle.id, move.thunderCage.id],
@@ -1173,7 +1173,7 @@ const GYMS_LEADERS = [
         sprite: "acerola",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Ghost.",
+        description: "Ghost-type Pokémon specialist.",
         team: {
             slot1: pkmn.trevenant, slot1Moves: [move.seedFlare.id, move.shadowForce.id, move.tropKick.id, move.rageFist.id],
             slot2: pkmn.gengar, slot2Moves: [move.moongeistBeam.id, move.toxic.id, move.phantomForce.id, move.venoshock.id],
@@ -1191,7 +1191,7 @@ const GYMS_LEADERS = [
         sprite: "mina",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Fairy.",
+        description: "Fairy-type Pokémon specialist.",
         team: {
             slot1: pkmn.mimikyu, slot1Moves: [move.lightOfRuin.id, move.dazzlingGleam.id, move.moonblast.id, move.playRough.id],
             slot2: pkmn.togekiss, slot2Moves: [move.charm.id, move.dazzlingGleam.id, move.chatter.id, move.dragonAscent.id],
@@ -1209,7 +1209,7 @@ const GYMS_LEADERS = [
         sprite: "molayne",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Steel.",
+        description: "Steel-type Pokémon specialist.",
         team: {
             slot1: pkmn.dhelmise, slot1Moves: [move.anchorShot.id, move.roarOfTime.id, move.ionise.id, move.spacialRend.id],
             slot2: pkmn.metagross, slot2Moves: [move.psychic.id, move.kingsShield.id, move.zenHeadbut.id, move.shiftGear.id],
@@ -1229,7 +1229,7 @@ const GYMS_LEADERS = [
         sprite: "nessa",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Water.",
+        description: "Water-type Pokémon specialist.",
         team: {
             slot1: pkmn.barraskewda, slot1Moves: [move.hydroCannon.id, move.scald.id, move.snipeShot.id, move.razorShell.id],
             slot2: pkmn.greninja, slot2Moves: [move.waterShuriken.id, move.ruination.id, move.clamp.id, move.darkestLariat.id],
@@ -1247,7 +1247,7 @@ const GYMS_LEADERS = [
         sprite: "kabu",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Fire.",
+        description: "Fire-type Pokémon specialist.",
         team: {
             slot1: pkmn.cinderace, slot1Moves: [move.flamethrower.id, move.fireFang.id, move.fireBlast.id, move.fireSpin.id],
             slot2: pkmn.volcarona, slot2Moves: [move.xScissor.id, move.flamethrower.id, move.bugBuzz.id, move.brutalClaw.id],
@@ -1265,7 +1265,7 @@ const GYMS_LEADERS = [
         sprite: "bea",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Fighting.",
+        description: "Fighting-type Pokémon specialist.",
         team: {
             slot1: pkmn.gallade, slot1Moves: [move.dynamicPunch.id, move.hiJumpKick.id, move.zenHeadbut.id, move.flyingPress.id],
             slot2: pkmn.lucario, slot2Moves: [move.hiJumpKick.id, move.anchorShot.id, move.flyingPress.id, move.dynamicPunch.id],
@@ -1283,7 +1283,7 @@ const GYMS_LEADERS = [
         sprite: "allister",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Ghost.",
+        description: "Ghost-type Pokémon specialist.",
         team: {
             slot1: pkmn.mismagius, slot1Moves: [move.rageFist.id, move.shadowBall.id, move.trickOrTreat.id, move.mysticalPower.id],
             slot2: pkmn.banette, slot2Moves: [move.shadowForce.id, move.moongeistBeam.id, move.spectralThief.id, move.phantomForce.id],
@@ -1301,7 +1301,7 @@ const GYMS_LEADERS = [
         sprite: "opal",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Fairy.",
+        description: "Fairy-type Pokémon specialist.",
         team: {
             slot1: pkmn.wigglytuff, slot1Moves: [move.lightOfRuin.id, move.auroraPunch.id, move.dazzlingGleam.id, move.moonblast.id],
             slot2: pkmn.togekiss, slot2Moves: [move.charm.id, move.dazzlingGleam.id, move.chatter.id, move.dragonAscent.id],
@@ -1319,7 +1319,7 @@ const GYMS_LEADERS = [
         sprite: "gordie",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Rock.",
+        description: "Rock-type Pokémon specialist.",
         team: {
             slot1: pkmn.tyranitar, slot1Moves: [move.clangingScales.id, move.ruination.id, move.fieryWrath.id, move.dragonDarts.id],
             slot2: pkmn.stonjourner, slot2Moves: [move.meteorBeam.id, move.powerGem.id, move.rockSlide.id, move.smackDown.id],
@@ -1337,7 +1337,7 @@ const GYMS_LEADERS = [
         sprite: "melony",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Ice.",
+        description: "Ice-type Pokémon specialist.",
         team: {
             slot1: pkmn.frosmoth, slot1Moves: [move.glaciate.id, move.iceHammer.id, move.tripleAxel.id, move.clangingScales.id],
             slot2: pkmn.dewgong, slot2Moves: [move.tripleAxel.id, move.surf.id, move.iceBall.id, move.auroraPunch.id],
@@ -1355,7 +1355,7 @@ const GYMS_LEADERS = [
         sprite: "piers",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Dark.",
+        description: "Dark-type Pokémon specialist.",
         team: {
             slot1: pkmn.hydreigon, slot1Moves: [move.fieryWrath.id, move.dragonEnergy.id, move.darkestLariat.id, move.dragonDarts.id],
             slot2: pkmn.tyranitar, slot2Moves: [move.clangingScales.id, move.ruination.id, move.fieryWrath.id, move.dragonDarts.id],
@@ -1373,7 +1373,7 @@ const GYMS_LEADERS = [
         sprite: "raihan",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Dragon.",
+        description: "Dragon-type Pokémon specialist.",
         team: {
             slot1: pkmn.dragapult, slot1Moves: [move.shadowForce.id, move.dragonEnergy.id, move.spectralThief.id, move.spacialRend.id],
             slot2: pkmn.garchomp, slot2Moves: [move.boneRush.id, move.sandsearStorm.id, move.earthquake.id, move.earthPower.id],
@@ -1391,7 +1391,7 @@ const GYMS_LEADERS = [
         sprite: "milo",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Grass.",
+        description: "Grass-type Pokémon specialist.",
         team: {
             slot1: pkmn.rillaboom, slot1Moves: [move.drumBeating.id, move.trailblaze.id, move.chloroblast.id, move.razorLeaf.id],
             slot2: pkmn.ferrothorn, slot2Moves: [move.barrage.id, move.kingsShield.id, move.magicalLeaf.id, move.shiftGear.id],
@@ -1411,7 +1411,7 @@ const GYMS_LEADERS = [
         sprite: "Katy",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Bug.",
+        description: "Bug-type Pokémon specialist.",
         team: {
             slot1: pkmn.parasect, slot1Moves: [move.megahorn.id, move.bite.id, move.signalBeam.id, move.bugBuzz.id],
             slot2: pkmn.volcarona, slot2Moves: [move.xScissor.id, move.flamethrower.id, move.bugBuzz.id, move.brutalClaw.id],
@@ -1429,7 +1429,7 @@ const GYMS_LEADERS = [
         sprite: "brassius",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Grass.",
+        description: "Grass-type Pokémon specialist.",
         team: {
             slot1: pkmn.appletun, slot1Moves: [move.barrage.id, move.tropKick.id, move.chloroblast.id, move.magicalLeaf.id],
             slot2: pkmn.rillaboom, slot2Moves: [move.drumBeating.id, move.trailblaze.id, move.chloroblast.id, move.razorLeaf.id],
@@ -1447,7 +1447,7 @@ const GYMS_LEADERS = [
         sprite: "iono",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Electric.",
+        description: "Electric-type Pokémon specialist.",
         team: {
             slot1: pkmn.toxtricity, slot1Moves: [move.auraWheel.id, move.thunder.id, move.zingZap.id, move.thunderPunch.id],
             slot2: pkmn.boltund, slot2Moves: [move.ionise.id, move.voltTackle.id, move.boltStrike.id, move.auraWheel.id],
@@ -1465,7 +1465,7 @@ const GYMS_LEADERS = [
         sprite: "kofu",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Ground.",
+        description: "Ground-type Pokémon specialist.",
         team: {
             slot1: pkmn.sandaconda, slot1Moves: [move.sparklingAria.id, move.snipeShot.id, move.tripleDive.id, move.razorShell.id],
             slot2: pkmn.runerigus, slot2Moves: [move.earthquake.id, move.shadowBall.id, move.dig.id, move.phantomForce.id],
@@ -1483,7 +1483,7 @@ const GYMS_LEADERS = [
         sprite: "larry",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Normal.",
+        description: "Normal-type Pokémon specialist.",
         team: {
             slot1: pkmn.miltank, slot1Moves: [move.hyperDrill.id, move.triAttack.id, move.relicSong.id, move.howl.id],
             slot2: pkmn.dubwool, slot2Moves: [move.gigaImpact.id, move.howl.id, move.meFirst.id, move.triAttack.id],
@@ -1501,7 +1501,7 @@ const GYMS_LEADERS = [
         sprite: "ryme",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Ghost.",
+        description: "Ghost-type Pokémon specialist.",
         team: {
             slot1: pkmn.banette, slot1Moves: [move.shadowForce.id, move.moongeistBeam.id, move.spectralThief.id, move.phantomForce.id],
             slot2: pkmn.gengar, slot2Moves: [move.moongeistBeam.id, move.toxic.id, move.phantomForce.id, move.venoshock.id],
@@ -1519,7 +1519,7 @@ const GYMS_LEADERS = [
         sprite: "tulip",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Psychic.",
+        description: "Psychic-type Pokémon specialist.",
         team: {
             slot1: pkmn.hatterene, slot1Moves: [move.calmMind.id, move.psychic.id, move.shadowBall.id, move.zenHeadbut.id],
             slot2: pkmn.starmie, slot2Moves: [move.waterShuriken.id, move.aquaStep.id, move.surf.id, move.sparklingAria.id],
@@ -1537,7 +1537,7 @@ const GYMS_LEADERS = [
         sprite: "grusha",
         background: "gym",
         level: 100,
-        description: "Especialista em Pokémon do tipo Ice.",
+        description: "Ice-type Pokémon specialist.",
         team: {
             slot1: pkmn.baxcalibur, slot1Moves: [move.glaciate.id, move.dragonAscent.id, move.tripleAxel.id, move.clangingScales.id],
             slot2: pkmn.dewgong, slot2Moves: [move.tripleAxel.id, move.surf.id, move.iceBall.id, move.auroraPunch.id],
@@ -1628,7 +1628,7 @@ function onGymLeaderDefeated(area) {
         if (regiaoCompleta(gym.region) && !saved.premiosRegiao[gym.region]) {
             saved.premiosRegiao[gym.region] = true
             darPremio(PREMIO_REGIAO)
-            if (typeof aviso === "function") aviso(`Todas as insígnias de ${GYM_REGIONS.find(r => r.id === gym.region).name}! Prêmio especial na mochila.`)
+            if (typeof aviso === "function") aviso(`All badges from ${GYM_REGIONS.find(r => r.id === gym.region).name}! Special prize in your bag.`)
         }
     }
 }
@@ -1688,18 +1688,18 @@ function updateGyms() {
         return `<div class="gym-cartao${aberto ? "" : " travado"}${ganho ? " ganho" : ""}" data-gym="${gym.areaId}"${aberto ? ` data-trainer="${gym.areaId}"` : ""}>
             <img class="sprite-trim" src="img/trainers/${gym.sprite}.png" alt="">
             <div><strong>${aberto ? gym.name : "???"}</strong><span>${gym.city || ""}</span>
-            <small>Nível ${st.nivel} · ${st.time} Pokémon</small></div>
+            <small>Level ${st.nivel} · ${st.time} Pokémon</small></div>
             <b>${ganho ? "🏅" : aberto ? "Lutar" : "🔒"}</b></div>`
     }).join("")
 
-    const premio = saved.premiosRegiao?.[_regiaoAberta] ? "Prêmio da região recebido ✔"
-        : "Complete a região: 5 Black Apricorns, 15 Golden Bottle Caps e 25 Bottle Caps"
+    const premio = saved.premiosRegiao?.[_regiaoAberta] ? "Region prize claimed ✔"
+        : "Complete the region: 5 Black Apricorns, 15 Golden Bottle Caps and 25 Bottle Caps"
 
     listing.innerHTML = `<div class="gym-mapa">
         <div class="gym-abas">${abas}</div>
-        <div class="gym-resumo"><strong>${feitas}/${lista.length} insígnias</strong> <span>(${total}/${GYMS_LEADERS.length} no total)</span>
+        <div class="gym-resumo"><strong>${feitas}/${lista.length} badges</strong> <span>(${total}/${GYMS_LEADERS.length} no total)</span>
             <div class="meta-barra"><i style="width:${100 * feitas / lista.length}%"></i></div><small>${premio}</small></div>
-        ${regiaoAberta(_regiaoAberta) ? "" : `<div class="gym-resumo">Complete a região anterior para abrir esta.</div>`}
+        ${regiaoAberta(_regiaoAberta) ? "" : `<div class="gym-resumo">Complete the previous region to open this one.</div>`}
         ${cartoes}</div>`
 
     listing.querySelectorAll(".gym-aba").forEach(b => b.onclick = () => { _regiaoAberta = b.dataset.regiao; updateGyms() })

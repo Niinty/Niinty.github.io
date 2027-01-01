@@ -48,7 +48,7 @@ function navGoBack() {
     const button = document.createElement("button")
     button.id = "nav-back"
     button.type = "button"
-    button.innerHTML = "&#8249; Voltar"
+    button.innerHTML = "&#8249; Back"
     button.addEventListener("click", navGoBack)
     root.appendChild(button)
 

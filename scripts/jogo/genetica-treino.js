@@ -201,7 +201,7 @@ if (saved.geneticOperation !== undefined){
     document.getElementById("genetics-progress-bar").style.width = `${100 - (saved.geneticOperation / saved.geneticOperationTotal) * 100}%`;
 
 } else {
-    document.getElementById("genetics-start").textContent = "Iniciar"
+    document.getElementById("genetics-start").textContent = "Start"
     document.getElementById("genetics-start").style.color = "rgb(189, 123, 219)"
     document.getElementById("genetics-start").style.outlineColor = "rgb(189, 123, 219)"
     document.getElementById("genetics-progress").style.display = "none"
@@ -224,7 +224,7 @@ if (mod==="end"){
     pkmn[saved.geneticHost].level = 1
     pkmn[saved.geneticHost].exp = 1
 
-    if (rng(shinyChance)) {pkmn[saved.geneticHost].shiny = true; summaryTags += `<div style="filter:hue-rotate(100deg)">✦ Mutação Shiny!</div>` }
+    if (rng(shinyChance)) {pkmn[saved.geneticHost].shiny = true; summaryTags += `<div style="filter:hue-rotate(100deg)">✦ Shiny Mutation!</div>` }
 
     if (itemUsed == "destinyKnot"){ //ability swap
     const hostAbility = pkmn[saved.geneticHost].ability
@@ -253,7 +253,7 @@ if (mod==="end"){
             if (pkmn[saved.geneticHost].movepoolMemory == undefined) pkmn[saved.geneticHost].movepoolMemory = []
             if (!pkmn[saved.geneticHost].movepoolMemory.includes(moveID)) pkmn[saved.geneticHost].movepoolMemory.push(moveID);
 
-            if (move[moveID].moveset==undefined && (pkmn[saved.geneticSample].signature?.id == moveID || pkmn[saved.geneticSample].eggMove?.id == moveID)  ) summaryTags += `<div style="filter:hue-rotate(200deg)">⟐ Egg Move herdado: ${format(moveID)}!</div>`
+            if (move[moveID].moveset==undefined && (pkmn[saved.geneticSample].signature?.id == moveID || pkmn[saved.geneticSample].eggMove?.id == moveID)  ) summaryTags += `<div style="filter:hue-rotate(200deg)">⟐ Egg Move inherited: ${format(moveID)}!</div>`
             else summaryTags += `<div style="filter:hue-rotate(0deg)">◇ Move inherited: ${format(moveID)}!</div>`
         }
     });
@@ -350,7 +350,7 @@ if (mod==="end"){
     }
 
 
-    if (summaryTags == "") summaryTags = "Nenhuma mudança genética"
+    if (summaryTags == "") summaryTags = "No new genetic changes"
 
     document.getElementById("tooltipTitle").innerHTML = `Operation overview`
     document.getElementById("tooltipTop").style.display = "none"
@@ -406,10 +406,10 @@ const training = {}
 
 training.level = {
     name: `Level Training`,
-    info: `Leva o Pokémon direto ao nível máximo. Só abaixo do nível 100`,
+    info: `Fully max a Pokemon's level. Can only be done with less than Level 100`,
     tier: 2,
     color: `#dfc969`,
-    errorText: `Vença Elite Trainer Cynthia no VS para desbloquear (ou o nível já é o máximo)`,
+    errorText: `Defeat Elite Trainer Cynthia in VS mode to unlock, or alread max level reached`,
     condition: function() { if (pkmn[saved.trainingPokemon].level<100 && areas.vsEliteTrainerCynthia.defeated == true) return true },
     effect: function() {
 
@@ -436,7 +436,7 @@ training.level = {
 
         setTimeout(() => {
         const div = document.createElement("span");
-        div.innerHTML = `${format(saved.trainingPokemon)} agora está no nível ${pkmn[saved.trainingPokemon].level}!`
+        div.innerHTML = `${format(saved.trainingPokemon)} is now level ${pkmn[saved.trainingPokemon].level}!`
         document.getElementById("area-end-moves-title").appendChild(div);
         document.getElementById("area-end-moves-title").style.display = "flex"
         document.getElementById("area-end-item-title").style.display = "none"
@@ -446,8 +446,8 @@ training.level = {
 }
 
 training.iv1 = { //disapears if you have more than x ivs
-    name: `Treino de IV I`,
-    info: `Ganhe 2 estrelas aleatórias de IV. Só poderá ser realizado com 10 estrelas de IV ou menos`,
+    name: `IV Training I`,
+    info: `Gain 2 random IV stars. Only with 10 IV stars or fewer`,
     tier: 1,
     color: `#699edf`,
     condition: function() {
@@ -455,7 +455,7 @@ training.iv1 = { //disapears if you have more than x ivs
         const totalSum = id.ivs.hp + id.ivs.atk + id.ivs.satk + id.ivs.def + id.ivs.sdef + id.ivs.spe
         if (totalSum<10) return true
     },
-    errorText: `Você deve ter menos de 10 estrelas de IV. Ou já alcançou o máximo de IVs possível.`,
+    errorText: `You need fewer than 10 IV stars. Or you already have the maximum IVs.`,
     effect: function() {
 
     const i = saved.trainingPokemon
@@ -500,8 +500,8 @@ training.iv1 = { //disapears if you have more than x ivs
 }
 
 training.iv2 = { //doesnt appear until you have more than x ivs
-    name: `Treino de IV II`,
-    info: `Ganhe 2 estrelas aleatórias de IV. Só poderá ser realizado com 22 estrelas de IV ou menos`,
+    name: `IV Training II`,
+    info: `Gain 2 random IV stars. Only with 22 IV stars or fewer`,
     tier: 2,
     color: `#699edf`,
     condition: function() {
@@ -509,7 +509,7 @@ training.iv2 = { //doesnt appear until you have more than x ivs
         const totalSum = id.ivs.hp + id.ivs.atk + id.ivs.satk + id.ivs.def + id.ivs.sdef + id.ivs.spe
         if (totalSum<22) return true
     },
-    errorText: `Você deve ter menos de 22 estrelas de IV. Ou já alcançou o máximo de IVs possível.`,
+    errorText: `You need fewer than 22 IV stars. Or you already have the maximum IVs.`,
     effect: function() {
 
     const i = saved.trainingPokemon
@@ -554,8 +554,8 @@ training.iv2 = { //doesnt appear until you have more than x ivs
 }
 
 training.iv3 = { //doesnt appear until you have more than x ivs
-    name: `Treino de IV III`,
-    info: `Ganhe 2 estrelas aleatórias de IV.`,
+    name: `IV Training III`,
+    info: `Gain 2 random IV stars.`,
     tier: 3,
     color: `#699edf`,
     condition: function() {
@@ -563,7 +563,7 @@ training.iv3 = { //doesnt appear until you have more than x ivs
         const totalSum = id.ivs.hp + id.ivs.atk + id.ivs.satk + id.ivs.def + id.ivs.sdef + id.ivs.spe
         if (totalSum<36) return true
     },
-    errorText: `Você já alcançou o máximo de IVs possível.`,
+    errorText: `You already have the maximum IVs.`,
     effect: function() {
 
     const i = saved.trainingPokemon
@@ -608,8 +608,8 @@ training.iv3 = { //doesnt appear until you have more than x ivs
 }
 
 training.ability = {
-    name: `Treino de Habilidade`,
-    info: `Adquira uma nova Habilidade para o Pokemon`,
+    name: `Ability Training`,
+    info: `Get a new Ability for the Pokemon`,
     tier: 1,
     color: `#69df96`,
     effect: function() {
@@ -629,11 +629,11 @@ training.ability = {
 
 training.hiddenAbility = {
     name: `Hidden Ability Training`,
-    info: `Libera a Hidden Ability do Pokémon`,
+    info: `Unlocks the Pokemon Hidden Ability`,
     tier: 2,
     color: `#69df96`,
     condition: function() { if (pkmn[saved.trainingPokemon].hiddenAbility && pkmn[saved.trainingPokemon].hiddenAbilityUnlocked!=true) return true },
-    errorText: `Este Pokémon já liberou a Hidden Ability`,
+    errorText: `You already unlocked the Pokemon hidden ability`,
     effect: function() {
         pkmn[saved.trainingPokemon].hiddenAbilityUnlocked = true
 
@@ -650,11 +650,11 @@ training.hiddenAbility = {
 
 training.move = { //disapears if you have 20+ moves or smth
     name: `Move Training`,
-    info: `Aprende um golpe novo. Só com menos de 20 golpes ou quando houver um disponível`,
+    info: `Learn a new Pokemon Move. Can only be done with less than 20 moves, or when a new move is available`,
     tier: 1,
     color: `#cf79c1`,
     condition: function() { if (learnPkmnMove(pkmn[saved.trainingPokemon].id, pkmn[saved.trainingPokemon].level)!=undefined && pkmn[saved.trainingPokemon].movepool.length<20) return true },
-    errorText: `Já são mais de 20 golpes, ou não há golpes novos neste nível`,
+    errorText: `You already learnt more than 20 moves, or there is no more learnable moves at this level`,
     effect: function() {
         let learntMove = learnPkmnMove(pkmn[saved.trainingPokemon].id, pkmn[saved.trainingPokemon].level)
 
@@ -672,12 +672,12 @@ training.move = { //disapears if you have 20+ moves or smth
 }
 
 training.nature = {
-    name: `Treino de Natureza`,
-    info: `Sorteia uma nova natureza para o Pokémon. Cada natureza dá +1 estrela em um atributo e tira 1 de outro (o HP não muda). O treino nunca sorteia uma neutra, nem uma que passe de 6 estrelas ou zere um atributo.<br><br>Use a Neutral Mint para voltar ao neutro.`,
+    name: `Nature Training`,
+    info: `Rolls a new nature for the Pokémon. Each nature gives +1 star to one stat and takes 1 from another (HP is unchanged). Training never rolls a neutral one, nor one that goes past 6 stars or zeroes a stat.<br><br>Use the Neutral Mint to go back to neutral.`,
     tier: 3,
     color: `#DF7A69`,
     condition: function() { if (areas.vsLegendTrainerBrendan.defeated == true) return true },
-    errorText: `Vença Legend Trainer Brendan no VS para desbloquear`,
+    errorText: `Defeat Legend Trainer Brendan in VS mode to unlock`,
     effect: function() {
 
 
@@ -785,7 +785,7 @@ function setTrainingMenu() {
         document.getElementById("tooltipTop").style.display = "none"
         document.getElementById("tooltipBottom").style.display = "none"
         document.getElementById("tooltipTitle").innerHTML = `Restricted Moves`
-        document.getElementById("tooltipMid").innerHTML = `O Pokémon em treino tem vários golpes restritos (${restrictedIcon}) equipados!`
+        document.getElementById("tooltipMid").innerHTML = `The training Pokemon has multiple restricted moves (${restrictedIcon}) equipped!`
         openTooltip()
         return
     }
@@ -866,7 +866,7 @@ for (const item of indexedTeam){
     document.getElementById("battle-summary-flex").appendChild(div);
     const percent = (team[i].damageDealt / totalDamageDealt) * 100;
     document.getElementById(`battle-summary-bar-${i}`).style.width = percent+"%"
-    document.getElementById(`battle-summary-bar-${i}`).innerHTML = `<text>${Math.round(team[i].damageDealt).toLocaleString('es-ES')} (${percent.toFixed(0)}%)</text>`
+    document.getElementById(`battle-summary-bar-${i}`).innerHTML = `<text>${Math.round(team[i].damageDealt).toLocaleString('en-US')} (${percent.toFixed(0)}%)</text>`
 }
     openTooltip()
 

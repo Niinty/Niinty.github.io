@@ -9,7 +9,7 @@ function mostrarEficacia(multiplicador) {
     if (!sprite || !sprite.offsetParent) return
     _ultimaEficacia = Date.now()
     const el = document.createElement("div")
-    const [classe, texto] = multiplicador > 1 ? ["forte", "Super efetivo!"] : multiplicador > 0 ? ["fraco", "Pouco efetivo"] : ["nulo", "Não afeta"]
+    const [classe, texto] = multiplicador > 1 ? ["forte", "Super efetivo!"] : multiplicador > 0 ? ["fraco", "Pouco efetivo"] : ["nulo", "Doesn't affect"]
     el.className = `eficacia ${classe}`
     el.textContent = texto
     const r = sprite.getBoundingClientRect()
@@ -52,11 +52,11 @@ function mostrarDerrota(d) {
     const etiqueta = t => `<b style="background:${returnTypeColor(t)}">${format(t)}</b>`
     const conselhos = []
     if (d.fortes.length) conselhos.push(`Use golpes ${d.fortes.slice(0, 4).map(etiqueta).join(" ")}`)
-    if (d.nivel > d.media + 5) conselhos.push(`Suba o nível do time: o seu está em ${d.media}, o adversário em ${d.nivel}`)
-    if (areas.vsGymLeaderMisty.defeated) conselhos.push("Treine o time no Laboratório: IVs e Hidden Ability mudam muito a luta")
-    conselhos.push("Troque itens e golpes, ou coloque na frente quem aguenta mais")
+    if (d.nivel > d.media + 5) conselhos.push(`Raise your team's level: yours is at ${d.media}, the opponent at ${d.nivel}`)
+    if (areas.vsGymLeaderMisty.defeated) conselhos.push("Train your team at the Lab: IVs and Hidden Ability change the fight a lot")
+    conselhos.push("Swap items and moves, or lead with whoever lasts longer")
     el.innerHTML = `<strong>Seu time foi derrotado</strong>
-        <div><img class="sprite-trim" src="img/pkmn/sprite/${d.inimigo}.png" alt=""><span>${format(d.inimigo)} ${d.tipos.map(etiqueta).join(" ")}<br>ficou com ${d.vida}% de HP</span></div>
+        <div><img class="sprite-trim" src="img/pkmn/sprite/${d.inimigo}.png" alt=""><span>${format(d.inimigo)} ${d.tipos.map(etiqueta).join(" ")}<br>was left with ${d.vida}% HP</span></div>
         <ul>${conselhos.map(c => `<li>${c}</li>`).join("")}</ul>`
 }
 
@@ -90,7 +90,7 @@ function conferirAusencia() {
     const depois = fotografia()
     const partes = []
     const dif = k => depois[k] - _fora.antes[k]
-    if (dif("derrotas") > 0) partes.push(`${dif("derrotas")} Pokémon derrotados`)
+    if (dif("derrotas") > 0) partes.push(`${dif("derrotas")} Pokémon defeated`)
     if (dif("itens") > 0) partes.push(`+${dif("itens")} itens`)
     if (dif("capturas") > 0) partes.push(`+${dif("capturas")} Pokémon`)
     const min = Math.round(_fora.segundos / 60)
@@ -98,7 +98,7 @@ function conferirAusencia() {
     if (partes.length) {
         const el = document.createElement("div")
         el.id = "resumo-fora"
-        el.innerHTML = `<div><strong>Enquanto você esteve fora (${tempo})</strong>${partes.map(p => `<p>${p}</p>`).join("")}<button type="button">Continuar</button></div>`
+        el.innerHTML = `<div><strong>While you were away (${tempo})</strong>${partes.map(p => `<p>${p}</p>`).join("")}<button type="button">Continuar</button></div>`
         el.querySelector("button").onclick = () => el.remove()
         document.getElementById("resumo-fora")?.remove()
         document.body.appendChild(el)

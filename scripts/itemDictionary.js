@@ -5,21 +5,21 @@ item.blackBelt = {
     subtitle: `(Fighting)`,
     type: "held",
      evo: true,
-    info: function() {return `Se equipado: Aumenta o dano de golpes do tipo Fighting em x${this.power().toFixed(2)}`},
+    info: function() {return `If equipped: Boosts Fighting-type move damage by x${this.power().toFixed(2)}`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.blackGlasses = {
     subtitle: `(Dark)`,
     type: "held",
-    info: function() {return `Se equipado: Aumenta o dano de golpes do tipo Dark em x${this.power().toFixed(2)}`},
+    info: function() {return `If equipped: Boosts Dark-type move damage by x${this.power().toFixed(2)}`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.charcoal = {
     subtitle: `(Fire)`,
     type: "held",
-    info: function() {return `Se equipado: Aumenta o dano de golpes do tipo Fire em x${this.power().toFixed(2)}`},
+    info: function() {return `If equipped: Boosts Fire-type move damage by x${this.power().toFixed(2)}`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
@@ -27,28 +27,28 @@ item.dragonFang = {
     subtitle: `(Dragon)`,
     type: "held",
     evo: true,
-    info: function() {return `Se equipado: Aumenta o dano de golpes do tipo Dragon em x${this.power().toFixed(2)}`},
+    info: function() {return `If equipped: Boosts Dragon-type move damage by x${this.power().toFixed(2)}`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.fairyFeather = {
     subtitle: `(Fairy)`,
     type: "held",
-    info: function() {return `Se equipado: Aumenta o dano de golpes do tipo Fairy em x${this.power().toFixed(2)}`},
+    info: function() {return `If equipped: Boosts Fairy-type move damage by x${this.power().toFixed(2)}`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.hardStone = {
     subtitle: `(Rock)`,
     type: "held",
-    info: function() {return `Se equipado: Aumenta o dano de golpes do tipo Rock em x${this.power().toFixed(2)}`},
+    info: function() {return `If equipped: Boosts Rock-type move damage by x${this.power().toFixed(2)}`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.magnet = {
     subtitle: `(Electric)`,
     type: "held",
-    info: function() {return `Se equipado: Aumenta o dano de golpes do tipo Electric em x${this.power().toFixed(2)}`},
+    info: function() {return `If equipped: Boosts Electric-type move damage by x${this.power().toFixed(2)}`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
@@ -56,224 +56,224 @@ item.metalCoat = {
     subtitle: `(Steel)`,
     type: "held",
     evo: true,
-    info: function() {return `Se equipado: Aumenta o dano de golpes do tipo Steel em x${this.power().toFixed(2)}`},
+    info: function() {return `If equipped: Boosts Steel-type move damage by x${this.power().toFixed(2)}`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.miracleSeed = {
     subtitle: `(Grass)`,
     type: "held",
-    info: function() {return `Se equipado: Aumenta o dano de golpes do tipo Grass em x${this.power().toFixed(2)}`},
+    info: function() {return `If equipped: Boosts Grass-type move damage by x${this.power().toFixed(2)}`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.mysticWater = {
     subtitle: `(Water)`,
     type: "held",
-    info: function() {return `Se equipado: Aumenta o dano de golpes do tipo Water em x${this.power().toFixed(2)}`},
+    info: function() {return `If equipped: Boosts Water-type move damage by x${this.power().toFixed(2)}`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.neverMeltIce = {
     subtitle: `(Ice)`,
     type: "held",
-    info: function() {return `Se equipado: Aumenta o dano de golpes do tipo Ice em x${this.power().toFixed(2)}`},
+    info: function() {return `If equipped: Boosts Ice-type move damage by x${this.power().toFixed(2)}`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.poisonBarb = {
     subtitle: `(Poison)`,
     type: "held",
-    info: function() {return `Se equipado: Aumenta o dano de golpes do tipo Poison em x${this.power().toFixed(2)}`},
+    info: function() {return `If equipped: Boosts Poison-type move damage by x${this.power().toFixed(2)}`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.sharpBeak = {
     subtitle: `(Flying)`,
     type: "held",
-    info: function() {return `Se equipado: Aumenta o dano de golpes do tipo Flying em x${this.power().toFixed(2)}`},
+    info: function() {return `If equipped: Boosts Flying-type move damage by x${this.power().toFixed(2)}`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.silkScarf = {
     subtitle: `(Normal)`,
     type: "held",
-    info: function() {return `Se equipado: Aumenta o dano de golpes do tipo Normal em x${this.power().toFixed(2)}`},
+    info: function() {return `If equipped: Boosts Normal-type move damage by x${this.power().toFixed(2)}`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.silverPowder = {
     subtitle: `(Bug)`,
     type: "held",
-    info: function() {return `Se equipado: Aumenta o dano de golpes do tipo Bug em x${this.power().toFixed(2)}`},
+    info: function() {return `If equipped: Boosts Bug-type move damage by x${this.power().toFixed(2)}`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.softSand = {
     subtitle: `(Ground)`,
     type: "held",
-    info: function() {return `Se equipado: Aumenta o dano de golpes do tipo Ground em x${this.power().toFixed(2)}`},
+    info: function() {return `If equipped: Boosts Ground-type move damage by x${this.power().toFixed(2)}`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.spellTag = {
     subtitle: `(Ghost)`,
     type: "held",
-    info: function() {return `Se equipado: Aumenta o dano de golpes do tipo Ghost em x${this.power().toFixed(2)}`},
+    info: function() {return `If equipped: Boosts Ghost-type move damage by x${this.power().toFixed(2)}`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.twistedSpoon = {
     subtitle: `(Psychic)`,
     type: "held",
-    info: function() {return `Se equipado: Aumenta o dano de golpes do tipo Psychic em x${this.power().toFixed(2)}`},
+    info: function() {return `If equipped: Boosts Psychic-type move damage by x${this.power().toFixed(2)}`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.eviolite = {
     type: "held",
-    info: function() {return `Se equipado: Se o Pokémon não estiver totalmente evoluído, diminui o dano recebido em x${this.power().toFixed(2)}. Isso não se aplica a Pokémon em estágio final que possuam uma Mega Evolução`},
+    info: function() {return `If equipped: If the Pokémon is not fully evolved, reduces damage taken by x${this.power().toFixed(2)}. Does not apply to final-stage Pokémon that have a Mega Evolution`},
     power : function() { return 1+(returnItemLevel(this.id)/5)}
 }
 
 item.lightClay = {
     type: "held",
-    info: function() {return `Se equipado: Aumenta a duração de buffs positivos usados em 1 turno e aumenta o dano causado em x${this.power().toFixed(2)}`},
+    info: function() {return `If equipped: Extends positive buffs used by 1 turn and boosts damage dealt by x${this.power().toFixed(2)}`},
     power : function() { return 1+(0.06*returnItemLevel(this.id))}
 }
 
 item.mentalHerb = {
     type: "held",
-    info: function() {return `Se equipado: Diminui a duração de debuffs recebidos em 1 turno e diminui o dano recebido em x${this.power().toFixed(2)}`},
+    info: function() {return `If equipped: Shortens debuffs received by 1 turn and reduces damage taken by x${this.power().toFixed(2)}`},
     power : function() { return 1+(0.06*returnItemLevel(this.id))}
 }
 
 item.flameOrb = {
     type: "held",
-    info: function() {return `Se equipado: Aumenta o dano do usuário em x${this.power().toFixed(2)}, mas causa ${tagBurn}`},
+    info: function() {return `If equipped: Boosts the user's damage by x${this.power().toFixed(2)}, mas causa ${tagBurn}`},
     power : function() { return 1+(0.15*returnItemLevel(this.id))}
 }
 
 item.toxicOrb = {
     type: "held",
-    info: function() {return `Se equipado: Aumenta o dano do usuário em x${this.power().toFixed(2)}, mas causa ${tagPoisoned}`},
+    info: function() {return `If equipped: Boosts the user's damage by x${this.power().toFixed(2)}, mas causa ${tagPoisoned}`},
     power : function() { return 1+(0.15*returnItemLevel(this.id))}
 }
 
 item.choiceBand = {
     type: "held",
-    info: function() {return `Se equipado: Aumenta o Ataque do usuário em x${this.power().toFixed(2)}, mas impede a troca`},
+    info: function() {return `If equipped: Boosts the user's Attack by x${this.power().toFixed(2)}, mas impede a troca`},
     power : function() { return 1+(0.15*returnItemLevel(this.id))}
 }
 
 item.choiceSpecs = {
     type: "held",
-    info: function() {return `Se equipado: Aumenta o Ataque Especial do usuário em x${this.power().toFixed(2)}, mas impede a troca`},
+    info: function() {return `If equipped: Boosts the user's Sp. Atk by x${this.power().toFixed(2)}, mas impede a troca`},
     power : function() { return 1+(0.15*returnItemLevel(this.id))}
 }
 
 item.lifeOrb = {
     type: "held",
-    info: function() {return `Se equipado: Aumenta o dano do usuário em x${this.power().toFixed(2)}, mas perde 1/12 do seu HP máximo por turno`},
+    info: function() {return `If equipped: Boosts the user's damage by x${this.power().toFixed(2)}, but loses 1/12 of max HP each turn`},
     power : function() { return 1+(0.2*returnItemLevel(this.id))}
 }
 
 item.muscleBand = {
     type: "held",
-    info: function() {return `Se equipado: Aumenta o dano de golpes físicos em x${this.power().toFixed(2)}`},
+    info: function() {return `If equipped: Boosts physical move damage by x${this.power().toFixed(2)}`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 item.wiseGlasses = {
     type: "held",
-    info: function() {return `Se equipado: Aumenta o dano de golpes especiais em x${this.power().toFixed(2)}`},
+    info: function() {return `If equipped: Boosts special move damage by x${this.power().toFixed(2)}`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 item.expertBelt = {
     type: "held",
-    info: function() {return `Se equipado: Golpes super efetivos causam x${this.power().toFixed(2)} de dano`},
+    info: function() {return `If equipped: Super effective moves deal x${this.power().toFixed(2)} damage`},
     power : function() { return 1+(0.15*returnItemLevel(this.id))}
 }
 item.choiceScarf = {
     type: "held",
-    info: function() {return `Se equipado: Aumenta a velocidade de ataque em x${this.power().toFixed(2)}`},
+    info: function() {return `If equipped: Boosts attack speed by x${this.power().toFixed(2)}`},
     power : function() { return 1+(0.15*returnItemLevel(this.id))}
 }
 
 item.assaultVest = {
     type: "held",
-    info: function() {return `Se equipado: Aumenta a defesa geral em x${this.power().toFixed(2)}, mas o usuário não pode usar golpes com poder 0`},
+    info: function() {return `If equipped: Boosts overall defense by x${this.power().toFixed(2)}, but the user can't use moves with 0 power`},
     power : function() { return 1+(0.2*returnItemLevel(this.id))}
 }
 
 item.clearAmulet = {
     type: "held",
-    info: function() {return `Se equipado: Diminui a duração de debuffs recebidos em ${Math.floor(this.power())} turnos`},
+    info: function() {return `If equipped: Shortens debuffs received by ${Math.floor(this.power())} turnos`},
     power : function() { return 0.5+(0.5*returnItemLevel(this.id))}
 }
 
 item.ejectPack = {
     type: "held",
-    info: function() {return `Se equipado: Aumenta o dano causado em x${this.power().toFixed(2)}, mas assim que todos os golpes do usuário forem executados, troca para o membro anterior do time`},
+    info: function() {return `If equipped: Boosts damage dealt by x${this.power().toFixed(2)}, but once all the user's moves are used, switches to the previous team member`},
     power : function() { return 1+(0.15*returnItemLevel(this.id))}
 }
 
 item.ejectButton = {
     type: "held",
-    info: function() {return `Se equipado: Aumenta o dano causado em x${this.power().toFixed(2)}, mas assim que todos os golpes do usuário forem executados, troca para o próximo membro do time`},
+    info: function() {return `If equipped: Boosts damage dealt by x${this.power().toFixed(2)}, but once all the user's moves are used, switches to the next team member`},
     power : function() { return 1+(0.15*returnItemLevel(this.id))}
 }
 
 item.quickClaw = {
     type: "held",
-    info: function() {return `Se equipado: Golpes que atacam mais rápido que o normal são executados x${this.power().toFixed(2)} mais rápido`},
+    info: function() {return `If equipped: Moves that attack faster than normal run x${this.power().toFixed(2)} faster`},
     power : function() { return 1+(0.15*returnItemLevel(this.id))}
 }
 
 item.loadedDice = {
     type: "held",
-    info: function() {return `Se equipado: Golpes de múltiplos ataques acertam garantidamente o número máximo de vezes e causam x${this.power().toFixed(2)} mais dano`},
+    info: function() {return `If equipped: Multi-hit moves always hit the maximum number of times and deal x${this.power().toFixed(2)} more damage`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.metronome = {
     type: "held",
-    info: function() {return `Se equipado: Golpes que ficam mais poderosos quanto mais estacas (stacks) possuem causam x${this.power().toFixed(2)} mais dano`},
+    info: function() {return `If equipped: Moves that grow stronger with more stacks deal x${this.power().toFixed(2)} more damage`},
     power : function() { return 1+(0.2*returnItemLevel(this.id))}
 }
 
 item.powerHerb = {
     type: "held",
-    info: function() {return `Se equipado: Golpes com poder 0 são executados x${this.power().toFixed(2)} mais rápido`},
+    info: function() {return `If equipped: Moves with 0 power run x${this.power().toFixed(2)} faster`},
     power : function() { return 1+(0.2*returnItemLevel(this.id))}
 }
 
 item.luckyPunch = {
     type: "held",
-    info: function() {return `Se equipado: Golpes afetados por Iron Fist causam x${this.power().toFixed(2)} mais dano, e seus efeitos secundários são executados duas vezes`},
+    info: function() {return `If equipped: Moves affected by Iron Fist deal x${this.power().toFixed(2)} more damage, and their secondary effects trigger twice`},
     power : function() { return 1.1+(0.15*returnItemLevel(this.id))}
 }
 
 item.laggingTail = {
     type: "held",
-    info: function() {return `Se equipado: Golpes que atacam mais devagar que o normal causam x${this.power().toFixed(2)} mais dano`},
+    info: function() {return `If equipped: Moves that attack slower than normal deal x${this.power().toFixed(2)} more damage`},
     power : function() { return 1.1+(0.15*returnItemLevel(this.id))}
 }
 
 item.weaknessPolicy = {
     type: "held",
-    info: function() {return `Se equipado: Aumenta o dano causado em x${this.power().toFixed(2)} e aumenta a Velocidade em 50% por 8 turnos quando atingido por um golpe Super Efetivo`},
+    info: function() {return `If equipped: Boosts damage dealt by x${this.power().toFixed(2)} and raises Speed by 50% for 8 turns when hit by a Super Effective move`},
     power : function() { return 1+(0.06*returnItemLevel(this.id))}
 }
 
 item.heavyDutyBoots = {
     type: "held",
-    info: function() {return `Se equipado: Previne o dano do efeito de campo Stealth Rocks e diminui o dano recebido em x${this.power().toFixed(2)}`},
+    info: function() {return `If equipped: Prevents Stealth Rock field damage and reduces damage taken by x${this.power().toFixed(2)}`},
     power : function() { return 1+(0.06*returnItemLevel(this.id))}
 }
 
 item.leftovers = {
     type: "held",
-    info: function() {return `Se equipado: Diminui o dano de fadiga do usuário em x${this.power().toFixed(2)}`},
+    info: function() {return `If equipped: Reduces the user's fatigue damage by x${this.power().toFixed(2)}`},
     power : function() { return 1+(0.2*returnItemLevel(this.id))}
 }
 
@@ -282,126 +282,126 @@ item.leftovers = {
 item.bugGem = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Aumenta o dano causado em x${this.power().toFixed(2)} e permite que golpes do tipo Bug recebam bônus de STAB`},
+    info: function() {return `If equipped: Boosts damage dealt by x${this.power().toFixed(2)} and lets Bug-type moves receive STAB`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.darkGem = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Aumenta o dano causado em x${this.power().toFixed(2)} e permite que golpes do tipo Dark recebam bônus de STAB`},
+    info: function() {return `If equipped: Boosts damage dealt by x${this.power().toFixed(2)} and lets Dark-type moves receive STAB`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.dragonGem = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Aumenta o dano causado em x${this.power().toFixed(2)} e permite que golpes do tipo Dragon recebam bônus de STAB`},
+    info: function() {return `If equipped: Boosts damage dealt by x${this.power().toFixed(2)} and lets Dragon-type moves receive STAB`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.electricGem = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Aumenta o dano causado em x${this.power().toFixed(2)} e permite que golpes do tipo Electric recebam bônus de STAB`},
+    info: function() {return `If equipped: Boosts damage dealt by x${this.power().toFixed(2)} and lets Electric-type moves receive STAB`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.fairyGem = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Aumenta o dano causado em x${this.power().toFixed(2)} e permite que golpes do tipo Fairy recebam bônus de STAB`},
+    info: function() {return `If equipped: Boosts damage dealt by x${this.power().toFixed(2)} and lets Fairy-type moves receive STAB`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.fightingGem = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Aumenta o dano causado em x${this.power().toFixed(2)} e permite que golpes do tipo Fighting recebam bônus de STAB`},
+    info: function() {return `If equipped: Boosts damage dealt by x${this.power().toFixed(2)} and lets Fighting-type moves receive STAB`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.fireGem = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Aumenta o dano causado em x${this.power().toFixed(2)} e permite que golpes do tipo Fire recebam bônus de STAB`},
+    info: function() {return `If equipped: Boosts damage dealt by x${this.power().toFixed(2)} and lets Fire-type moves receive STAB`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.flyingGem = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Aumenta o dano causado em x${this.power().toFixed(2)} e permite que golpes do tipo Flying recebam bônus de STAB`},
+    info: function() {return `If equipped: Boosts damage dealt by x${this.power().toFixed(2)} and lets Flying-type moves receive STAB`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.ghostGem = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Aumenta o dano causado em x${this.power().toFixed(2)} e permite que golpes do tipo Ghost recebam bônus de STAB`},
+    info: function() {return `If equipped: Boosts damage dealt by x${this.power().toFixed(2)} and lets Ghost-type moves receive STAB`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.grassGem = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Aumenta o dano causado em x${this.power().toFixed(2)} e permite que golpes do tipo Grass recebam bônus de STAB`},
+    info: function() {return `If equipped: Boosts damage dealt by x${this.power().toFixed(2)} and lets Grass-type moves receive STAB`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.groundGem = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Aumenta o dano causado em x${this.power().toFixed(2)} e permite que golpes do tipo Ground recebam bônus de STAB`},
+    info: function() {return `If equipped: Boosts damage dealt by x${this.power().toFixed(2)} and lets Ground-type moves receive STAB`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.iceGem = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Aumenta o dano causado em x${this.power().toFixed(2)} e permite que golpes do tipo Ice recebam bônus de STAB`},
+    info: function() {return `If equipped: Boosts damage dealt by x${this.power().toFixed(2)} and lets Ice-type moves receive STAB`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.normalGem = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Aumenta o dano causado em x${this.power().toFixed(2)} e permite que golpes do tipo Normal recebam bônus de STAB`},
+    info: function() {return `If equipped: Boosts damage dealt by x${this.power().toFixed(2)} and lets Normal-type moves receive STAB`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.poisonGem = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Aumenta o dano causado em x${this.power().toFixed(2)} e permite que golpes do tipo Poison recebam bônus de STAB`},
+    info: function() {return `If equipped: Boosts damage dealt by x${this.power().toFixed(2)} and lets Poison-type moves receive STAB`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.psychicGem = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Aumenta o dano causado em x${this.power().toFixed(2)} e permite que golpes do tipo Psychic recebam bônus de STAB`},
+    info: function() {return `If equipped: Boosts damage dealt by x${this.power().toFixed(2)} and lets Psychic-type moves receive STAB`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.rockGem = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Aumenta o dano causado em x${this.power().toFixed(2)} e permite que golpes do tipo Rock recebam bônus de STAB`},
+    info: function() {return `If equipped: Boosts damage dealt by x${this.power().toFixed(2)} and lets Rock-type moves receive STAB`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.steelGem = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Aumenta o dano causado em x${this.power().toFixed(2)} e permite que golpes do tipo Steel recebam bônus de STAB`},
+    info: function() {return `If equipped: Boosts damage dealt by x${this.power().toFixed(2)} and lets Steel-type moves receive STAB`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
 item.waterGem = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Aumenta o dano causado em x${this.power().toFixed(2)} e permite que golpes do tipo Water recebam bônus de STAB`},
+    info: function() {return `If equipped: Boosts damage dealt by x${this.power().toFixed(2)} and lets Water-type moves receive STAB`},
     power : function() { return 1+(0.1*returnItemLevel(this.id))}
 }
 
@@ -419,25 +419,25 @@ item.waterGem = {
 
 item.luckIncense = {
     type: "held",
-    info: function() {return `Se equipado: Aumenta o peso de drops de itens raros em ${this.power()}%. Funciona sempre para todos, independente de quem estiver segurando`},
+    info: function() {return `If equipped: Increases rare item drop weight by ${this.power()}%. Always applies to everyone, no matter who holds it`},
     power : function() { return 0.5+(0.5*returnItemLevel(this.id))}
 }
 
 item.pureIncense = {
     type: "held",
-    info: function() {return `Se equipado: Aumenta o peso de Pokémon raros em ${this.power()}%. Funciona sempre para todos, independente de quem estiver segurando`},
+    info: function() {return `If equipped: Increases rare Pokémon weight by ${this.power()}%. Always applies to everyone, no matter who holds it`},
     power : function() { return 0.5+(0.5*returnItemLevel(this.id))}
 }
 
 item.luckyEgg = {
     type: "held",
-    info: function() {return `Se equipado: Aumenta a experiência ganha pelo Pokémon em ${this.power()}%`},
+    info: function() {return `If equipped: Increases experience gained by the Pokémon by ${this.power()}%`},
     power : function() { return 40+(10*returnItemLevel(this.id))}
 }
 
 item.shinyCharm = {
     type: "held",
-    info: function() {return `Se equipado: Aumenta a chance de encontrar um Pokémon selvagem shiny em ${this.power()}%. Funciona sempre para todos, independente de quem estiver segurando`},
+    info: function() {return `If equipped: Increases the chance of finding a shiny wild Pokémon by ${this.power()}%. Always applies to everyone, no matter who holds it`},
     power : function() { return 0+(10*returnItemLevel(this.id))}
 }
 
@@ -446,7 +446,7 @@ item.occaBerry = {
     subtitle: `(Fire)`,
     type: "held",
     sort: "berry",
-    info: function() {return `Se equipado: Diminui o dano super efetivo recebido de golpes do tipo Fire em ${this.power()}%`},
+    info: function() {return `If equipped: Reduces super effective damage taken from Fire-type moves by ${this.power()}%`},
     power : function() { return 30+(10*returnItemLevel(this.id))}
 }
 
@@ -454,7 +454,7 @@ item.passhoBerry = {
     subtitle: `(Water)`,
     type: "held",
     sort: "berry",
-    info: function() {return `Se equipado: Diminui o dano super efetivo recebido de golpes do tipo Water em ${this.power()}%`},
+    info: function() {return `If equipped: Reduces super effective damage taken from Water-type moves by ${this.power()}%`},
     power : function() { return 30+(10*returnItemLevel(this.id))}
 }
 
@@ -462,7 +462,7 @@ item.wacanBerry = {
     subtitle: `(Electric)`,
     type: "held",
     sort: "berry",
-    info: function() {return `Se equipado: Diminui o dano super efetivo recebido de golpes do tipo Electric em ${this.power()}%`},
+    info: function() {return `If equipped: Reduces super effective damage taken from Electric-type moves by ${this.power()}%`},
     power : function() { return 30+(10*returnItemLevel(this.id))}
 }
 
@@ -470,7 +470,7 @@ item.rindoBerry = {
     subtitle: `(Grass)`,
     type: "held",
     sort: "berry",
-    info: function() {return `Se equipado: Diminui o dano super efetivo recebido de golpes do tipo Grass em ${this.power()}%`},
+    info: function() {return `If equipped: Reduces super effective damage taken from Grass-type moves by ${this.power()}%`},
     power : function() { return 30+(10*returnItemLevel(this.id))}
 }
 
@@ -478,7 +478,7 @@ item.yacheBerry = {
     subtitle: `(Ice)`,
     type: "held",
     sort: "berry",
-    info: function() {return `Se equipado: Diminui o dano super efetivo recebido de golpes do tipo Ice em ${this.power()}%`},
+    info: function() {return `If equipped: Reduces super effective damage taken from Ice-type moves by ${this.power()}%`},
     power : function() { return 30+(10*returnItemLevel(this.id))}
 }
 
@@ -486,7 +486,7 @@ item.chopleBerry = {
     subtitle: `(Fighting)`,
     type: "held",
     sort: "berry",
-    info: function() {return `Se equipado: Diminui o dano super efetivo recebido de golpes do tipo Fighting em ${this.power()}%`},
+    info: function() {return `If equipped: Reduces super effective damage taken from Fighting-type moves by ${this.power()}%`},
     power : function() { return 30+(10*returnItemLevel(this.id))}
 }
 
@@ -494,7 +494,7 @@ item.kebiaBerry = {
     subtitle: `(Poison)`,
     type: "held",
     sort: "berry",
-    info: function() {return `Se equipado: Diminui o dano super efetivo recebido de golpes do tipo Poison em ${this.power()}%`},
+    info: function() {return `If equipped: Reduces super effective damage taken from Poison-type moves by ${this.power()}%`},
     power : function() { return 30+(10*returnItemLevel(this.id))}
 }
 
@@ -502,7 +502,7 @@ item.shucaBerry = {
     subtitle: `(Ground)`,
     type: "held",
     sort: "berry",
-    info: function() {return `Se equipado: Diminui o dano super efetivo recebido de golpes do tipo Ground em ${this.power()}%`},
+    info: function() {return `If equipped: Reduces super effective damage taken from Ground-type moves by ${this.power()}%`},
     power : function() { return 30+(10*returnItemLevel(this.id))}
 }
 
@@ -510,7 +510,7 @@ item.cobaBerry = {
     subtitle: `(Flying)`,
     type: "held",
     sort: "berry",
-    info: function() {return `Se equipado: Diminui o dano super efetivo recebido de golpes do tipo Flying em ${this.power()}%`},
+    info: function() {return `If equipped: Reduces super effective damage taken from Flying-type moves by ${this.power()}%`},
     power : function() { return 30+(10*returnItemLevel(this.id))}
 }
 
@@ -518,7 +518,7 @@ item.payapaBerry = {
     subtitle: `(Psychic)`,
     type: "held",
     sort: "berry",
-    info: function() {return `Se equipado: Diminui o dano super efetivo recebido de golpes do tipo Psychic em ${this.power()}%`},
+    info: function() {return `If equipped: Reduces super effective damage taken from Psychic-type moves by ${this.power()}%`},
     power : function() { return 30+(10*returnItemLevel(this.id))}
 }
 
@@ -526,7 +526,7 @@ item.tangaBerry = {
     subtitle: `(Bug)`,
     type: "held",
     sort: "berry",
-    info: function() {return `Se equipado: Diminui o dano super efetivo recebido de golpes do tipo Bug em ${this.power()}%`},
+    info: function() {return `If equipped: Reduces super effective damage taken from Bug-type moves by ${this.power()}%`},
     power : function() { return 30+(10*returnItemLevel(this.id))}
 }
 
@@ -534,7 +534,7 @@ item.chartiBerry = {
     subtitle: `(Rock)`,
     type: "held",
     sort: "berry",
-    info: function() {return `Se equipado: Diminui o dano super efetivo recebido de golpes do tipo Rock em ${this.power()}%`},
+    info: function() {return `If equipped: Reduces super effective damage taken from Rock-type moves by ${this.power()}%`},
     power : function() { return 30+(10*returnItemLevel(this.id))}
 }
 
@@ -542,7 +542,7 @@ item.kasibBerry = {
     subtitle: `(Ghost)`,
     type: "held",
     sort: "berry",
-    info: function() {return `Se equipado: Diminui o dano super efetivo recebido de golpes do tipo Ghost em ${this.power()}%`},
+    info: function() {return `If equipped: Reduces super effective damage taken from Ghost-type moves by ${this.power()}%`},
     power : function() { return 30+(10*returnItemLevel(this.id))}
 }
 
@@ -550,7 +550,7 @@ item.habanBerry = {
     subtitle: `(Dragon)`,
     type: "held",
     sort: "berry",
-    info: function() {return `Se equipado: Diminui o dano super efetivo recebido de golpes do tipo Dragon em ${this.power()}%`},
+    info: function() {return `If equipped: Reduces super effective damage taken from Dragon-type moves by ${this.power()}%`},
     power : function() { return 30+(10*returnItemLevel(this.id))}
 }
 
@@ -558,7 +558,7 @@ item.colburBerry = {
     subtitle: `(Dark)`,
     type: "held",
     sort: "berry",
-    info: function() {return `Se equipado: Diminui o dano super efetivo recebido de golpes do tipo Dark em ${this.power()}%`},
+    info: function() {return `If equipped: Reduces super effective damage taken from Dark-type moves by ${this.power()}%`},
     power : function() { return 30+(10*returnItemLevel(this.id))}
 }
 
@@ -566,7 +566,7 @@ item.babiriBerry = {
     subtitle: `(Steel)`,
     type: "held",
     sort: "berry",
-    info: function() {return `Se equipado: Diminui o dano super efetivo recebido de golpes do tipo Steel em ${this.power()}%`},
+    info: function() {return `If equipped: Reduces super effective damage taken from Steel-type moves by ${this.power()}%`},
     power : function() { return 30+(10*returnItemLevel(this.id))}
 }
 
@@ -574,62 +574,62 @@ item.roseliBerry = {
     subtitle: `(Fairy)`,
     type: "held",
     sort: "berry",
-    info: function() {return `Se equipado: Diminui o dano super efetivo recebido de golpes do tipo Fairy em ${this.power()}%`},
+    info: function() {return `If equipped: Reduces super effective damage taken from Fairy-type moves by ${this.power()}%`},
     power : function() { return 30+(10*returnItemLevel(this.id))}
 }
 
 
 item.terrainExtender = {
     type: "held",
-    info: function() {return `Se equipado: Aumenta a duração de ${tagTrickRoom}, ${tagWeirdRoom}, ${tagCrossRoom}, ${tagLightScreen} e ${tagSafeguard} em ${this.power()} turnos`},
+    info: function() {return `If equipped: Extends the duration of ${tagTrickRoom}, ${tagWeirdRoom}, ${tagCrossRoom}, ${tagLightScreen} e ${tagSafeguard} by ${this.power()} turnos`},
     power : function() { return 5+(2*returnItemLevel(this.id))}
 }
 
 item.dampRock = {
     type: "held",
-    info: function() {return `Se equipado: Aumenta a duração do clima ${tagRainy} em ${this.power()} turnos`},
+    info: function() {return `If equipped: Extends the weather duration of ${tagRainy} by ${this.power()} turnos`},
     power : function() { return 5+(2*returnItemLevel(this.id))}
 }
 
 item.heatRock = {
     type: "held",
-    info: function() {return `Se equipado: Aumenta a duração do clima ${tagSunny} em ${this.power()} turnos`},
+    info: function() {return `If equipped: Extends the weather duration of ${tagSunny} by ${this.power()} turnos`},
     power : function() { return 5+(2*returnItemLevel(this.id))}
 }
 
 item.icyRock = {
     type: "held",
-    info: function() {return `Se equipado: Aumenta a duração do clima ${tagHail} em ${this.power()} turnos`},
+    info: function() {return `If equipped: Extends the weather duration of ${tagHail} by ${this.power()} turnos`},
     power : function() { return 5+(2*returnItemLevel(this.id))}
 }
 
 item.smoothRock = {
     type: "held",
-    info: function() {return `Se equipado: Aumenta a duração do clima ${tagSandstorm} em ${this.power()} turnos`},
+    info: function() {return `If equipped: Extends the weather duration of ${tagSandstorm} by ${this.power()} turnos`},
     power : function() { return 5+(2*returnItemLevel(this.id))}
 }
 
 item.electricSeed = {
     type: "held",
-    info: function() {return `Se equipado: Aumenta a duração de ${tagElectricTerrain} em ${this.power()} turnos`},
+    info: function() {return `If equipped: Extends the duration of ${tagElectricTerrain} by ${this.power()} turnos`},
     power : function() { return 5+(2*returnItemLevel(this.id))}
 }
 
 item.grassySeed = {
     type: "held",
-    info: function() {return `Se equipado: Aumenta a duração de ${tagGrassyTerrain} em ${this.power()} turnos`},
+    info: function() {return `If equipped: Extends the duration of ${tagGrassyTerrain} by ${this.power()} turnos`},
     power : function() { return 5+(2*returnItemLevel(this.id))}
 }
 
 item.mistySeed = {
     type: "held",
-    info: function() {return `Se equipado: Aumenta a duração de ${tagMistyTerrain} em ${this.power()} turnos`},
+    info: function() {return `If equipped: Extends the duration of ${tagMistyTerrain} by ${this.power()} turnos`},
     power : function() { return 5+(2*returnItemLevel(this.id))}
 }
 
 item.foggySeed = {
     type: "held",
-    info: function() {return `Se equipado: Aumenta a duração do clima ${tagFoggy} em ${this.power()} turnos`},
+    info: function() {return `If equipped: Extends the weather duration of ${tagFoggy} by ${this.power()} turnos`},
     power : function() { return 5+(2*returnItemLevel(this.id))}
 }
 
@@ -642,12 +642,12 @@ item.foggySeed = {
 
 item.bottleCap = {
     type: "key",
-    info: function() {return `Obtido ao adquirir uma quantidade excedente de itens (20+ para itens equipáveis) ou trocado por outras moedas`},
+    info: function() {return `Obtained from surplus items (20+ for equippable items) or traded for other currencies`},
 }
 
 item.goldenBottleCap = {
     type: "key",
-    info: function() {return `Obtido na Battle Frontier`},
+    info: function() {return `Obtained at the Battle Frontier`},
 }
 
 
@@ -656,15 +656,15 @@ item.goldenBottleCap = {
 item.timeCandy = {
     type: "key",
     usable: true,
-    effect: function() {  if(afkSeconds<=0 && saved.currentArea!==areas.frontierSpiralingTower.id && saved.currentArea!==undefined) {afkSeconds += 10*60; this.got--; updateItemBag()} else {document.getElementById("tooltipTop").style.display = "none"; document.getElementById("tooltipMid").style.display = "none"; document.getElementById("tooltipBottom").innerHTML = `Não é possível fazer isso agora`; openTooltip()}  },
-    info: function() {return `Uso: Avança o tempo de batalha em 10 minutos. Deve ser usado durante uma batalha`},
+    effect: function() {  if(afkSeconds<=0 && saved.currentArea!==areas.frontierSpiralingTower.id && saved.currentArea!==undefined) {afkSeconds += 10*60; this.got--; updateItemBag()} else {document.getElementById("tooltipTop").style.display = "none"; document.getElementById("tooltipMid").style.display = "none"; document.getElementById("tooltipBottom").innerHTML = `You can't do that right now`; openTooltip()}  },
+    info: function() {return `Use: Advances battle time by 10 minutes. Must be used during a battle`},
 }
 
 item.timeCandyXL = {
     type: "key",
     usable: true,
-    effect: function() {  if(afkSeconds<=0 && saved.currentArea!==areas.frontierSpiralingTower.id && saved.currentArea!==undefined) {afkSeconds += 30*60; this.got--; updateItemBag()} else {document.getElementById("tooltipTop").style.display = "none"; document.getElementById("tooltipMid").style.display = "none"; document.getElementById("tooltipBottom").innerHTML = `Não é possível fazer isso agora`; openTooltip()}  },
-    info: function() {return `Uso: Avança o tempo de batalha em 30 minutos. Deve ser usado durante uma batalha`},
+    effect: function() {  if(afkSeconds<=0 && saved.currentArea!==areas.frontierSpiralingTower.id && saved.currentArea!==undefined) {afkSeconds += 30*60; this.got--; updateItemBag()} else {document.getElementById("tooltipTop").style.display = "none"; document.getElementById("tooltipMid").style.display = "none"; document.getElementById("tooltipBottom").innerHTML = `You can't do that right now`; openTooltip()}  },
+    info: function() {return `Use: Advances battle time by 30 minutes. Must be used during a battle`},
 }
 
 item.festivalTicket = {
@@ -673,7 +673,7 @@ item.festivalTicket = {
     effect: function() {
         seasonalSwitch() 
     },
-    info: function() {return `Uso: Ativa um evento sazonal específico pelos próximos 10 dias. Ele durará pelos 10 dias seguintes e será substituído por eventos já em andamento. Porém, a loja sazonal desse evento não será aberta`},
+    info: function() {return `Use: Activates a specific seasonal event for the next 10 days, replacing any event already running. That event's seasonal shop will not open`},
 }
 
 
@@ -684,38 +684,38 @@ item.festivalTicket = {
 item.rareCandy = {
     type: 'key',
     itemToUse: true,
-    info: function() {return `Uso: Aumenta o nível de um Pokémon em 1`},
+    info: function() {return `Use: Raises a Pokémon's level by 1`},
 }
 
 item.abilityPatch = {
     type: 'key',
     itemToUse: true,
-    info: function() {return `Uso: Sorteia novamente a habilidade de um Pokémon`},
+    info: function() {return `Use: Rerolls a Pokémon's ability`},
 }
 
 item.abilityCapsule = {
     type: 'key',
     itemToUse: true,
-    info: function() {return `Uso: Desbloqueia a Hidden Ability de um Pokémon`},
+    info: function() {return `Use: Unlocks a Pokémon's Hidden Ability`},
 }
 
 item.heartScale = {
     type: 'key',
     itemToUse: true,
-    info: function() {return `Uso: Reaprende um golpe previamente aprendido, adquirido através de herança genética (exceto golpes herdados através de Lock Capsules)`},
+    info: function() {return `Use: Relearns a previously learned move gained through genetic inheritance (except moves inherited with Lock Capsules)`},
 }
 
 item.energyRoot = {
     type: "key",
     usable: true,
-    effect: function() {  if(saved.geneticOperation > 1) {afkSecondsGenetics += 30*60; this.got--; updateItemBag()} else {document.getElementById("tooltipTop").style.display = "none"; document.getElementById("tooltipMid").style.display = "none"; document.getElementById("tooltipBottom").innerHTML = `Não é possível fazer isso agora`; openTooltip()}  },
-    info: function() {return `Uso: Avança o tempo de uma operação genética em 30 minutos. Deve ser usado enquanto uma operação ativa estiver em andamento`},
+    effect: function() {  if(saved.geneticOperation > 1) {afkSecondsGenetics += 30*60; this.got--; updateItemBag()} else {document.getElementById("tooltipTop").style.display = "none"; document.getElementById("tooltipMid").style.display = "none"; document.getElementById("tooltipBottom").innerHTML = `You can't do that right now`; openTooltip()}  },
+    info: function() {return `Use: Advances a genetics operation by 30 minutes. Must be used while an operation is running`},
 }
 
 item.fashionCase = {
     type: 'key',
     usable: true,
-    info: function() {return `Uso: Obtém um Decor aleatório`},
+    info: function() {return `Use: Gets a random Decor`},
     effect: function() {
 
     let pickedDecor = []
@@ -757,14 +757,14 @@ item.fashionCase = {
 item.neutralMint = {
     type: 'key',
     itemToUse: true,
-    info: function() {return `Uso: Remove a natureza de um Pokémon (volta ao neutro)`},
+    info: function() {return `Use: Removes a Pokémon's nature (back to neutral)`},
 }
 
 
 
 item.autoRefightTicket = {
     type: "key",
-    info: function() {return `Pode ser usado para reenfrentar batalhas automaticamente. Não é possível reenfrentar com o navegador fechado. É consumido ao vencer uma batalha`},
+    info: function() {return `Can be used to rematch battles automatically. Rematches don't run with the browser closed. Consumed when you win a battle`},
 }
 
 /** Insígnias de ginásio — ícone temporário: pikachuF (troque em img/pkmn/sprite ou itemIcon) */
@@ -775,7 +775,7 @@ item.gymBadgeBrock = {
     rename: "Rocha",
     subtitle: "(Gym)",
     info: function() {
-        return `Obtenha ao derrotar Brock (rematch). Troque na Poke-Mart por 1 Auto-Refight Ticket. (Possui: ${this.got})`
+        return `Get it by defeating Brock (rematch). Trade at the Poke-Mart for 1 Auto-Refight Ticket. (Owned: ${this.got})`
     },
 }
 item.gymBadgeMisty = {
@@ -784,7 +784,7 @@ item.gymBadgeMisty = {
     rename: "Cascata",
     subtitle: "(Gym)",
     info: function() {
-        return `Chance ao derrotar Misty (rematch). Troque na Poke-Mart por 1 Auto-Refight Ticket. (Possui: ${this.got})`
+        return `Chance drop from Misty (rematch). Trade at the Poke-Mart for 1 Auto-Refight Ticket. (Owned: ${this.got})`
     },
 }
 item.gymBadgeLtsurge = {
@@ -793,7 +793,7 @@ item.gymBadgeLtsurge = {
     rename: "Trovao",
     subtitle: "(Gym)",
     info: function() {
-        return `Chance ao derrotar Lt. Surge (rematch). Troque na Poke-Mart por 1 Auto-Refight Ticket. (Possui: ${this.got})`
+        return `Chance drop from Lt. Surge (rematch). Trade at the Poke-Mart for 1 Auto-Refight Ticket. (Owned: ${this.got})`
     },
 }
 item.gymBadgeErika = {
@@ -802,7 +802,7 @@ item.gymBadgeErika = {
     rename: "Arco-Iris",
     subtitle: "(Gym)",
     info: function() {
-        return `Chance ao derrotar Erika (rematch). Troque na Poke-Mart por 1 Auto-Refight Ticket. (Possui: ${this.got})`
+        return `Chance drop from Erika (rematch). Trade at the Poke-Mart for 1 Auto-Refight Ticket. (Owned: ${this.got})`
     },
 }
 item.gymBadgeKoga = {
@@ -811,7 +811,7 @@ item.gymBadgeKoga = {
     rename: "Alma",
     subtitle: "(Gym)",
     info: function() {
-        return `Chance ao derrotar Koga (rematch). Troque na Poke-Mart por 1 Auto-Refight Ticket. (Possui: ${this.got})`
+        return `Chance drop from Koga (rematch). Trade at the Poke-Mart for 1 Auto-Refight Ticket. (Owned: ${this.got})`
     },
 }
 item.gymBadgeSabrina = {
@@ -820,7 +820,7 @@ item.gymBadgeSabrina = {
     rename: "Pantano",
     subtitle: "(Gym)",
     info: function() {
-        return `Chance ao derrotar Sabrina (rematch). Troque na Poke-Mart por 1 Auto-Refight Ticket. (Possui: ${this.got})`
+        return `Chance drop from Sabrina (rematch). Trade at the Poke-Mart for 1 Auto-Refight Ticket. (Owned: ${this.got})`
     },
 }
 item.gymBadgeBlaine = {
@@ -829,7 +829,7 @@ item.gymBadgeBlaine = {
     rename: "Vulcao",
     subtitle: "(Gym)",
     info: function() {
-        return `Chance ao derrotar Blaine (rematch). Troque na Poke-Mart por 1 Auto-Refight Ticket. (Possui: ${this.got})`
+        return `Chance drop from Blaine (rematch). Trade at the Poke-Mart for 1 Auto-Refight Ticket. (Owned: ${this.got})`
     },
 }
 item.gymBadgeGiovanni = {
@@ -838,7 +838,7 @@ item.gymBadgeGiovanni = {
     rename: "Terra",
     subtitle: "(Gym)",
     info: function() {
-        return `Chance ao derrotar Giovanni (rematch). Troque na Poke-Mart por 1 Auto-Refight Ticket. (Possui: ${this.got})`
+        return `Chance drop from Giovanni (rematch). Trade at the Poke-Mart for 1 Auto-Refight Ticket. (Owned: ${this.got})`
     },
 }
 
@@ -859,22 +859,22 @@ item.gymBadgeGiovanni = {
 
 item.yellowApricorn = {
     type: "key",
-    info: function() {return `Obtido em raids T3 e T4. Trocado na Poke-Mart`},
+    info: function() {return `Obtained from T3 and T4 raids. Traded at the Poke-Mart`},
 }
 
 item.pinkApricorn = {
     type: "key",
-    info: function() {return `Obtido em raids T3 e T4. Trocado na Poke-Mart`},
+    info: function() {return `Obtained from T3 and T4 raids. Traded at the Poke-Mart`},
 }
 
 item.greenApricorn = {
     type: "key",
-    info: function() {return `Obtido em raids T3 e T4. Trocado na Poke-Mart`},
+    info: function() {return `Obtained from T3 and T4 raids. Traded at the Poke-Mart`},
 }
 
 item.whiteApricorn = {
     type: "key",
-    info: function() {return `Obtido em raids de mega-dimensão ★ e ★★. Trocado na Poke-Mart`},
+    info: function() {return `Obtained from ★ and ★★ mega-dimension raids. Traded at the Poke-Mart`},
 }
 
 item.blackApricorn = {
@@ -890,29 +890,29 @@ item.blackApricorn = {
 
 item.megaShard = {
     type: "key",
-    info: function() {return `Pode ser usado para capturar Pokémon na Mega-Dimension. Expira ao final da rotação atual da Mega-Dimension`},
+    info: function() {return `Can be used to catch Pokémon in the Mega-Dimension. Expires when the current Mega-Dimension rotation ends`},
 }
 
 item.megaPiece = {
     type: "key",
-    info: function() {return `Pode ser usado para capturar Pokémon na Mega-Dimension. Expira ao final da rotação atual da Mega-Dimension`},
+    info: function() {return `Can be used to catch Pokémon in the Mega-Dimension. Expires when the current Mega-Dimension rotation ends`},
 }
 
 item.megaChunk = {
     type: "key",
-    info: function() {return `Pode ser usado para capturar Pokémon na Mega-Dimension. Expira ao final da rotação atual da Mega-Dimension`},
+    info: function() {return `Can be used to catch Pokémon in the Mega-Dimension. Expires when the current Mega-Dimension rotation ends`},
 }
 
 item.megaCluster = {
     type: "key",
-    info: function() {return `Pode ser usado para capturar Pokémon de evento. Expira ao final do evento`},
+    info: function() {return `Can be used to catch event Pokémon. Expires when the event ends`},
 }
 
 item.primalEarth = {
     type: "key",
     rotation: 2,
     itemToUse : true,
-    info: function() {return `Pode ser usado para capturar Pokémon de evento. Expira ao final do evento`},
+    info: function() {return `Can be used to catch event Pokémon. Expires when the event ends`},
 }
 
 
@@ -920,76 +920,76 @@ item.primalEarth = {
 item.articRock = {
     type: "key",
     rotation: 1,
-    info: function() {return `Pode ser usado para capturar Pokémon de evento. Expira ao final do evento`},
+    info: function() {return `Can be used to catch event Pokémon. Expires when the event ends`},
 }
 
 item.ancientOrchid = {
     type: "key",
     rotation: 2,
-    info: function() {return `Pode ser usado para capturar Pokémon de evento. Expira ao final do evento`},
+    info: function() {return `Can be used to catch event Pokémon. Expires when the event ends`},
 }
 
 item.futureDisk = {
     type: "key",
     rotation: 5,
-    info: function() {return `Pode ser usado para capturar Pokémon de evento. Expira ao final do evento`},
+    info: function() {return `Can be used to catch event Pokémon. Expires when the event ends`},
 }
 
 item.ancientKeystone = {
     type: "key",
     rotation: 3,
-    info: function() {return `Pode ser usado para capturar Pokémon de evento. Expira ao final do evento`},
+    info: function() {return `Can be used to catch event Pokémon. Expires when the event ends`},
     
 }
 
 item.steelKeystone = {
     type: "key",
     rotation: 3,
-    info: function() {return `Pode ser usado para capturar Pokémon de evento. Expira ao final do evento`},
+    info: function() {return `Can be used to catch event Pokémon. Expires when the event ends`},
 }
 
 
 item.aetherKeycard = {
     type: "key",
     rotation: 4,
-    info: function() {return `Pode ser usado para capturar Pokémon de evento. Expira ao final do evento`},
+    info: function() {return `Can be used to catch event Pokémon. Expires when the event ends`},
 }
 
 item.wormholeResidue = {
     type: "key",
     rotation: 4,
-    info: function() {return `Pode ser usado para capturar Pokémon de evento. Expira ao final do evento`},
+    info: function() {return `Can be used to catch event Pokémon. Expires when the event ends`},
 }
 
 item.futureContraption = {
     type: "key",
     rotation: 5,
-    info: function() {return `Pode ser usado para capturar Pokémon de evento. Expira ao final do evento`},
+    info: function() {return `Can be used to catch event Pokémon. Expires when the event ends`},
 }
 
 
 item.redChain = {
     type: "key",
     rotation: 6,
-    info: function() {return `Pode ser usado para capturar Pokémon de evento. Expira ao final do evento`},
+    info: function() {return `Can be used to catch event Pokémon. Expires when the event ends`},
 }
 
 item.wisdomPetal = {
     type: "key",
     rotation: 6,
-    info: function() {return `Pode ser usado para capturar Pokémon de evento. Expira ao final do evento`},
+    info: function() {return `Can be used to catch event Pokémon. Expires when the event ends`},
 }
 
 item.epochFeather = {
     type: "key",
     rotation: 1,
-    info: function() {return `Pode ser usado para capturar Pokémon de evento. Expira ao final do evento`},
+    info: function() {return `Can be used to catch event Pokémon. Expires when the event ends`},
 }
 
 item.pokeflute = {
     type: "key",
     rotation: 1,
-    info: function() {return `Pode ser usado para capturar Pokémon de evento. Expira ao final do evento`},
+    info: function() {return `Can be used to catch event Pokémon. Expires when the event ends`},
 }
 
 
@@ -1004,7 +1004,7 @@ item.pokeflute = {
 item.oldGateau = {
     type: "key",
     event: `halloween`,
-    info: function() {return `Moeda dos eventos, encontrada ao derrotar Pokémon selvagens. ${season[saved.currentSeason] ? `Expira em ${season[saved.currentSeason].end.day}/${season[saved.currentSeason].end.month}` : `Só aparece durante um evento`}`},
+    info: function() {return `Event currency, found by defeating wild Pokémon. ${season[saved.currentSeason] ? `Expires in ${season[saved.currentSeason].end.day}/${season[saved.currentSeason].end.month}` : `Only appears during an event`}`},
 }
 
 
@@ -1041,42 +1041,42 @@ item.hpUp = {
     subtitle: `(Hp)`,
     type: 'key',
     vitamin: true,
-    info: function() {return `Uso: Aumenta o IV de HP de um Pokémon em 1`},
+    info: function() {return `Use: Raises a Pokémon's HP IV by 1`},
 }
 
 item.protein = {
     subtitle: `(Attack)`,
     type: 'key',
     vitamin: true,
-    info: function() {return `Uso: Aumenta o IV de Ataque de um Pokémon em 1`},
+    info: function() {return `Use: Raises a Pokémon's Attack IV by 1`},
 }
 
 item.iron = {
     subtitle: `(Defense)`,
     type: 'key',
     vitamin: true,
-    info: function() {return `Uso: Aumenta o IV de Defesa de um Pokémon em 1`},
+    info: function() {return `Use: Raises a Pokémon's Defense IV by 1`},
 }
 
 item.calcium = {
     subtitle: `(Special Attack)`,
     type: 'key',
     vitamin: true,
-    info: function() {return `Uso: Aumenta o IV de Ataque Especial de um Pokémon em 1`},
+    info: function() {return `Use: Raises a Pokémon's Sp. Atk IV by 1`},
 }
 
 item.zinc = {
     subtitle: `(Special Defense)`,
     type: 'key',
     vitamin: true,
-    info: function() {return `Uso: Aumenta o IV de Defesa Especial de um Pokémon em 1`},
+    info: function() {return `Use: Raises a Pokémon's Sp. Def IV by 1`},
 }
 
 item.carbos = {
     subtitle: `(Speed)`,
     type: 'key',
     vitamin: true,
-    info: function() {return `Uso: Aumenta o IV de Velocidade de um Pokémon em 1`},
+    info: function() {return `Use: Raises a Pokémon's Speed IV by 1`},
 }
 
 
@@ -1084,60 +1084,60 @@ item.carbos = {
 
 item.waterStone = {
     evo: true,
-    info: function() {return `Uso: Evolui certos tipos de Pokémon (deve estar no nível ${wildAreaLevel2}+)`},
+    info: function() {return `Use: Evolves certain Pokémon (must be at level ${wildAreaLevel2}+)`},
 }
 item.thunderStone = {
     evo: true,
-    info: function() {return `Uso: Evolui certos tipos de Pokémon (deve estar no nível ${wildAreaLevel2}+)`},
+    info: function() {return `Use: Evolves certain Pokémon (must be at level ${wildAreaLevel2}+)`},
 }
 item.sunStone = {
     evo: true,
-    info: function() {return `Uso: Evolui certos tipos de Pokémon (deve estar no nível ${wildAreaLevel2}+)`},
+    info: function() {return `Use: Evolves certain Pokémon (must be at level ${wildAreaLevel2}+)`},
 }
 
 item.linkStone = {
     evo: true,
-    info: function() {return `Uso: Evolui certos tipos de Pokémon (deve estar no nível ${wildAreaLevel4}+)`},
+    info: function() {return `Use: Evolves certain Pokémon (must be at level ${wildAreaLevel4}+)`},
 }
 
 item.ovalStone = {
     evo: true,
-    info: function() {return `Uso: Evolui certos tipos de Pokémon (deve estar no nível ${wildAreaLevel2}+)`},
+    info: function() {return `Use: Evolves certain Pokémon (must be at level ${wildAreaLevel2}+)`},
 }
 item.moonStone = {
     evo: true,
-    info: function() {return `Uso: Evolui certos tipos de Pokémon (deve estar no nível ${wildAreaLevel2}+)`},
+    info: function() {return `Use: Evolves certain Pokémon (must be at level ${wildAreaLevel2}+)`},
 }
 item.leafStone = {
     evo: true,
-    info: function() {return `Uso: Evolui certos tipos de Pokémon (deve estar no nível ${wildAreaLevel2}+)`},
+    info: function() {return `Use: Evolves certain Pokémon (must be at level ${wildAreaLevel2}+)`},
 }
 item.iceStone = {
     evo: true,
-    info: function() {return `Uso: Evolui certos tipos de Pokémon (deve estar no nível ${wildAreaLevel2}+)`},
+    info: function() {return `Use: Evolves certain Pokémon (must be at level ${wildAreaLevel2}+)`},
 }
 
 item.fireStone = {
     evo: true,
-    info: function() {return `Uso: Evolui certos tipos de Pokémon (deve estar no nível ${wildAreaLevel2}+)`},
+    info: function() {return `Use: Evolves certain Pokémon (must be at level ${wildAreaLevel2}+)`},
 }
 item.duskStone = {
     evo: true,
-    info: function() {return `Uso: Evolui certos tipos de Pokémon (deve estar no nível ${wildAreaLevel2}+)`},
+    info: function() {return `Use: Evolves certain Pokémon (must be at level ${wildAreaLevel2}+)`},
 }
 item.dawnStone = {
     evo: true,
-    info: function() {return `Uso: Evolui certos tipos de Pokémon (deve estar no nível ${wildAreaLevel2}+)`},
+    info: function() {return `Use: Evolves certain Pokémon (must be at level ${wildAreaLevel2}+)`},
 }
 
 item.shinyStone = {
     evo: true,
-    info: function() {return `Uso: Evolui certos tipos de Pokémon (deve estar no nível ${wildAreaLevel2}+)`},
+    info: function() {return `Use: Evolves certain Pokémon (must be at level ${wildAreaLevel2}+)`},
 }
 
 item.oddRock = {
     evo: true,
-    info: function() {return `Uso: Evolui certos tipos de Pokémon (deve estar no nível ${wildAreaLevel4}+)`},
+    info: function() {return `Use: Evolves certain Pokémon (must be at level ${wildAreaLevel4}+)`},
 }
 
 
@@ -1145,67 +1145,67 @@ item.everstone = {
     rename: `neverstone`,
     type: "key",
     genetics: true,
-    info: function() {return `Item de auxílio genético: Sorteia novamente a habilidade do Pokémon hospedeiro. Possui uma chance aumentada de sortear habilidades incomuns e raras`},
+    info: function() {return `Genetics aid item: Rerolls the host Pokémon's ability, with a higher chance of uncommon and rare ones`},
 }
 
 item.powerAnklet = {
     subtitle: `(Speed)`,
     type: "key",
     genetics: true,
-    info: function() {return `Item de auxílio genético: Garante a chance de herdar o IV de Velocidade`},
+    info: function() {return `Genetics aid item: Guarantees the chance to inherit the Speed IV`},
 }
 
 item.powerBand = {
     subtitle: `(Special Defense)`,
     type: "key",
     genetics: true,
-    info: function() {return `Item de auxílio genético: Garante a chance de herdar o IV de Defesa Especial`},
+    info: function() {return `Genetics aid item: Guarantees the chance to inherit the Sp. Def IV`},
 }
 
 item.powerBelt = {
     subtitle: `(Defense)`,
     type: "key",
     genetics: true,
-    info: function() {return `Item de auxílio genético: Garante a chance de herdar o IV de Defesa`},
+    info: function() {return `Genetics aid item: Guarantees the chance to inherit the Defense IV`},
 }
 
 item.powerBracer = {
     subtitle: `(Attack)`,
     type: "key",
     genetics: true,
-    info: function() {return `Item de auxílio genético: Garante a chance de herdar o IV de Ataque`},
+    info: function() {return `Genetics aid item: Guarantees the chance to inherit the Attack IV`},
 }
 
 item.powerLens = {
     subtitle: `(Special Attack)`,
     type: "key",
     genetics: true,
-    info: function() {return `Item de auxílio genético: Garante a chance de herdar o IV de Ataque Especial`},
+    info: function() {return `Genetics aid item: Guarantees the chance to inherit the Sp. Atk IV`},
 }
 
 item.powerWeight = {
     subtitle: `(Hp)`,
     type: "key",
     genetics: true,
-    info: function() {return `Item de auxílio genético: Garante a chance de herdar o IV de HP`},
+    info: function() {return `Genetics aid item: Guarantees the chance to inherit the HP IV`},
 }
 
 item.machoBrace = {
     type: "key",
     genetics: true,
-    info: function() {return `Item de auxílio genético: Multiplica por 10 a chance de herdar IVs`},
+    info: function() {return `Genetics aid item: Multiplies the chance to inherit IVs by 10`},
 }
 
 item.lockCapsule = {
     type: "key",
     genetics: true,
-    info: function() {return `Item de auxílio genético: Transfere os golpes atualmente equipados da amostra para o movepool do hospedeiro. O hospedeiro manterá tanto seus golpes equipados quanto os recém-transferidos, mas a amostra perderá os seus equipados. Só pode ser usado com pelo menos um nível de compatibilidade, e não funciona em signature moves`},
+    info: function() {return `Genetics aid item: Transfers the sample's equipped moves into the host's movepool. The host keeps its own equipped moves plus the new ones, but the sample loses its equipped moves. Needs at least one compatibility level and doesn't work on signature moves`},
 }
 
 item.destinyKnot = {
     type: "key",
     genetics: true,
-    info: function() {return `Item de auxílio genético: Troca a habilidade do Pokémon pela da amostra. Só pode ser usado com pelo menos um nível de compatibilidade e não funciona em Hidden Abilities`},
+    info: function() {return `Genetics aid item: Swaps the Pokémon's ability for the sample's. Needs at least one compatibility level and doesn't work on Hidden Abilities`},
 }
 
 
@@ -1223,7 +1223,7 @@ item.destinyKnot = {
 item.abomasite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaAbomasnow.id },
 }
@@ -1231,7 +1231,7 @@ item.abomasite = {
 item.absolite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaAbsol.id },
 }
@@ -1239,7 +1239,7 @@ item.absolite = {
 item.aerodactylite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaAerodactyl.id },
 }
@@ -1247,7 +1247,7 @@ item.aerodactylite = {
 item.aggronite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaAggron.id },
 }
@@ -1255,7 +1255,7 @@ item.aggronite = {
 item.alakazite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaAlakazam.id },
 }
@@ -1263,7 +1263,7 @@ item.alakazite = {
 item.altarianite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaAltaria.id },
 }
@@ -1271,7 +1271,7 @@ item.altarianite = {
 item.ampharosite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaAmpharos.id },
 }
@@ -1279,7 +1279,7 @@ item.ampharosite = {
 item.audinite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaAudino.id },
 }
@@ -1287,7 +1287,7 @@ item.audinite = {
 item.banettite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaBanette.id },
 }
@@ -1295,7 +1295,7 @@ item.banettite = {
 item.barbaracite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaBarbaracle.id },
 }
@@ -1303,7 +1303,7 @@ item.barbaracite = {
 item.baxcaliburite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaBaxcalibur.id },
 }
@@ -1311,7 +1311,7 @@ item.baxcaliburite = {
 item.beedrillite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaBeedrill.id },
 }
@@ -1319,7 +1319,7 @@ item.beedrillite = {
 item.blastoisinite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaBlastoise.id },
 }
@@ -1327,7 +1327,7 @@ item.blastoisinite = {
 item.blazikenite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaBlaziken.id },
 }
@@ -1335,7 +1335,7 @@ item.blazikenite = {
 item.cameruptite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaCamerupt.id },
 }
@@ -1343,7 +1343,7 @@ item.cameruptite = {
 item.charizarditeX = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaCharizardX.id },
 }
@@ -1351,28 +1351,28 @@ item.charizarditeX = {
 item.charizarditeY = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaCharizardY.id },
 }
 
 item.diancite = {
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaDiancie.id },
 }
 
 item.heatranite = {
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaHeatran.id },
 }
 
 item.dragonitite = {
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaDragonite.id },
 }
@@ -1380,7 +1380,7 @@ item.dragonitite = {
 item.falinksite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaFalinks.id },
 }
@@ -1388,7 +1388,7 @@ item.falinksite = {
 item.feralitite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaFeraligatr.id },
 }
@@ -1396,7 +1396,7 @@ item.feralitite = {
 item.galladite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaGallade.id },
 }
@@ -1404,7 +1404,7 @@ item.galladite = {
 item.garchompite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaGarchomp.id },
 }
@@ -1412,7 +1412,7 @@ item.garchompite = {
 item.glalitite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaGlalie.id },
 }
@@ -1420,7 +1420,7 @@ item.glalitite = {
 item.gardevoirite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaGardevoir.id },
 }
@@ -1428,7 +1428,7 @@ item.gardevoirite = {
 item.gengarite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaGengar.id },
 }
@@ -1436,7 +1436,7 @@ item.gengarite = {
 item.gyaradosite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaGyarados.id },
 }
@@ -1444,7 +1444,7 @@ item.gyaradosite = {
 item.heracronite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaHeracross.id },
 }
@@ -1452,7 +1452,7 @@ item.heracronite = {
 item.houndoominite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaHoundoom.id },
 }
@@ -1460,7 +1460,7 @@ item.houndoominite = {
 item.hawluchanite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaHawlucha.id },
 }
@@ -1468,7 +1468,7 @@ item.hawluchanite = {
 item.kangaskhanite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaKangaskhan.id },
 }
@@ -1476,7 +1476,7 @@ item.kangaskhanite = {
 item.lopunnite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaLopunny.id },
 }
@@ -1484,7 +1484,7 @@ item.lopunnite = {
 item.lucarionite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaLucario.id },
 }
@@ -1492,7 +1492,7 @@ item.lucarionite = {
 item.lucarioniteZ = {
 
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaLucarioZ.id },
 }
@@ -1500,7 +1500,7 @@ item.lucarioniteZ = {
 item.manectite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaManectric.id },
 }
@@ -1508,7 +1508,7 @@ item.manectite = {
 item.mawilite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaMawile.id },
 }
@@ -1516,7 +1516,7 @@ item.mawilite = {
 item.medichamite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaMedicham.id },
 }
@@ -1524,7 +1524,7 @@ item.medichamite = {
 item.metagrossite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaMetagross.id },
 }
@@ -1532,7 +1532,7 @@ item.metagrossite = {
 item.mewtwoniteX = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaMewtwoX.id },
 }
@@ -1540,7 +1540,7 @@ item.mewtwoniteX = {
 item.mewtwoniteY = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaMewtwoY.id },
 }
@@ -1548,7 +1548,7 @@ item.mewtwoniteY = {
 item.pidgeotite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaPidgeot.id },
 }
@@ -1556,7 +1556,7 @@ item.pidgeotite = {
 item.pyroarite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaPyroar.id },
 }
@@ -1565,7 +1565,7 @@ item.pyroarite = {
 item.pinsirite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaPinsir.id },
 }
@@ -1574,7 +1574,7 @@ item.pinsirite = {
 item.raichutiteX = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaRaichuX.id },
 }
@@ -1582,7 +1582,7 @@ item.raichutiteX = {
 item.raichutiteY = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaRaichuY.id },
 }
@@ -1590,7 +1590,7 @@ item.raichutiteY = {
 item.sablenite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaSableye.id },
 }
@@ -1600,7 +1600,7 @@ item.sablenite = {
 item.salamencite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaSalamence.id },
 }
@@ -1608,7 +1608,7 @@ item.salamencite = {
 item.sceptilite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaSceptile.id },
 }
@@ -1616,7 +1616,7 @@ item.sceptilite = {
 item.scizorite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaScizor.id },
 }
@@ -1624,7 +1624,7 @@ item.scizorite = {
 item.sharpedonite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaSharpedo.id },
 }
@@ -1632,7 +1632,7 @@ item.sharpedonite = {
 item.slowbronite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaSlowbro.id },
 }
@@ -1640,7 +1640,7 @@ item.slowbronite = {
 item.steelixite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaSteelix.id },
 }
@@ -1648,7 +1648,7 @@ item.steelixite = {
 item.swampertite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaSwampert.id },
 }
@@ -1656,7 +1656,7 @@ item.swampertite = {
 item.tyranitarite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaTyranitar.id },
 }
@@ -1664,7 +1664,7 @@ item.tyranitarite = {
 item.venusaurite = {
     
     evo: true,
-    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    info: function() {return `Use: Evolves a certain Pokémon<br>If equipped: Boosts damage dealt by ${format(this.heldBonusPkmn())} by x${this.heldBonusPower().toFixed(2)}`},
     heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
     heldBonusPkmn: function() { return pkmn.megaVenusaur.id },
 }
@@ -1687,29 +1687,29 @@ item.venusaurite = {
 
 item.magazineSubscription = {
     type: "key",
-    info: function() {return `Melhoria Permanente: Recompensas diárias de exportação concedem um Fashion Case extra`},
+    info: function() {return `Permanent Upgrade: Daily export rewards give an extra Fashion Case`},
 }
 
 item.battlePass = {
     type: "key",
-    info: function() {return `Melhoria Permanente: Treinadores na battle frontier concedem +3 Golden Bottle Caps extras`},
+    info: function() {return `Permanent Upgrade: Battle Frontier trainers give +3 extra Golden Bottle Caps`},
 }
 
 item.replicatorUpgradeS = {
     type: "key",
-    info: function() {return `Melhoria Permanente: Diminui em 30 minutos o tempo necessário para operações genéticas (até um mínimo de 10 minutos)`},
+    info: function() {return `Permanent Upgrade: Cuts genetics operation time by 30 minutes (down to a minimum of 10 minutes)`},
 }
 
 item.replicatorUpgradeE = {
     type: "key",
-    info: function() {return `Melhoria Permanente: Permite que TODOS os golpes sejam herdáveis por um hospedeiro de divisão B ou inferior (incluindo Signature e Egg moves). Para que isso aconteça, são necessários pelo menos dois níveis de compatibilidade<br><br>Duas ou mais Egg Moves exatas transferidas dessa forma não podem estar presentes ao mesmo tempo em um único time, a menos que o usuário do golpe possua esse golpe como uma Egg Move ou Signature Move inerente`},
+    info: function() {return `Permanent Upgrade: Lets a host of division B or lower inherit ALL moves (including Signature and Egg moves). Needs at least two compatibility levels<br><br>Two or more identical Egg Moves passed this way cannot be on the same team unless the user has that move as an inherent Egg Move or Signature Move`},
 }
 
 
 
 item.mysteryEgg = {
     type: "key",
-    info: function() {return `Um ovo ainda não chocado. Saia do combate para descobrir o conteúdo!`},
+    info: function() {return `An unhatched egg. Leave combat to discover what is inside!`},
     hidden:true
 }
 
@@ -1729,7 +1729,7 @@ item.nothing = {
 item.buginiumZ = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Independente de quem estiver segurando, a cada ${this.power()} turnos, executa um ataque coordenado do tipo Bug caso o portador não esteja desmaiado. Se será físico ou especial depende do maior status do portador (se forem iguais, será aleatório, mas causará x1.25 mais dano). Esse ataque se beneficia dos status e do tipo do portador, mas não de suas habilidades nem de seus buffs. Apenas um Z Crystal pode ser equipado por time`},
+    info: function() {return `If equipped: No matter who holds it, every ${this.power()} turns, performs a coordinated Bug-type attack if the holder has not fainted. Physical or special depends on the holder's higher stat (if equal it is random, but deals x1.25 more damage). The attack uses the holder's stats and type, but not its abilities or buffs. Only one Z Crystal can be equipped per team`},
     power : function() { return 20-(2*returnItemLevel(this.id))},
     zType: `bug`
 }
@@ -1737,7 +1737,7 @@ item.buginiumZ = {
 item.darkiniumZ = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Independente de quem estiver segurando, a cada ${this.power()} turnos, executa um ataque coordenado do tipo Dark caso o portador não esteja desmaiado. Se será físico ou especial depende do maior status do portador (se forem iguais, será aleatório, mas causará x1.25 mais dano). Esse ataque se beneficia dos status e do tipo do portador, mas não de suas habilidades nem de seus buffs. Apenas um Z Crystal pode ser equipado por time`},
+    info: function() {return `If equipped: No matter who holds it, every ${this.power()} turns, performs a coordinated Dark-type attack if the holder has not fainted. Physical or special depends on the holder's higher stat (if equal it is random, but deals x1.25 more damage). The attack uses the holder's stats and type, but not its abilities or buffs. Only one Z Crystal can be equipped per team`},
     power : function() { return 20-(2*returnItemLevel(this.id))},
     zType: `dark`
 }
@@ -1745,7 +1745,7 @@ item.darkiniumZ = {
 item.dragoniumZ = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Independente de quem estiver segurando, a cada ${this.power()} turnos, executa um ataque coordenado do tipo Dragon caso o portador não esteja desmaiado. Se será físico ou especial depende do maior status do portador (se forem iguais, será aleatório, mas causará x1.25 mais dano). Esse ataque se beneficia dos status e do tipo do portador, mas não de suas habilidades nem de seus buffs. Apenas um Z Crystal pode ser equipado por time`},
+    info: function() {return `If equipped: No matter who holds it, every ${this.power()} turns, performs a coordinated Dragon-type attack if the holder has not fainted. Physical or special depends on the holder's higher stat (if equal it is random, but deals x1.25 more damage). The attack uses the holder's stats and type, but not its abilities or buffs. Only one Z Crystal can be equipped per team`},
     power : function() { return 20-(2*returnItemLevel(this.id))},
     zType: `dragon`
 }
@@ -1753,7 +1753,7 @@ item.dragoniumZ = {
 item.electriumZ = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Independente de quem estiver segurando, a cada ${this.power()} turnos, executa um ataque coordenado do tipo Electric caso o portador não esteja desmaiado. Se será físico ou especial depende do maior status do portador (se forem iguais, será aleatório, mas causará x1.25 mais dano). Esse ataque se beneficia dos status e do tipo do portador, mas não de suas habilidades nem de seus buffs. Apenas um Z Crystal pode ser equipado por time`},
+    info: function() {return `If equipped: No matter who holds it, every ${this.power()} turns, performs a coordinated Electric-type attack if the holder has not fainted. Physical or special depends on the holder's higher stat (if equal it is random, but deals x1.25 more damage). The attack uses the holder's stats and type, but not its abilities or buffs. Only one Z Crystal can be equipped per team`},
     power : function() { return 20-(2*returnItemLevel(this.id))},
     zType: `electric`
 }
@@ -1761,7 +1761,7 @@ item.electriumZ = {
 item.fairiumZ = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Independente de quem estiver segurando, a cada ${this.power()} turnos, executa um ataque coordenado do tipo Fairy caso o portador não esteja desmaiado. Se será físico ou especial depende do maior status do portador (se forem iguais, será aleatório, mas causará x1.25 mais dano). Esse ataque se beneficia dos status e do tipo do portador, mas não de suas habilidades nem de seus buffs. Apenas um Z Crystal pode ser equipado por time`},
+    info: function() {return `If equipped: No matter who holds it, every ${this.power()} turns, performs a coordinated Fairy-type attack if the holder has not fainted. Physical or special depends on the holder's higher stat (if equal it is random, but deals x1.25 more damage). The attack uses the holder's stats and type, but not its abilities or buffs. Only one Z Crystal can be equipped per team`},
     power : function() { return 20-(2*returnItemLevel(this.id))},
     zType: `fairy`
 }
@@ -1769,7 +1769,7 @@ item.fairiumZ = {
 item.fightiniumZ = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Independente de quem estiver segurando, a cada ${this.power()} turnos, executa um ataque coordenado do tipo Fighting caso o portador não esteja desmaiado. Se será físico ou especial depende do maior status do portador (se forem iguais, será aleatório, mas causará x1.25 mais dano). Esse ataque se beneficia dos status e do tipo do portador, mas não de suas habilidades nem de seus buffs. Apenas um Z Crystal pode ser equipado por time`},
+    info: function() {return `If equipped: No matter who holds it, every ${this.power()} turns, performs a coordinated Fighting-type attack if the holder has not fainted. Physical or special depends on the holder's higher stat (if equal it is random, but deals x1.25 more damage). The attack uses the holder's stats and type, but not its abilities or buffs. Only one Z Crystal can be equipped per team`},
     power : function() { return 20-(2*returnItemLevel(this.id))},
     zType: `fighting`
 }
@@ -1777,7 +1777,7 @@ item.fightiniumZ = {
 item.firiumZ = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Independente de quem estiver segurando, a cada ${this.power()} turnos, executa um ataque coordenado do tipo Fire caso o portador não esteja desmaiado. Se será físico ou especial depende do maior status do portador (se forem iguais, será aleatório, mas causará x1.25 mais dano). Esse ataque se beneficia dos status e do tipo do portador, mas não de suas habilidades nem de seus buffs. Apenas um Z Crystal pode ser equipado por time`},
+    info: function() {return `If equipped: No matter who holds it, every ${this.power()} turns, performs a coordinated Fire-type attack if the holder has not fainted. Physical or special depends on the holder's higher stat (if equal it is random, but deals x1.25 more damage). The attack uses the holder's stats and type, but not its abilities or buffs. Only one Z Crystal can be equipped per team`},
     power : function() { return 20-(2*returnItemLevel(this.id))},
     zType: `fire`
 }
@@ -1785,7 +1785,7 @@ item.firiumZ = {
 item.flyiniumZ = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Independente de quem estiver segurando, a cada ${this.power()} turnos, executa um ataque coordenado do tipo Flying caso o portador não esteja desmaiado. Se será físico ou especial depende do maior status do portador (se forem iguais, será aleatório, mas causará x1.25 mais dano). Esse ataque se beneficia dos status e do tipo do portador, mas não de suas habilidades nem de seus buffs. Apenas um Z Crystal pode ser equipado por time`},
+    info: function() {return `If equipped: No matter who holds it, every ${this.power()} turns, performs a coordinated Flying-type attack if the holder has not fainted. Physical or special depends on the holder's higher stat (if equal it is random, but deals x1.25 more damage). The attack uses the holder's stats and type, but not its abilities or buffs. Only one Z Crystal can be equipped per team`},
     power : function() { return 20-(2*returnItemLevel(this.id))},
     zType: `flying`
 }
@@ -1793,7 +1793,7 @@ item.flyiniumZ = {
 item.ghostiumZ = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Independente de quem estiver segurando, a cada ${this.power()} turnos, executa um ataque coordenado do tipo Ghost caso o portador não esteja desmaiado. Se será físico ou especial depende do maior status do portador (se forem iguais, será aleatório, mas causará x1.25 mais dano). Esse ataque se beneficia dos status e do tipo do portador, mas não de suas habilidades nem de seus buffs. Apenas um Z Crystal pode ser equipado por time`},
+    info: function() {return `If equipped: No matter who holds it, every ${this.power()} turns, performs a coordinated Ghost-type attack if the holder has not fainted. Physical or special depends on the holder's higher stat (if equal it is random, but deals x1.25 more damage). The attack uses the holder's stats and type, but not its abilities or buffs. Only one Z Crystal can be equipped per team`},
     power : function() { return 20-(2*returnItemLevel(this.id))},
     zType: `ghost`
 }
@@ -1801,7 +1801,7 @@ item.ghostiumZ = {
 item.grassiumZ = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Independente de quem estiver segurando, a cada ${this.power()} turnos, executa um ataque coordenado do tipo Grass caso o portador não esteja desmaiado. Se será físico ou especial depende do maior status do portador (se forem iguais, será aleatório, mas causará x1.25 mais dano). Esse ataque se beneficia dos status e do tipo do portador, mas não de suas habilidades nem de seus buffs. Apenas um Z Crystal pode ser equipado por time`},
+    info: function() {return `If equipped: No matter who holds it, every ${this.power()} turns, performs a coordinated Grass-type attack if the holder has not fainted. Physical or special depends on the holder's higher stat (if equal it is random, but deals x1.25 more damage). The attack uses the holder's stats and type, but not its abilities or buffs. Only one Z Crystal can be equipped per team`},
     power : function() { return 20-(2*returnItemLevel(this.id))},
     zType: `grass`
 }
@@ -1809,7 +1809,7 @@ item.grassiumZ = {
 item.groundiumZ = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Independente de quem estiver segurando, a cada ${this.power()} turnos, executa um ataque coordenado do tipo Ground caso o portador não esteja desmaiado. Se será físico ou especial depende do maior status do portador (se forem iguais, será aleatório, mas causará x1.25 mais dano). Esse ataque se beneficia dos status e do tipo do portador, mas não de suas habilidades nem de seus buffs. Apenas um Z Crystal pode ser equipado por time`},
+    info: function() {return `If equipped: No matter who holds it, every ${this.power()} turns, performs a coordinated Ground-type attack if the holder has not fainted. Physical or special depends on the holder's higher stat (if equal it is random, but deals x1.25 more damage). The attack uses the holder's stats and type, but not its abilities or buffs. Only one Z Crystal can be equipped per team`},
     power : function() { return 20-(2*returnItemLevel(this.id))},
     zType: `ground`
 }
@@ -1817,7 +1817,7 @@ item.groundiumZ = {
 item.iciumZ = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Independente de quem estiver segurando, a cada ${this.power()} turnos, executa um ataque coordenado do tipo Ice caso o portador não esteja desmaiado. Se será físico ou especial depende do maior status do portador (se forem iguais, será aleatório, mas causará x1.25 mais dano). Esse ataque se beneficia dos status e do tipo do portador, mas não de suas habilidades nem de seus buffs. Apenas um Z Crystal pode ser equipado por time`},
+    info: function() {return `If equipped: No matter who holds it, every ${this.power()} turns, performs a coordinated Ice-type attack if the holder has not fainted. Physical or special depends on the holder's higher stat (if equal it is random, but deals x1.25 more damage). The attack uses the holder's stats and type, but not its abilities or buffs. Only one Z Crystal can be equipped per team`},
     power : function() { return 20-(2*returnItemLevel(this.id))},
     zType: `ice`
 }
@@ -1825,7 +1825,7 @@ item.iciumZ = {
 item.normaliumZ = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Independente de quem estiver segurando, a cada ${this.power()} turnos, executa um ataque coordenado do tipo Normal caso o portador não esteja desmaiado. Se será físico ou especial depende do maior status do portador (se forem iguais, será aleatório, mas causará x1.25 mais dano). Esse ataque se beneficia dos status e do tipo do portador, mas não de suas habilidades nem de seus buffs. Apenas um Z Crystal pode ser equipado por time`},
+    info: function() {return `If equipped: No matter who holds it, every ${this.power()} turns, performs a coordinated Normal-type attack if the holder has not fainted. Physical or special depends on the holder's higher stat (if equal it is random, but deals x1.25 more damage). The attack uses the holder's stats and type, but not its abilities or buffs. Only one Z Crystal can be equipped per team`},
     power : function() { return 20-(2*returnItemLevel(this.id))},
     zType: `normal`
 }
@@ -1833,7 +1833,7 @@ item.normaliumZ = {
 item.poisoniumZ = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Independente de quem estiver segurando, a cada ${this.power()} turnos, executa um ataque coordenado do tipo Poison caso o portador não esteja desmaiado. Se será físico ou especial depende do maior status do portador (se forem iguais, será aleatório, mas causará x1.25 mais dano). Esse ataque se beneficia dos status e do tipo do portador, mas não de suas habilidades nem de seus buffs. Apenas um Z Crystal pode ser equipado por time`},
+    info: function() {return `If equipped: No matter who holds it, every ${this.power()} turns, performs a coordinated Poison-type attack if the holder has not fainted. Physical or special depends on the holder's higher stat (if equal it is random, but deals x1.25 more damage). The attack uses the holder's stats and type, but not its abilities or buffs. Only one Z Crystal can be equipped per team`},
     power : function() { return 20-(2*returnItemLevel(this.id))},
     zType: `poison`
 }
@@ -1841,7 +1841,7 @@ item.poisoniumZ = {
 item.psychiumZ = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Independente de quem estiver segurando, a cada ${this.power()} turnos, executa um ataque coordenado do tipo Psychic caso o portador não esteja desmaiado. Se será físico ou especial depende do maior status do portador (se forem iguais, será aleatório, mas causará x1.25 mais dano). Esse ataque se beneficia dos status e do tipo do portador, mas não de suas habilidades nem de seus buffs. Apenas um Z Crystal pode ser equipado por time`},
+    info: function() {return `If equipped: No matter who holds it, every ${this.power()} turns, performs a coordinated Psychic-type attack if the holder has not fainted. Physical or special depends on the holder's higher stat (if equal it is random, but deals x1.25 more damage). The attack uses the holder's stats and type, but not its abilities or buffs. Only one Z Crystal can be equipped per team`},
     power : function() { return 20-(2*returnItemLevel(this.id))},
     zType: `psychic`
 }
@@ -1849,7 +1849,7 @@ item.psychiumZ = {
 item.rockiumZ = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Independente de quem estiver segurando, a cada ${this.power()} turnos, executa um ataque coordenado do tipo Rock caso o portador não esteja desmaiado. Se será físico ou especial depende do maior status do portador (se forem iguais, será aleatório, mas causará x1.25 mais dano). Esse ataque se beneficia dos status e do tipo do portador, mas não de suas habilidades nem de seus buffs. Apenas um Z Crystal pode ser equipado por time`},
+    info: function() {return `If equipped: No matter who holds it, every ${this.power()} turns, performs a coordinated Rock-type attack if the holder has not fainted. Physical or special depends on the holder's higher stat (if equal it is random, but deals x1.25 more damage). The attack uses the holder's stats and type, but not its abilities or buffs. Only one Z Crystal can be equipped per team`},
     power : function() { return 20-(2*returnItemLevel(this.id))},
     zType: `rock`
 }
@@ -1857,7 +1857,7 @@ item.rockiumZ = {
 item.steeliumZ = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Independente de quem estiver segurando, a cada ${this.power()} turnos, executa um ataque coordenado do tipo Steel caso o portador não esteja desmaiado. Se será físico ou especial depende do maior status do portador (se forem iguais, será aleatório, mas causará x1.25 mais dano). Esse ataque se beneficia dos status e do tipo do portador, mas não de suas habilidades nem de seus buffs. Apenas um Z Crystal pode ser equipado por time`},
+    info: function() {return `If equipped: No matter who holds it, every ${this.power()} turns, performs a coordinated Steel-type attack if the holder has not fainted. Physical or special depends on the holder's higher stat (if equal it is random, but deals x1.25 more damage). The attack uses the holder's stats and type, but not its abilities or buffs. Only one Z Crystal can be equipped per team`},
     power : function() { return 20-(2*returnItemLevel(this.id))},
     zType: `steel`
 }
@@ -1865,7 +1865,7 @@ item.steeliumZ = {
 item.wateriumZ = {
     type: "held",
     sort: "gem",
-    info: function() {return `Se equipado: Independente de quem estiver segurando, a cada ${this.power()} turnos, executa um ataque coordenado do tipo Water caso o portador não esteja desmaiado. Se será físico ou especial depende do maior status do portador (se forem iguais, será aleatório, mas causará x1.25 mais dano). Esse ataque se beneficia dos status e do tipo do portador, mas não de suas habilidades nem de seus buffs. Apenas um Z Crystal pode ser equipado por time`},
+    info: function() {return `If equipped: No matter who holds it, every ${this.power()} turns, performs a coordinated Water-type attack if the holder has not fainted. Physical or special depends on the holder's higher stat (if equal it is random, but deals x1.25 more damage). The attack uses the holder's stats and type, but not its abilities or buffs. Only one Z Crystal can be equipped per team`},
     power : function() { return 20-(2*returnItemLevel(this.id))},
     zType: `water`
 }
@@ -2106,8 +2106,8 @@ item.oldUmbrella = { type: "decor", rarity: `common` }
 item.coloredParasol = { type: "decor", rarity: `common` } 
 item.pokeballFlag = { type: "decor", rarity: `common` } 
 item.pokeball = { type: "key", itemIcon: "pokeball", name: "Poke Ball", info: function(){ return `Pokebola utilizada no evento Daily Catch.` } }
-item.greatball = { type: "key", itemIcon: "greatball", name: "Great Ball", info: function(){ return `Pokebola utilizada no evento Daily Catch. Possui taxa de captura maior que a Poke Ball.` } }
-item.ultraball = { type: "key", itemIcon: "ultraball", name: "Ultra Ball", info: function(){ return `Pokebola utilizada no evento Daily Catch. Possui taxa de captura maior que a Great Ball.` } }
+item.greatball = { type: "key", itemIcon: "greatball", name: "Great Ball", info: function(){ return `Poke Ball used in the Daily Catch event. Catches better than the Poke Ball.` } }
+item.ultraball = { type: "key", itemIcon: "ultraball", name: "Ultra Ball", info: function(){ return `Poke Ball used in the Daily Catch event. Catches better than the Great Ball.` } }
 item.masterball = { type: "key", itemIcon: "masterball", name: "Master Ball", info: function(){ return `Pokebola utilizada no evento Daily Catch. Captura garantida!` } }
 item.googlySpecs = { type: "decor", rarity: `common` } 
 item.topHat = { type: "decor", rarity: `common` } 
@@ -2261,7 +2261,7 @@ for (const i in item){
         item[i].move = i.slice(0, -2); 
         item[i].type = "tm";
         
-        item[i].info = function () { return `Uso: Ensina o golpe <span data-move="${move[item[i].move].id}" ><span  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor(move[item[i].move].type)}">${format(move[item[i].move].id)}</span></span> para Pokémon ${joinWithOr(move[item[i].move].moveset)}`}        
+        item[i].info = function () { return `Uso: Ensina o golpe <span data-move="${move[item[i].move].id}" ><span  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor(move[item[i].move].type)}">${format(move[item[i].move].id)}</span></span> for Pokémon ${joinWithOr(move[item[i].move].moveset)}`}        
     }
 
     if (i.endsWith("Memory")) {
@@ -2274,13 +2274,13 @@ for (const i in item){
         if (item[i].typings && item[i].typings[0]!="normal") item[i].image = item[i].typings[0]
         else if (item[i].typings== undefined && ability[item[i].ability].type[0]!="all" && ability[item[i].ability].type[0]!="normal") item[i].image = ability[item[i].ability].type[0]
 
-        if (item[i].typings!=undefined) item[i].info = function () { return `Uso: Ensina a habilidade <span data-ability="${ability[item[i].ability].id}" ><span  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor(item[i].image)}">${format(ability[item[i].ability].id)}</span></span> para Pokémon ${joinWithOr(item[i].typings)}`}        
-        else item[i].info = function () { return `Uso: Ensina a habilidade <span data-ability="${ability[item[i].ability].id}" ><span  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor(item[i].image)}">${format(ability[item[i].ability].id)}</span></span> para Pokémon ${joinWithOr(ability[item[i].ability].type)}`}        
+        if (item[i].typings!=undefined) item[i].info = function () { return `Uso: Ensina a habilidade <span data-ability="${ability[item[i].ability].id}" ><span  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor(item[i].image)}">${format(ability[item[i].ability].id)}</span></span> for Pokémon ${joinWithOr(item[i].typings)}`}        
+        else item[i].info = function () { return `Uso: Ensina a habilidade <span data-ability="${ability[item[i].ability].id}" ><span  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor(item[i].image)}">${format(ability[item[i].ability].id)}</span></span> for Pokémon ${joinWithOr(ability[item[i].ability].type)}`}        
     }
 
     if (item[i].type == "decor") {
     item[i].itemToUse =  true,
-    item[i].info = function () { return `Uso: Desbloqueia esse cosmético para um Pokémon selecionado`}
+    item[i].info = function () { return `Use: Unlocks this cosmetic for a chosen Pokémon`}
     }        
 
 }

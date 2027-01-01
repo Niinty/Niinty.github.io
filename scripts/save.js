@@ -246,13 +246,13 @@ function exportToText() {
 function loadFromText() {
   const input = document.getElementById("text-data-raw");
   if (!input) {
-    alert("Campo de texto não encontrado");
+    alert("Element with id 'text-data-raw' not found");
     return;
   }
 
   const jsonData = input.value.trim();
   if (!jsonData) {
-    alert("Nenhum dado no campo");
+    alert("No data found in the input");
     return;
   }
 
@@ -270,7 +270,7 @@ function loadFromText() {
 async function pasteFromClipboard() {
   const input = document.getElementById("text-data-raw");
   if (!input) {
-    alert("Campo de texto não encontrado");
+    alert("Element with id 'text-data-raw' not found");
     return;
   }
 
@@ -279,7 +279,7 @@ async function pasteFromClipboard() {
     input.value = text;
     alert("Data pasted successfully!");
   } catch (err) {
-    alert("Não deu para colar. Cole manualmente ou permita o acesso à área de transferência.");
+    alert("Could not paste from clipboard. Please paste manually or grant clipboard permissions.");
   }
 }
 
@@ -292,7 +292,7 @@ function textData() {
 
   if (savedData) {
     document.getElementById("tooltipMid").innerHTML = `
-      Este é o código do seu save<br>Copie para guardar, ou cole um código para importar<br>
+      This is your savefile code<br>You can copy or paste savefile codes here to export or import saves<br>
       <textarea id="text-data-raw" rows="10" style="width:95%; resize:vertical; font-family:monospace; font-size:0.9rem;"></textarea>
     `;
     
@@ -300,23 +300,23 @@ function textData() {
 
     document.getElementById("tooltipBottom").innerHTML = `
       <div style="display:flex;width:100%; align-items:center;justify-content:center; flex-wrap:wrap;">
-        <div onClick='navigator.clipboard.writeText(document.getElementById("text-data-raw").value); alert("Save copiado!");' 
+        <div onClick='navigator.clipboard.writeText(document.getElementById("text-data-raw").value); alert("Data copied to the Clipboard!");'
              style="cursor:pointer; font-size:2rem; width:33%; padding:10px;" id="prevent-tooltip-exit">
-          Copiar
+          Copy
         </div>
         <div onClick='pasteFromClipboard()' 
              style="cursor:pointer; font-size:2rem; width:33%; padding:10px;" id="prevent-tooltip-exit">
-          Colar
+          Paste
         </div>
         <div onClick='loadFromText()' 
              style="cursor:pointer; font-size:2rem; width:33%; padding:10px;" id="prevent-tooltip-exit">
-          Carregar
+          Load
         </div>
       </div>
     `;
   } else {
     document.getElementById("tooltipMid").innerHTML = `
-      Cole aqui um código de save para importar<br>
+      You can copy or paste savefile codes here to export or import saves<br>
       <textarea id="text-data-raw" rows="10" style="width:95%; resize:vertical; font-family:monospace; font-size:0.9rem;"></textarea>
     `;
 
@@ -324,11 +324,11 @@ function textData() {
       <div style="display:flex;width:100%; align-items:center;justify-content:center;">
         <div onClick='pasteFromClipboard()' 
              style="cursor:pointer; font-size:2rem; width:50%; padding:10px;" id="prevent-tooltip-exit">
-          Colar
+          Paste
         </div>
         <div onClick='loadFromText()' 
              style="cursor:pointer; font-size:2rem; width:50%; padding:10px;" id="prevent-tooltip-exit">
-          Carregar
+          Load
         </div>
       </div>
     `;

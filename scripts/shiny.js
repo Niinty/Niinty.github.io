@@ -36,9 +36,9 @@ function showNextShiny() {
         <div class="shiny-title">✦ SHINY! ✦</div>
         <div class="shiny-stage">${stars}<img src="img/pkmn/shiny/${next.id}.png" alt=""></div>
         <div class="shiny-name">${shinyName(next.id)}</div>
-        <div class="shiny-info">Um encontro de 1 em 4096. Seu <b>${next.number}º Shiny</b>!</div>
-        <div class="shiny-bonus">+${Math.round((SHINY_POWER - 1) * 100)}% de dano em batalha</div>
-        <button type="button">Incrível!</button>`
+        <div class="shiny-info">A 1 in 4096 encounter. Your <b>${next.number}º Shiny</b>!</div>
+        <div class="shiny-bonus">+${Math.round((SHINY_POWER - 1) * 100)}% damage in battle</div>
+        <button type="button">Awesome!</button>`
 
     screen.querySelector("button").addEventListener("click", () => {
         screen.remove()

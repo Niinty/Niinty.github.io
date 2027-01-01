@@ -67,10 +67,10 @@ function tooltipData(category, ttdata){
         document.getElementById("tooltipTitle").style.display = "none";
         document.getElementById("tooltipMid").style.display = "none";
         document.getElementById("tooltipBottom").style.display = "inline";
-        document.getElementById("tooltipBottom").innerHTML = `<div id="area-preview-spawns"><strong>Pokémon da área</strong></div>`;
+        document.getElementById("tooltipBottom").innerHTML = `<div id="area-preview-spawns"><strong>Area Pokémon</strong></div>`;
         const uncatchableIcon = `<svg fill="currentColor" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1126 1126"><defs><style>.cls-1,.cls-2{fill:none;}.cls-2{stroke:currentcolor;stroke-linecap:round;stroke-linejoin:round;stroke-width:100px;}</style></defs><path fill="currentColor" class="cls-1" d="M646.27,1091.94c48.25,3.71,96,.07,142.34-13.67,136.22-40.33,229.87-127.25,281-259.63,12.92-33.47,19.88-68.48,23.33-104.17.33-3.46.83-6.17-4.62-6.16q-98,.3-196,0c-3.42,0-4.7,1.17-5.18,4.31-.71,4.59-1.53,9.17-2.63,13.68-27.08,111-135,180.24-247.43,158.68q-3-.57-5.9-1.23L474.51,1040.42C526.88,1070.09,584.27,1087.18,646.27,1091.94Z" transform="translate(-109.65 -105.51)"/><path fill="currentColor" class="cls-1" d="M678,530.53c-80.91,0-147,66-146.91,146.59h0c0,52.23,27.78,98.34,69.26,124.36L802.4,599.39A147.31,147.31,0,0,0,678,530.53Z" transform="translate(-109.65 -105.51)"/><path class="cls-1" d="M468.93,713.13c-.58-3.44-1.83-4.87-5.73-4.85-32.53.24-65,.16-97.52.16h-96c-7.34,0-7.35,0-6.51,7.5a454.8,454.8,0,0,0,7.62,48.7q30.69,138.51,137.28,229.09L553.24,848.55A211.37,211.37,0,0,1,468.93,713.13Z" transform="translate(-109.65 -105.51)"/><path class="cls-1" d="M824.25,690.68,691.74,823.19C761.64,816.6,817.73,760.54,824.25,690.68Z" transform="translate(-109.65 -105.51)"/><path d="M270.79,764.64a454.8,454.8,0,0,1-7.62-48.7c-.84-7.5-.83-7.5,6.51-7.5h96c32.49,0,65,.08,97.52-.16,3.9,0,5.15,1.41,5.73,4.85a211.37,211.37,0,0,0,84.31,135.42l47.07-47.07c-41.48-26-69.24-72.13-69.26-124.36h0c0-80.62,66-146.63,146.91-146.59A147.31,147.31,0,0,1,802.4,599.39L1047,354.81Q961.93,256.53,828.6,211.49c-35.72-12.07-72.59-18.83-110.19-22a480.64,480.64,0,0,0-103.69,2.35c-83,11-158.7,40.81-226.1,90.55Q253.71,382,206.71,542.94a460.76,460.76,0,0,0-17.86,106.37c-.2,2-.5,3.93-.89,5.86v43c1.7,6.66,1.21,13.52,1.76,20.28,3.47,42.11,11.73,83.28,26.63,122.76q47.33,125.31,139.23,205l52.49-52.48Q301.48,903.15,270.79,764.64Z" transform="translate(-109.65 -105.51)"/><path d="M691.74,823.19l-60.56,60.56q2.93.66,5.9,1.23C749.51,906.54,857.43,837.3,884.51,726.3c1.1-4.51,1.92-9.09,2.63-13.68.48-3.14,1.76-4.31,5.18-4.31q98,.3,196,0c5.45,0,5,2.7,4.62,6.16-3.45,35.69-10.41,70.7-23.33,104.17-51.13,132.38-144.78,219.3-281,259.63-46.34,13.74-94.09,17.38-142.34,13.67-62-4.76-119.39-21.85-171.76-51.52l-53.35,53.35a546.1,546.1,0,0,0,106.31,49c41,14,83.37,21.17,126.64,23.08,1.64.08,3.36-.18,4.85.82h38c7-1.8,14.21-1.18,21.31-1.78q149.68-12.5,266.38-106.38,121.33-98,164.66-247.69a464.67,464.67,0,0,0,17.81-106.33c.1-2.11.58-4.21.88-6.31v-42c-1.7-6.82-1.22-13.85-1.8-20.77-4.43-53.08-16.73-104.29-38.6-152.8a559.5,559.5,0,0,0-32.91-62.39L824.25,690.68C817.73,760.54,761.64,816.6,691.74,823.19Z" transform="translate(-109.65 -105.51)"/><line class="cls-2" x1="50" y1="1076" x2="1076" y2="50"/></svg>`
-        if (areas[ttdata].type == "dungeon") { document.getElementById("tooltipBottom").innerHTML = `<div id="area-preview-spawns"><strong>Pokémon da área ${uncatchableIcon}</strong></div>`; }
-        if (areas[ttdata].uncatchable) { document.getElementById("tooltipBottom").innerHTML = `<div id="area-preview-spawns"><strong>Pokémon da área ${uncatchableIcon}</strong></div>`; }
+        if (areas[ttdata].type == "dungeon") { document.getElementById("tooltipBottom").innerHTML = `<div id="area-preview-spawns"><strong>Area Pokémon ${uncatchableIcon}</strong></div>`; }
+        if (areas[ttdata].uncatchable) { document.getElementById("tooltipBottom").innerHTML = `<div id="area-preview-spawns"><strong>Area Pokémon ${uncatchableIcon}</strong></div>`; }
 
         // eventos não têm "spawns": mostra o time que será enfrentado
         const spawns = areas[ttdata].spawns || { common: Object.values(areas[ttdata].team || {}).filter(x => x && x.id) };
@@ -80,7 +80,7 @@ function tooltipData(category, ttdata){
         const div = document.createElement("div");
         let tag = "";
 
-        if (listName === "uncommon") { tag = `<span>Incomum</span>`; }
+        if (listName === "uncommon") { tag = `<span>Uncommon</span>`; }
         if (listName === "rare") { tag = `<span>Raro!</span>`; }
         if (listName === "epic") { tag = `<span>Épico!</span>`; }
 
@@ -97,7 +97,7 @@ function tooltipData(category, ttdata){
 
         if (areas[ttdata].drops !== undefined) {
 
-        document.getElementById("tooltipMid").innerHTML = `<div id="area-preview-items"><strong>Itens da área</strong></div>`;
+        document.getElementById("tooltipMid").innerHTML = `<div id="area-preview-items"><strong>Area items</strong></div>`;
 
         const drops = areas[ttdata].drops;
 
@@ -110,7 +110,7 @@ function tooltipData(category, ttdata){
         div.dataset.item = item.id
         let tag = "";
         if (listName === "rare") { tag = `<span>Raro!</span>`; }
-        if (listName === "uncommon") { tag = `<span>Incomum</span>`; }
+        if (listName === "uncommon") { tag = `<span>Uncommon</span>`; }
         if (listName === "epic") { tag = `<span>Épico!</span>`; }
         div.className = "area-preview";
         if (item.type!=="tm") div.innerHTML = `<img style="scale:2" src="img/items/${item.id}.png">` + tag;
@@ -124,11 +124,11 @@ function tooltipData(category, ttdata){
         if (areas[ttdata].displayReward) {
             const mid = document.getElementById("tooltipMid")
             mid.style.display = "inline"
-            mid.innerHTML = `<div id="area-preview-items"><strong>Prêmio</strong>${areas[ttdata].displayReward.map(x => `<div class="area-preview" data-pkmn="${x.id}"><img class="sprite-trim" src="img/pkmn/sprite/${x.id}.png"></div>`).join("")}<span class="preview-chance">Chance de 2,5% por vitória</span></div>`
+            mid.innerHTML = `<div id="area-preview-items"><strong>Prize</strong>${areas[ttdata].displayReward.map(x => `<div class="area-preview" data-pkmn="${x.id}"><img class="sprite-trim" src="img/pkmn/sprite/${x.id}.png"></div>`).join("")}<span class="preview-chance">2.5% chance per win</span></div>`
         }
 
         if (ttdata == areas.wildlifePark.id) {
-            document.getElementById("tooltipBottom").innerHTML += `Os Pokémon do Wildlife Park mudam a cada 12 horas`
+            document.getElementById("tooltipBottom").innerHTML += `Pokemon in the Wildlife Park rotate every 12 hours`
         }
         
         openTooltip()
@@ -141,7 +141,7 @@ function tooltipData(category, ttdata){
         document.getElementById("tooltipTitle").style.display = "none";
         document.getElementById("tooltipMid").style.display = "none";
         document.getElementById("tooltipBottom").style.display = "inline";
-        document.getElementById("tooltipBottom").innerHTML = `<div id="area-preview-spawns"><strong>Time do treinador</strong></div><div id="preview-field-effects"></div>`;
+        document.getElementById("tooltipBottom").innerHTML = `<div id="area-preview-spawns"><strong>Trainer team</strong></div><div id="preview-field-effects"></div>`;
 
         const spawns = [];
         if (areas[ttdata].team.slot1) spawns.push(areas[ttdata].team.slot1.id)
@@ -165,7 +165,7 @@ function tooltipData(category, ttdata){
         }
 
         if ((areas[ttdata].displayReward || areas[ttdata].reward) !== undefined) {
-        document.getElementById("tooltipMid").innerHTML = `<div id="area-preview-items"><strong>Prêmios pela vitória</strong></div>`;
+        document.getElementById("tooltipMid").innerHTML = `<div id="area-preview-items"><strong>Victory rewards</strong></div>`;
         const rewards = areas[ttdata].displayReward || areas[ttdata].reward;
         for (const i of rewards) {
         const div = document.createElement("div");
@@ -185,7 +185,7 @@ function tooltipData(category, ttdata){
         if (areas[ttdata].itemReward) { //new reward function ill eventually have to convert the rest of the code but for now im quite lazy
             const tooltipMid = document.getElementById("tooltipMid");
             // junta com os prêmios de cima, sem apagar
-            if (areas[ttdata].reward === undefined) tooltipMid.innerHTML = `<div id="area-preview-items"><strong>Prêmios pela vitória</strong></div>`;
+            if (areas[ttdata].reward === undefined) tooltipMid.innerHTML = `<div id="area-preview-items"><strong>Victory rewards</strong></div>`;
             tooltipMid.style.display = "inline";
             
             const itemsContainer = document.getElementById("area-preview-items");
@@ -234,7 +234,7 @@ function tooltipData(category, ttdata){
 
 
         if (areas[ttdata].hpPercentage){
-            document.getElementById("tooltipBottom").innerHTML += `Este é um encontro por tempo: o dano se acumula entre as lutas. Os itens de entrada são gastos mesmo que você não vença`;
+            document.getElementById("tooltipBottom").innerHTML += `This is a timed encounter. Your damage will be carried on between fights. Additionally, items needed to enter will be consumed regardless if you defeat the Pokemon or not`;
         }
 
         
@@ -254,7 +254,7 @@ function tooltipData(category, ttdata){
             const div = document.createElement("div");
             div.dataset.item = itemToAdd
             let tag = "";
-            if (areas[ttdata].difficulty == tier3difficulty) tag = `<span>Incomum!</span>`; 
+            if (areas[ttdata].difficulty == tier3difficulty) tag = `<span>Uncommon!</span>`;
             div.className = "area-preview";
             div.innerHTML = `<img style="scale:2" src="img/items/${itemToAdd}.png">` + tag;
             document.getElementById("area-preview-items").appendChild(div);
@@ -268,30 +268,30 @@ function tooltipData(category, ttdata){
         document.getElementById("tooltipMid").style.display = `none`
         document.getElementById("tooltipBottom").style.display = `inline`
         document.getElementById("tooltipTitle").style.display = `inline`
-        if (ttdata==="burn") document.getElementById("tooltipBottom").innerHTML = `Reduz o Ataque físico em 50% e causa dano a cada turno`
-        if (ttdata==="poisoned") document.getElementById("tooltipBottom").innerHTML = `Reduz o At. Especial em 50% e causa dano a cada turno`
-        if (ttdata==="sleep") document.getElementById("tooltipBottom").innerHTML = `Os golpes não causam dano`
-        if (ttdata==="freeze") document.getElementById("tooltipBottom").innerHTML = `Os golpes não causam dano`
-        if (ttdata==="confused") document.getElementById("tooltipBottom").innerHTML = `50% de chance do golpe falhar em causar dano`
-        if (ttdata==="paralysis") document.getElementById("tooltipBottom").innerHTML = `25% de chance do golpe falhar em causar dano, e a Velocidade cai 75%`
+        if (ttdata==="burn") document.getElementById("tooltipBottom").innerHTML = `Decreases Physical Attack by 50% and deals damage every turn`
+        if (ttdata==="poisoned") document.getElementById("tooltipBottom").innerHTML = `Decreases Special Attack by 50% and deals damage every turn`
+        if (ttdata==="sleep") document.getElementById("tooltipBottom").innerHTML = `Moves fail to deal damage`
+        if (ttdata==="freeze") document.getElementById("tooltipBottom").innerHTML = `Moves fail to deal damage`
+        if (ttdata==="confused") document.getElementById("tooltipBottom").innerHTML = `50% chance for moves to fail to deal damage`
+        if (ttdata==="paralysis") document.getElementById("tooltipBottom").innerHTML = `25% chance for moves to fail to deal damage and Speed is reduced by 75%`
 
-        if (ttdata==="embargo") document.getElementById("tooltipBottom").innerHTML = `Impede o inimigo de usar o golpe do espaço onde o Embargo foi usado`
+        if (ttdata==="embargo") document.getElementById("tooltipBottom").innerHTML = `Prevents the enemy to use the move in the slot embargo was used`
         
-        if (ttdata==="sunny") document.getElementById("tooltipBottom").innerHTML = `Golpes Fire causam 50% mais dano e golpes Water 50% menos`
-        if (ttdata==="rainy") document.getElementById("tooltipBottom").innerHTML = `Golpes Water causam 50% mais dano e golpes Fire 50% menos`
-        if (ttdata==="sandstorm") document.getElementById("tooltipBottom").innerHTML = `Golpes Rock e Ground causam 50% mais dano`
-        if (ttdata==="hail") document.getElementById("tooltipBottom").innerHTML = `Golpes Ice causam 50% mais dano`
-        if (ttdata==="foggy") document.getElementById("tooltipBottom").innerHTML = `Golpes Dark e Ghost causam 50% mais dano`
-        if (ttdata==="electricTerrain") document.getElementById("tooltipBottom").innerHTML = `Golpes Electric e Steel causam 50% mais dano`
-        if (ttdata==="grassyTerrain") document.getElementById("tooltipBottom").innerHTML = `Golpes Grass e Bug causam 50% mais dano`
-        if (ttdata==="mistyTerrain") document.getElementById("tooltipBottom").innerHTML = `Golpes Fairy e Psychic causam 50% mais dano`
+        if (ttdata==="sunny") document.getElementById("tooltipBottom").innerHTML = `Increases the damage of Fire-Type moves by 50% and decreases the damage of Water-Type moves by 50%`
+        if (ttdata==="rainy") document.getElementById("tooltipBottom").innerHTML = `Increases the damage of Water-Type moves by 50% and decreases the damage of Fire-Type moves by 50%`
+        if (ttdata==="sandstorm") document.getElementById("tooltipBottom").innerHTML = `Increases the damage of Rock and Ground-Type moves by 50%`
+        if (ttdata==="hail") document.getElementById("tooltipBottom").innerHTML = `Increases the damage of Ice-Type moves by 50%`
+        if (ttdata==="foggy") document.getElementById("tooltipBottom").innerHTML = `Increases the damage of Dark and Ghost-Type moves by 50%`
+        if (ttdata==="electricTerrain") document.getElementById("tooltipBottom").innerHTML = `Increases the damage of Electric and Steel-Type moves by 50%`
+        if (ttdata==="grassyTerrain") document.getElementById("tooltipBottom").innerHTML = `Increases the damage of Grass and Bug-Type moves by 50%`
+        if (ttdata==="mistyTerrain") document.getElementById("tooltipBottom").innerHTML = `Increases the damage of Fairy and Psychic-Type moves by 50%`
 
-        if (ttdata==="trickRoom") document.getElementById("tooltipBottom").innerHTML = `Os Pokémon lentos ficam rápidos e os rápidos ficam lentos. Além disso, o dano é multiplicado de x1.0 a x1.5 conforme a lentidão original do Pokémon`
-        if (ttdata==="weirdRoom") document.getElementById("tooltipBottom").innerHTML = `Copia todos os status base de ataque e defesa do inimigo`
-        if (ttdata==="crossRoom") document.getElementById("tooltipBottom").innerHTML = `Aumenta em 30% o dano do Cross-Power`
+        if (ttdata==="trickRoom") document.getElementById("tooltipBottom").innerHTML = `Slower Pokemon become faster, faster Pokemon become slower. Additionally, multiplies the damage based on how slow the Pokemon originally was by x1.0 to x1.5`
+        if (ttdata==="weirdRoom") document.getElementById("tooltipBottom").innerHTML = `Copies all attack and defense base stats of the enemy`
+        if (ttdata==="crossRoom") document.getElementById("tooltipBottom").innerHTML = `Increases the damage dealt by cross-power by 30%`
         //if (ttdata==="reflect") document.getElementById("tooltipBottom").innerHTML = `Decreases the damage dealt by physical attacks by 75%`
-        if (ttdata==="lightScreen") document.getElementById("tooltipBottom").innerHTML = `Dano super efetivo contra o seu time vira dano neutro`
-        if (ttdata==="safeguard") document.getElementById("tooltipBottom").innerHTML = `Protege o seu time de condições de status e reduções de atributo`
+        if (ttdata==="lightScreen") document.getElementById("tooltipBottom").innerHTML = `Super-effective damage dealt to your team is reduced to neutral`
+        if (ttdata==="safeguard") document.getElementById("tooltipBottom").innerHTML = `Protects your team from status effects and stat reductions`
        
         openTooltip()
     }
@@ -329,7 +329,7 @@ function tooltipData(category, ttdata){
                 <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><path fill="currentColor" d="M25.719 4.781a2.9 2.9 0 0 0-1.125.344l-4.719 2.5L13.5 6.062l-.375-.093l-.375.187l-2.156 1.25l-1.281.75l1.187.906l2.719 2.063l-3.406 1.813l-3.657-1.657l-.437-.187l-.438.219l-1.75.937l-1.156.625l.875.938l5.406 5.812l.5.594l.688-.375L15 17.094l-1.031 5.687l-.344 1.813l1.719-.719l2.562-1.094l.375-.156l.157-.375l3.718-9.031l5.25-2.813c1.446-.777 2.028-2.617 1.25-4.062a3 3 0 0 0-1.781-1.438a3.1 3.1 0 0 0-1.156-.125m.187 2c.125-.008.254-.004.375.032a.979.979 0 0 1 .188 1.812l-5.594 3.031l-.313.156l-.125.344l-3.718 8.938l-.438.187l1.063-5.906l.375-2.031l-1.813.969l-6.312 3.406l-3.969-4.313l.156-.094l3.657 1.626l.468.218l.406-.25l15.22-8.031a.9.9 0 0 1 .374-.094M13.375 8.094l3.844.937l-2.063 1.063l-2.25-1.719zM3 26v2h26v-2z"/></svg>
                 </span>
                         <span style="font-size:1.2rem">${areas[i].name && areas[i].season ? areas[i].name : (NOME_AREA_EVENTO[i] || format(i))}</span>
-                        <span><strong style="background:#B18451">Nível: ${Math.max(1,areas[i].level-10)}-${areas[i].level}</strong><span></span></span>
+                        <span><strong style="background:#B18451">Level: ${Math.max(1,areas[i].level-10)}-${areas[i].level}</strong><span></span></span>
                     </span>
                 </div>
                 <div style="width: 8rem;" class="explore-ticket-right">
@@ -420,7 +420,7 @@ function tooltipData(category, ttdata){
         document.getElementById("tooltipTop").style.display = `none`
         document.getElementById("tooltipTitle").style.display = `none`
         document.getElementById("tooltipBottom").style.display = `none`
-        document.getElementById("tooltipMid").innerHTML = `Todos os treinadores derrotados por enquanto`
+        document.getElementById("tooltipMid").innerHTML = `All trainers defeated for now`
         openTooltip()
         return
     }
@@ -432,8 +432,8 @@ function tooltipData(category, ttdata){
 
 
     <div class="arena-tooltip">
-    Escolha a dificuldade do próximo treinador
-    <span>(Toque e segure para ver o efeito de campo)</span>
+    Pick a difficulty for the next trainer
+    <span>(Right click/long tap to see the field effect details)</span>
     </div>
 
 
@@ -441,9 +441,9 @@ function tooltipData(category, ttdata){
 
     <div class="arena-card active-arena-card" id="arena-card-1" onclick="pickArenaCard(1)" data-arena-card="1">
     <div class="arena-card-title">
-    Nível 100
+    Level 100
     <span>
-    Prêmio: x2<img  src="img/items/goldenBottleCap.png">
+    Reward: x2<img  src="img/items/goldenBottleCap.png">
     </span>
     </div>
 
@@ -453,9 +453,9 @@ function tooltipData(category, ttdata){
     
     <div class="arena-card" id="arena-card-2" onclick="pickArenaCard(2)" data-arena-card="2">
     <div class="arena-card-title">
-    Nível 125
+    Level 125
     <span>
-    Prêmio: x3<img  src="img/items/goldenBottleCap.png">
+    Reward: x3<img  src="img/items/goldenBottleCap.png">
     </span>
     </div>
     <div id="arena-card-2-info" class="arena-card-info">
@@ -464,9 +464,9 @@ function tooltipData(category, ttdata){
 
     <div class="arena-card" id="arena-card-3" onclick="pickArenaCard(3)" data-arena-card="3">
     <div class="arena-card-title">
-    Nível 150
+    Level 150
     <span>
-    Prêmio: x4<img  src="img/items/goldenBottleCap.png">
+    Reward: x4<img  src="img/items/goldenBottleCap.png">
     </span>
     </div>
     <div id="arena-card-3-info" class="arena-card-info">
@@ -700,83 +700,83 @@ frontierArray.sort((a, b) => a.data.tier - b.data.tier);
         document.getElementById("tooltipTop").style.display = `none`
         document.getElementById("tooltipMid").style.display = `none`
 
-        if (ttdata === `VS`) document.getElementById("tooltipTitle").innerHTML = `Treinadores VS`
-        if (ttdata === `VS`) document.getElementById("tooltipBottom").innerHTML = `Enfrente treinadores cada vez mais fortes e conquiste seu lugar entre os grandes! Conforme você avança, novas áreas para explorar serão desbloqueadas.`
+        if (ttdata === `VS`) document.getElementById("tooltipTitle").innerHTML = `VS Trainers`
+        if (ttdata === `VS`) document.getElementById("tooltipBottom").innerHTML = `Face ever stronger trainers and earn your place among the greats! As you advance, new areas to explore unlock.`
 
         if (ttdata === `Frontier`) document.getElementById("tooltipTitle").innerHTML = `Battle Frontier`
-        if (ttdata === `Frontier`) document.getElementById("tooltipBottom").innerHTML = `A Batalha da Fronteira reúne vários desafios com uma restrição de divisão específica, que muda a cada três dias. Os treinadores enfrentados aqui são reiniciados todos os dias.`
+        if (ttdata === `Frontier`) document.getElementById("tooltipBottom").innerHTML = `The Battle Frontier gathers several challenges with a specific division restriction that changes every three days. Trainers here reset every day.`
 
         if (ttdata === `Spiral`) document.getElementById("tooltipTitle").innerHTML = `Battle Tower`
-        if (ttdata === `Spiral`) document.getElementById("tooltipBottom").innerHTML = `A Torre de Batalha é um desafio de dificuldade infinita, onde cada Pokémon derrotado aumenta ainda mais o desafio. Durante esse desafio, imunidades de tipo são convertidas em resistências.<br><brSempre que entrar na Torre, você começará do Andar 1, mas poderá tentar quantas vezes quiser.<br><br>O andar mais alto que você alcançar será salvo e será reiniciado quando a rotação da Liga mudar. Sempre que atingir um novo recorde de andar, você receberá uma recompensa ao final da batalha.<br><br>É possível obter no máximo 100 Golden Bottlecaps`
+        if (ttdata === `Spiral`) document.getElementById("tooltipBottom").innerHTML = `The Battle Tower is an endless challenge where every defeated Pokémon raises the difficulty. Type immunities become resistances.<br><br>You always start at Floor 1, but you can try as many times as you like.<br><br>Your highest floor is saved and resets when the League rotation changes. Every new floor record gives a reward at the end of the battle.<br><br>You can get at most 100 Golden Bottlecaps`
         if (ttdata === `Spiral`) document.getElementById("tooltipMid").style.display = `inline`
-        if (ttdata === `Spiral`) document.getElementById("tooltipMid").innerHTML = `Rotação de tipo atual: ${format(saved.currentSpiralingType)}`
+        if (ttdata === `Spiral`) document.getElementById("tooltipMid").innerHTML = `Current Type Rotation: ${format(saved.currentSpiralingType)}`
 
 
         if (ttdata === `BattleFactory`) document.getElementById("tooltipTitle").innerHTML = `Battle Factory`
-        if (ttdata === `BattleFactory`) document.getElementById("tooltipBottom").innerHTML = `Na Battle Factory o objetivo é causar o máximo de dano. A cada turno você recebe um dano fixo, e o dano de condições de status fica desativado.<br><br>Toda vez que você entra, a pontuação recomeça, mas dá para tentar quantas vezes quiser<br><br>Sua maior pontuação define as recompensas`
-        if (ttdata === `BattleFactory`) document.getElementById("tooltipMid").innerHTML = `<div id="area-preview-spawns" data-pkmn="${areas.frontierBattleFactory.icon.id}"><strong>Pokémon da Factory</strong><img class="sprite-trim" src="img/pkmn/sprite/${areas.frontierBattleFactory.icon.id}.png"></div>`;
+        if (ttdata === `BattleFactory`) document.getElementById("tooltipBottom").innerHTML = `The Battle Factory is a challenge in which your goal is to deal the maximum amount of damage. Every turn you will take a fixed amount of damage, and damage from status effects is disabled.<br><br>Every time you enter the factory, your score will reset, but you can try as many times as you'd like<br><br>Your highest reached score will be saved, and reset when the league rotation changes. You will be rewarded for your highest score reached at the end of the battle<br><br>There is a maximum of 100 Golden Bottlecaps achievable`
+        if (ttdata === `BattleFactory`) document.getElementById("tooltipMid").innerHTML = `<div id="area-preview-spawns" data-pkmn="${areas.frontierBattleFactory.icon.id}"><strong>Factory Pokemon</strong><img class="sprite-trim" src="img/pkmn/sprite/${areas.frontierBattleFactory.icon.id}.png"></div>`;
         if (ttdata === `BattleFactory`) document.getElementById("tooltipMid").style.display = `inline`
 
         if (ttdata === `BattleArena`) document.getElementById("tooltipTitle").innerHTML = `Battle Arena`
-        if (ttdata === `BattleArena`) document.getElementById("tooltipBottom").innerHTML = `A Battle Arena tem cinco treinadores, e você escolhe a dificuldade para ganhar prêmios maiores. Os efeitos de campo são sorteados junto com os treinadores, que mudam todo dia`
+        if (ttdata === `BattleArena`) document.getElementById("tooltipBottom").innerHTML = `The Battle Arena features five trainers in which you can select their difficulty for higher rewards. Field effects, battle modifiers, will also be randomised alongside the trainers. Trainers fought here will reset every day`
 
-        if (ttdata === `Wild Areas`) document.getElementById("tooltipTitle").innerHTML = `Áreas Selvagens`
-        if (ttdata === `Wild Areas`) document.getElementById("tooltipBottom").innerHTML = `Os Pokémon das Áreas Selvagens podem ser obtidos derrotando-os. As áreas mudam a cada 12 horas, então confira o que está disponível agora!`
+        if (ttdata === `Wild Areas`) document.getElementById("tooltipTitle").innerHTML = `Wild Areas`
+        if (ttdata === `Wild Areas`) document.getElementById("tooltipBottom").innerHTML = `All Pokemon in Wild Areas might be caught by defeating them. Wild Areas rotate every day, so be sure to check out what can be caught today!`
 
-        if (ttdata === `Dungeons`) document.getElementById("tooltipTitle").innerHTML = `Masmorras`
-        if (ttdata === `Dungeons`) document.getElementById("tooltipBottom").innerHTML = `Os Pokémon das Dungeons não podem ser obtidos, mas podem deixar itens úteis e EXP. As Dungeons também mudam a cada 12 horas`
+        if (ttdata === `Dungeons`) document.getElementById("tooltipTitle").innerHTML = `Dungeons`
+        if (ttdata === `Dungeons`) document.getElementById("tooltipBottom").innerHTML = `Pokemon in Dungeons can't be caught, but they can drop useful items and EXP. Dungeons rotate every day aswell`
 
-        if (ttdata === `Training`) document.getElementById("tooltipTitle").innerHTML = `Treino`
-        if (ttdata === `Training`) document.getElementById("tooltipBottom").innerHTML = `Enfrente ondas de inimigos para fortalecer seu Pokémon. Você terá vantagem de tipo contra eles, e o nível deles acompanha o seu. Imunidades viram resistências durante o treino.<br><br>Se o treino falhar, nada é ganho`
+        if (ttdata === `Training`) document.getElementById("tooltipTitle").innerHTML = `Training`
+        if (ttdata === `Training`) document.getElementById("tooltipBottom").innerHTML = `Challenge your Pokemon against waves of foes in order to get stronger. You will naturally have typing advantage against Pokemon fought against, and their level will scale to yours. Type Immunities inside training will be instead converted to resistances.<br><br>Failing a training will result in no gains`
 
-        if (ttdata === `Events`) document.getElementById("tooltipTitle").innerHTML = `Eventos`
-        if (ttdata === `Events`) document.getElementById("tooltipBottom").innerHTML = `Os Eventos podem ter itens e Pokémon. Os marcados com caveira são inimigos fortes que costumam exigir um item de captura (ele não é gasto se você não vencer), obtido nos eventos de coleta. Todos os Eventos mudam a cada três dias.`
+        if (ttdata === `Events`) document.getElementById("tooltipTitle").innerHTML = `Events`
+        if (ttdata === `Events`) document.getElementById("tooltipBottom").innerHTML = `Events might house both items and Pokemon to get. Events marked with a skull signify powerful foes that usually require an item to catch (The item wont be consumed if failed to defeat) that can be acquired in the collection events. All Events rotate every three days.`
 
         if (ttdata === `Dimension`) document.getElementById("tooltipTitle").innerHTML = `Mega-Dimension`
-        if (ttdata === `Dimension`) document.getElementById("tooltipBottom").innerHTML = `Bem-vindo à última fronteira, a Mega-Dimension, lar dos Pokémon mais fortes do universo!<br><br>Cada Wormhole tem regras próprias, com áreas, efeitos de campo e habilidades únicas. Além dos efeitos de campo, habilidades são ativadas durante a luta contra o chefe`
+        if (ttdata === `Dimension`) document.getElementById("tooltipBottom").innerHTML = `Welcome valiant trainer to the final frontier, the Mega-Dimension, housing only the strongest Pokemon of all the universe!<br><br>Wormholes have each separate rules, having both unique areas, field effects and skills. In addition to field effects, skills will trigger while fighting the boss<br><br>The Pokemon appearing on the rift are random and will change on each rotation`
 
-        if (ttdata === `Genetics`) document.getElementById("tooltipTitle").innerHTML = `Genética`
-        if (ttdata === `Genetics`) document.getElementById("tooltipBottom").innerHTML = `Com a genética, você altera um Pokémon no nível 100 (o hospedeiro) usando outro como referência (a amostra)<br><br>O hospedeiro volta ao nível 1, mantém os 4 golpes selecionados e tem chance de melhorar os IVs<br><br>A genética também pode ser influenciada por itens`
+        if (ttdata === `Genetics`) document.getElementById("tooltipTitle").innerHTML = `Genetics`
+        if (ttdata === `Genetics`) document.getElementById("tooltipBottom").innerHTML = `With genetics, you can modify the parameters of a level 100 Pokemon (the host) and influence them based on another Pokemon (the sample)<br><br>Doing so, the level of the host will reset back to 1 while keeping all 4 of its currently selected moves, and a chance to increase its IV's<br><br>Genetics can also be influenced by using genetic-aiding items, which you can use at the end of the operation<br><br>You can find more information about the specifics of genetics in the guide section`
 
-        if (ttdata === `Pokerus`) document.getElementById("tooltipTitle").innerHTML = `Pokérus`
-        if (ttdata === `Pokerus`) document.getElementById("tooltipBottom").innerHTML = `A cada 12 horas, alguns dos seus Pokémon pegam Pokérus. O vírus só faz bem: dá um nível a mais de compatibilidade genética quando o Pokémon é o hospedeiro`
+        if (ttdata === `Pokerus`) document.getElementById("tooltipTitle").innerHTML = `Pokerus`
+        if (ttdata === `Pokerus`) document.getElementById("tooltipBottom").innerHTML = `Every 12 hours, some of your Pokemon will contract Pokerus. This virus is entirely beneficial, and will add one level of compatibility to the Pokemon in genetics when used as a host`
 
-        if (ttdata === `settingsNewPkmn`) document.getElementById("tooltipTitle").innerHTML = `Ajuste`
-        if (ttdata === `settingsNewPkmn`) document.getElementById("tooltipBottom").innerHTML = `Esconde do resumo os Pokémon que você já tinha. Continuam aparecendo: Pokémon novos, melhorias de IV e Shinies`
+        if (ttdata === `settingsNewPkmn`) document.getElementById("tooltipTitle").innerHTML = `Setting`
+        if (ttdata === `settingsNewPkmn`) document.getElementById("tooltipBottom").innerHTML = `Automatically hides got Pokemon that are not new after a battle. Excluded from this setting are: New Pokemon, Iv's Ups and Shiny Pokemon`
 
-        if (ttdata === `settingsAlternateWild`) document.getElementById("tooltipTitle").innerHTML = `Ajuste`
-        if (ttdata === `settingsAlternateWild`) document.getElementById("tooltipBottom").innerHTML = `Volta em 1 a rotação atual das Áreas Selvagens. Útil se você perdeu a rotação de ontem`
+        if (ttdata === `settingsAlternateWild`) document.getElementById("tooltipTitle").innerHTML = `Setting`
+        if (ttdata === `settingsAlternateWild`) document.getElementById("tooltipBottom").innerHTML = `Decreases the current Wild Area rotation by -1. Useful if you missed yesterday's rotation, or if your schedule doesnt line up with my game`
 
 
-        if (ttdata === `searchDictionary`) document.getElementById("tooltipTitle").innerHTML = `Palavras-chave`
-        if (ttdata === `searchDictionary`) document.getElementById("tooltipBottom").innerHTML = `Operadores:<br>![palavra]: excluir da busca<br>[A] or [B]: buscar A OU B<br>[A] [B]: buscar A E B<br><br>Palavras de Pokémon:<br>unobtainable, wild, park, event, frontier, mart, shiny, caught, signature, eggMove, [tipo], [hidden ability]<br><br>Palavras de golpes:<br>physical, special, signature, [tipo], [habilidade]`
+        if (ttdata === `searchDictionary`) document.getElementById("tooltipTitle").innerHTML = `Keywords`
+        if (ttdata === `searchDictionary`) document.getElementById("tooltipBottom").innerHTML = `Operators:<br>![keyword]: Exclude from search<br>[keywordA] or [keywordB]: Search keywordA OR keywordB<br>[keywordA] [keywordB]: Search for keywordA AND keywordB<br><br>Pokemon keywords:<br>unobtainable, wild, park, event, frontier, mart, shiny, caught, signature, eggMove, [type], [hidden ability]<br><br>Move keywords:<br>physical, special, signature, [type], [ability]`
         if (ttdata === `searchDictionary`) document.getElementById("dictionary-search").blur()
 
 
-        if (ttdata === `searchPokedex`) document.getElementById("tooltipTitle").innerHTML = `Palavras-chave`
-        if (ttdata === `searchPokedex`) document.getElementById("tooltipBottom").innerHTML = `Operadores:<br>![palavra]: excluir da busca<br>[A] or [B]: buscar A OU B<br>[A] [B]: buscar A E B<br><br>Palavras:<br>shiny, pokerus, signature, eggMove, [tipo], [habilidade], [hidden ability], [nível], [golpe]<br>ivsum(< = >)[número]: soma dos IVs (ex.: ivsum<36)`
+        if (ttdata === `searchPokedex`) document.getElementById("tooltipTitle").innerHTML = `Keywords`
+        if (ttdata === `searchPokedex`) document.getElementById("tooltipBottom").innerHTML = `Operators:<br>![keyword]: Exclude from search<br>[keywordA] or [keywordB]: Search keywordA OR keywordB<br>[keywordA] [keywordB]: Search for keywordA AND keywordB<br><br>Keywords:<br>shiny, pokerus, signature, eggMove, [type], [ability], [hidden ability], [level], [move]<br>ivsum(< = >)[number]: Check sum of IVs (IE: ivsum<36)`
         if (ttdata === `searchPokedex`) document.getElementById("pokedex-search").blur()
 
-        if (ttdata === `Main Challenges`) document.getElementById("tooltipTitle").innerHTML = `Desafios principais`
-        if (ttdata === `Main Challenges`) document.getElementById("tooltipBottom").innerHTML = `Batalhas com história e desafios especiais. Mais desafios em breve.`
+        if (ttdata === `Main Challenges`) document.getElementById("tooltipTitle").innerHTML = `Main Challenges`
+        if (ttdata === `Main Challenges`) document.getElementById("tooltipBottom").innerHTML = `Story-driven battles and curated challenges live here. More Main Challenges are coming soon.`
 
-        if (ttdata === `Custom Challenges`) document.getElementById("tooltipTitle").innerHTML = `Desafios personalizados`
-        if (ttdata === `Custom Challenges`) document.getElementById("tooltipBottom").innerHTML = `Crie batalhas com seus próprios times. Importe e exporte códigos para compartilhar.`
+        if (ttdata === `Custom Challenges`) document.getElementById("tooltipTitle").innerHTML = `Custom Challenges`
+        if (ttdata === `Custom Challenges`) document.getElementById("tooltipBottom").innerHTML = `Create custom battles from your own pools and enemy teams. Import and export challenge codes to share them.`
 
-        if (ttdata === `ModHard`) document.getElementById("tooltipTitle").innerHTML = `Modo Difícil`
-        if (ttdata === `ModHard`) document.getElementById("tooltipBottom").innerHTML = `Os treinadores têm o dobro de HP. Vale só para os Treinadores VS`
+        if (ttdata === `ModHard`) document.getElementById("tooltipTitle").innerHTML = `Hard Mode`
+        if (ttdata === `ModHard`) document.getElementById("tooltipBottom").innerHTML = `Trainers have twice the health. Only applies to VS Trainers`
 
-        if (ttdata === `ModNuzloke`) document.getElementById("tooltipTitle").innerHTML = `Modo Nuzlocke`
-        if (ttdata === `ModNuzloke`) document.getElementById("tooltipBottom").innerHTML = `Se um Pokémon seu for derrotado por um Treinador VS, ele não pode mais ser usado até você desligar este modo`
+        if (ttdata === `ModNuzloke`) document.getElementById("tooltipTitle").innerHTML = `Nuzloke Mode`
+        if (ttdata === `ModNuzloke`) document.getElementById("tooltipBottom").innerHTML = `If any of your Pokemon get defeated while battling a trainer of VS Trainers, it will permanently be unusuable until you turn this mode off`
 
-        if (ttdata === `ModNoIvs`) document.getElementById("tooltipTitle").innerHTML = `Sem IVs`
-        if (ttdata === `ModNoIvs`) document.getElementById("tooltipBottom").innerHTML = `Todos os seus Pokémon contam como se tivessem IVs máximos. Dá para desligar sem mudar nada<br><br>Sem efeitos colaterais`
+        if (ttdata === `ModNoIvs`) document.getElementById("tooltipTitle").innerHTML = `No IVs`
+        if (ttdata === `ModNoIvs`) document.getElementById("tooltipBottom").innerHTML = `All of your Pokemon have functionally max IVs regardless of their actual IVs. This can be toggled off without any permanent changes<br><br>There are no side-effects to this modifier`
 
-        if (ttdata === `ModAfk`) document.getElementById("tooltipTitle").innerHTML = `AFK mais longo`
-        if (ttdata === `ModAfk`) document.getElementById("tooltipBottom").innerHTML = `O dano por cansaço fica 3x menor<br><br>Sem efeitos colaterais`
+        if (ttdata === `ModAfk`) document.getElementById("tooltipTitle").innerHTML = `Longer AFK`
+        if (ttdata === `ModAfk`) document.getElementById("tooltipBottom").innerHTML = `Fatigue damage is reduced by x3<br><br>There are no side-effects to this modifier`
 
         if (ttdata === `curry`) document.getElementById("tooltipTitle").innerHTML = `Curry`
-        if (ttdata === `curry`) document.getElementById("tooltipBottom").innerHTML = `A cada 12h você escolhe até três habilidades para o time inteiro nas raids, por 1 hora. Seguem as regras normais e não acumulam com as que o time já tem`
+        if (ttdata === `curry`) document.getElementById("tooltipBottom").innerHTML = `Every 12h you can select up to three abilities to be active for your entire team during raids for 1 hour. These abilities follow the same rules as regular abilities, and wont stack with already existing ones`
 
 
         openTooltip()
@@ -790,15 +790,15 @@ frontierArray.sort((a, b) => a.data.tier - b.data.tier);
         document.getElementById("tooltipTitle").innerHTML = format(ttdata)
         document.getElementById("tooltipTitle").style.display = `inline`
         document.getElementById("tooltipBottom").style.display = `inline`
-        document.getElementById("tooltipMid").innerHTML = `Habilidade comum`
-        if (ability[ttdata].rarity===2) document.getElementById("tooltipMid").innerHTML = `Habilidade incomum`
-        if (ability[ttdata].rarity===3) document.getElementById("tooltipMid").innerHTML = `Habilidade rara`
+        document.getElementById("tooltipMid").innerHTML = `Common Ability`
+        if (ability[ttdata].rarity===2) document.getElementById("tooltipMid").innerHTML = `Uncommon Ability`
+        if (ability[ttdata].rarity===3) document.getElementById("tooltipMid").innerHTML = `Rare Ability`
         document.getElementById("tooltipBottom").innerHTML = ability[ttdata].info()
 
 
         document.getElementById("tooltipMid").innerHTML += `<svg onclick="tooltipData('dictionaryAbility', '${ttdata}')" class="move-tooltip-dictionary" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="m6.006 11.823l1.123-3.06h.05l1.123 3.06zm6.494 5.496q1.216-.678 2.453-.98t2.547-.3q.9 0 1.618.111t1.267.296q.23.096.423-.029t.192-.394V7.008q0-.173-.096-.308q-.096-.134-.327-.23q-.825-.293-1.501-.4T17.5 5.961q-1.31 0-2.613.386q-1.304.387-2.387 1.16zm-6.78-4.763h2.869l.474 1.306q.05.111.137.17t.204.059q.198 0 .303-.158t.043-.35L7.739 8.24q-.05-.131-.169-.212t-.255-.081h-.323q-.136 0-.254.08t-.169.213l-2.011 5.361q-.062.173.043.33t.303.159q.117 0 .206-.06q.09-.058.14-.175zm6.28 5.9q-.235 0-.432-.059t-.376-.15q-1.09-.595-2.27-.902T6.5 17.04q-.78 0-1.534.13q-.753.131-1.466.42q-.544.217-1.022-.131T2 16.496V6.831q0-.371.195-.689t.547-.442q.887-.383 1.836-.56T6.5 4.962q1.47 0 2.866.423q1.398.423 2.634 1.23q1.237-.807 2.634-1.23t2.866-.423q.973 0 1.922.178q.95.177 1.836.56q.352.125.547.442t.195.689v9.665q0 .614-.516.943q-.517.328-1.1.111q-.693-.27-1.418-.39q-.724-.121-1.466-.121q-1.24 0-2.421.306t-2.271.901q-.18.093-.376.151q-.197.059-.432.059m1.885-9.508q0-.11.076-.222t.18-.168q.763-.346 1.613-.53q.85-.182 1.746-.182q.48 0 .91.053t.886.153q.129.03.224.135q.096.104.096.257q0 .252-.15.366t-.402.052q-.37-.075-.757-.103q-.388-.028-.807-.028q-.804 0-1.573.154q-.77.154-1.46.43q-.257.099-.42-.005t-.162-.362m0 5.423q0-.11.076-.231q.076-.123.18-.178q.725-.346 1.613-.52q.888-.173 1.746-.173q.48 0 .91.053t.886.153q.129.03.224.135q.096.104.096.257q0 .252-.15.366t-.402.052q-.37-.075-.757-.103q-.388-.028-.807-.028q-.784 0-1.544.16q-.76.161-1.45.457q-.258.118-.44-.003t-.181-.397m0-2.692q0-.11.076-.222t.18-.168q.763-.347 1.613-.53q.85-.182 1.746-.182q.48 0 .91.053t.886.153q.129.03.224.134q.096.104.096.258q0 .252-.15.366t-.402.051q-.37-.075-.757-.102q-.388-.028-.807-.028q-.804 0-1.573.154q-.77.153-1.46.43q-.257.098-.42-.005q-.162-.105-.162-.362"/></svg>`
         if (ability[ttdata].nerf) document.getElementById("tooltipBottom").innerHTML += `<br><font style="opacity:0.7">${ability[ttdata].nerf}</font>`
-        if (document.getElementById("pkmn-editor").style.display == "flex" && pkmn[currentEditedPkmn].hiddenAbility?.id == ttdata ) document.getElementById("tooltipBottom").innerHTML += `<br><br>Esta é uma Hidden Ability. Ela é liberada com Ability Capsule ou no Treino e funciona junto com a habilidade normal`
+        if (document.getElementById("pkmn-editor").style.display == "flex" && pkmn[currentEditedPkmn].hiddenAbility?.id == ttdata ) document.getElementById("tooltipBottom").innerHTML += `<br><br>This is a Hidden Ability. Hidden abilities are unlocked via Ability Capsules or via Training, and they work alongside your regular ability`
 
         openTooltip()
     }
@@ -840,18 +840,18 @@ frontierArray.sort((a, b) => a.data.tier - b.data.tier);
 
 
         let affectedText = ""
-        if (affectedAbilities.length>0) affectedText =`<br>Afetado por ${joinWithAnd(affectedAbilities)}`
-        if (move[ttdata].restricted) affectedText +=`<br>Golpe restrito (${restrictedIcon}): só um deles pode estar ativo por vez`
+        if (affectedAbilities.length>0) affectedText =`<br>Affected by ${joinWithAnd(affectedAbilities)}`
+        if (move[ttdata].restricted) affectedText +=`<br>This move is restricted (${restrictedIcon}) and only one of them can be present in the active moves at a time`
 
 
-        document.getElementById("tooltipMid").innerHTML = `${format(move[ttdata].type)}, ${move[ttdata].power} de poder, ${format(move[ttdata].split)}${affectedText}`
+        document.getElementById("tooltipMid").innerHTML = `${format(move[ttdata].type)}, ${move[ttdata].power} Power, ${format(move[ttdata].split)}${affectedText}`
         if (move[ttdata].info == undefined) document.getElementById("tooltipBottom").innerHTML = `No additional effects`
         else document.getElementById("tooltipBottom").innerHTML = move[ttdata].info()
 
         document.getElementById("tooltipMid").innerHTML += `<svg onclick="tooltipData('dictionaryMove', '${ttdata}')" class="move-tooltip-dictionary" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="m6.006 11.823l1.123-3.06h.05l1.123 3.06zm6.494 5.496q1.216-.678 2.453-.98t2.547-.3q.9 0 1.618.111t1.267.296q.23.096.423-.029t.192-.394V7.008q0-.173-.096-.308q-.096-.134-.327-.23q-.825-.293-1.501-.4T17.5 5.961q-1.31 0-2.613.386q-1.304.387-2.387 1.16zm-6.78-4.763h2.869l.474 1.306q.05.111.137.17t.204.059q.198 0 .303-.158t.043-.35L7.739 8.24q-.05-.131-.169-.212t-.255-.081h-.323q-.136 0-.254.08t-.169.213l-2.011 5.361q-.062.173.043.33t.303.159q.117 0 .206-.06q.09-.058.14-.175zm6.28 5.9q-.235 0-.432-.059t-.376-.15q-1.09-.595-2.27-.902T6.5 17.04q-.78 0-1.534.13q-.753.131-1.466.42q-.544.217-1.022-.131T2 16.496V6.831q0-.371.195-.689t.547-.442q.887-.383 1.836-.56T6.5 4.962q1.47 0 2.866.423q1.398.423 2.634 1.23q1.237-.807 2.634-1.23t2.866-.423q.973 0 1.922.178q.95.177 1.836.56q.352.125.547.442t.195.689v9.665q0 .614-.516.943q-.517.328-1.1.111q-.693-.27-1.418-.39q-.724-.121-1.466-.121q-1.24 0-2.421.306t-2.271.901q-.18.093-.376.151q-.197.059-.432.059m1.885-9.508q0-.11.076-.222t.18-.168q.763-.346 1.613-.53q.85-.182 1.746-.182q.48 0 .91.053t.886.153q.129.03.224.135q.096.104.096.257q0 .252-.15.366t-.402.052q-.37-.075-.757-.103q-.388-.028-.807-.028q-.804 0-1.573.154q-.77.154-1.46.43q-.257.099-.42-.005t-.162-.362m0 5.423q0-.11.076-.231q.076-.123.18-.178q.725-.346 1.613-.52q.888-.173 1.746-.173q.48 0 .91.053t.886.153q.129.03.224.135q.096.104.096.257q0 .252-.15.366t-.402.052q-.37-.075-.757-.103q-.388-.028-.807-.028q-.784 0-1.544.16q-.76.161-1.45.457q-.258.118-.44-.003t-.181-.397m0-2.692q0-.11.076-.222t.18-.168q.763-.347 1.613-.53q.85-.182 1.746-.182q.48 0 .91.053t.886.153q.129.03.224.134q.096.104.096.258q0 .252-.15.366t-.402.051q-.37-.075-.757-.102q-.388-.028-.807-.028q-.804 0-1.573.154q-.77.153-1.46.43q-.257.098-.42-.005q-.162-.105-.162-.362"/></svg>`
 
-        if (document.getElementById("pkmn-editor").style.display == "flex" && pkmn[currentEditedPkmn].signature?.id == ttdata ) document.getElementById("tooltipBottom").innerHTML += `<br><br>Este é um Signature Move, aprendido automaticamente no nível 100`
-        if (document.getElementById("pkmn-editor").style.display == "flex" && pkmn[currentEditedPkmn].eggMove?.id == ttdata ) document.getElementById("tooltipBottom").innerHTML += `<br><br>Este é um Egg Move. Pode ser aprendido pela genética, usando este Pokémon como hospedeiro e uma amostra que saiba o golpe, com a chance normal de transferência`
+        if (document.getElementById("pkmn-editor").style.display == "flex" && pkmn[currentEditedPkmn].signature?.id == ttdata ) document.getElementById("tooltipBottom").innerHTML += `<br><br>This is a Signature Move. Signature moves will automatically be learnt at level 100`
+        if (document.getElementById("pkmn-editor").style.display == "flex" && pkmn[currentEditedPkmn].eggMove?.id == ttdata ) document.getElementById("tooltipBottom").innerHTML += `<br><br>This is an Egg Move. Egg moves can be learnt with genetics when using this Pokemon as a host, using a sample that knows said egg move (usually in the form of Signature moves), at regular move transfer odds`
 
 
 
@@ -874,17 +874,17 @@ frontierArray.sort((a, b) => a.data.tier - b.data.tier);
 
 
         if (item[ttdata].type==="held" || item[ttdata].heldBonusPower){
-            document.getElementById("tooltipTitle").innerHTML = format(ttdata) + `<br>Nível ${returnItemLevel(ttdata)}`
+            document.getElementById("tooltipTitle").innerHTML = format(ttdata) + `<br>Level ${returnItemLevel(ttdata)}`
             document.getElementById("tooltipMid").innerHTML = `${returnItemLevel(ttdata,"stars")}<br>${item[ttdata].got} in total ${returnItemLevel(ttdata,"left")}`
         }
 
         else {
             let rarityLine = ""
-            if (item[ttdata].rarity === "epic") rarityLine = `Épico · `
-            else if (item[ttdata].rarity === "rare") rarityLine = `Raro · `
-            else if (item[ttdata].rarity === "uncommon") rarityLine = `Incomum · `
-            else if (item[ttdata].rarity === "common") rarityLine = `Comum · `
-            document.getElementById("tooltipMid").innerHTML = `${rarityLine}${item[ttdata].got} na bolsa`
+            if (item[ttdata].rarity === "epic") rarityLine = `Epic · `
+            else if (item[ttdata].rarity === "rare") rarityLine = `Rare · `
+            else if (item[ttdata].rarity === "uncommon") rarityLine = `Uncommon · `
+            else if (item[ttdata].rarity === "common") rarityLine = `Common · `
+            document.getElementById("tooltipMid").innerHTML = `${rarityLine}${item[ttdata].got} in bag`
         }
 
         openTooltip()
@@ -1055,7 +1055,7 @@ frontierArray.sort((a, b) => a.data.tier - b.data.tier);
         else document.getElementById("pkmn-editor-sprite").src = `img/pkmn/sprite/${poke.id}.png`
         document.getElementById("pkmn-editor-name").innerHTML = `<span id="pkmn-editor-nickname">${format(poke.id)}</span>${nameTag}`
         if (pkmn[poke.id].shiny) document.getElementById("pkmn-editor-name").innerHTML = `<span id="pkmn-editor-nickname">${format(poke.id)}</span> <span style="color:#FF4671">✦</span>${nameTag}`
-        document.getElementById("pkmn-editor-level").innerHTML = `Nível ${poke.level}`
+        document.getElementById("pkmn-editor-level").innerHTML = `Level ${poke.level}`
         document.getElementById("pkmn-editor-type").innerHTML = returnPkmnTypes(poke.id)
 
 
@@ -1091,8 +1091,8 @@ frontierArray.sort((a, b) => a.data.tier - b.data.tier);
         // if it has a leveled evolution
         let evolutionTag = ""
         if (pkmn[ttdata].evolve && pkmn[ttdata].evolve()[1].level>0){
-            evolutionTag = `<span>Libera ${format(pkmn[ttdata].evolve()[1].pkmn.id)}  no nível ${pkmn[ttdata].evolve()[1].level} ❌</span>`
-            if (pkmn[ pkmn[ttdata].evolve()[1].pkmn.id ].caught>0) evolutionTag = `<span>Libera ${format(pkmn[ttdata].evolve()[1].pkmn.id)}  no nível ${pkmn[ttdata].evolve()[1].level} ✔️</span>`
+            evolutionTag = `<span>Unlocks ${format(pkmn[ttdata].evolve()[1].pkmn.id)} at level ${pkmn[ttdata].evolve()[1].level} ❌</span>`
+            if (pkmn[ pkmn[ttdata].evolve()[1].pkmn.id ].caught>0) evolutionTag = `<span>Unlocks ${format(pkmn[ttdata].evolve()[1].pkmn.id)} at level ${pkmn[ttdata].evolve()[1].level} ✔️</span>`
         }
 
         //if by item
@@ -1104,8 +1104,8 @@ frontierArray.sort((a, b) => a.data.tier - b.data.tier);
         if (pkmn[ttdata].evolve()[evo].item.id == "linkStone") levelRequired = wildAreaLevel4
         if (pkmn[ttdata].evolve()[evo].item.id == "oddRock") levelRequired = wildAreaLevel4
         if (pkmn[ttdata].evolve()[evo].pkmn.id.slice(0, 4) === "mega") levelRequired = 100
-        if (pkmn[ pkmn[ttdata].evolve()[evo].pkmn.id ].caught>0) evolutionTag += `<span>Libera ${format(pkmn[ttdata].evolve()[evo].pkmn.id)} usando ${format(item[pkmn[ttdata].evolve()[evo].item.id].id)} no nível ${levelRequired}+ ✔️</span>`
-        else evolutionTag += `<span>Libera ${format(pkmn[ttdata].evolve()[evo].pkmn.id)} usando ${format(item[pkmn[ttdata].evolve()[evo].item.id].id)} no nível ${levelRequired}+ ❌</span>`
+        if (pkmn[ pkmn[ttdata].evolve()[evo].pkmn.id ].caught>0) evolutionTag += `<span>Unlocks ${format(pkmn[ttdata].evolve()[evo].pkmn.id)} by using a ${format(item[pkmn[ttdata].evolve()[evo].item.id].id)} at level ${levelRequired}+ ✔️</span>`
+        else evolutionTag += `<span>Unlocks ${format(pkmn[ttdata].evolve()[evo].pkmn.id)} by using a ${format(item[pkmn[ttdata].evolve()[evo].item.id].id)} at level ${levelRequired}+ ❌</span>`
 
         }
         }
@@ -1196,7 +1196,7 @@ frontierArray.sort((a, b) => a.data.tier - b.data.tier);
                     <svg style="height: 3rem; width:3rem; margin-top:0.3rem; color:rgb(110, 105, 105)" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M5 22q0-3.475 1.45-5.637t4-4.363q-2.55-2.2-4-4.362T5 2v-.25q0-.425.288-.712T6 .75t.713.288T7 1.75V2q0 .275.013.513T7.05 3h9.9q.025-.25.038-.488T17 2v-.25q0-.425.288-.712T18 .75t.713.288t.287.712V2q0 3.475-1.45 5.638t-4 4.362q2.55 2.2 4 4.363T19 22v.25q0 .425-.288.713T18 23.25t-.712-.288T17 22.25V22q0-.275-.012-.513T16.95 21h-9.9q-.025.25-.037.488T7 22v.25q0 .425-.288.713T6 23.25t-.712-.288T5 22.25zM8.45 7h7.1q.325-.475.563-.95T16.55 5h-9.1q.2.55.437 1.038T8.45 7M12 10.7q.5-.425.975-.85t.9-.85h-3.75q.425.425.9.85t.975.85M10.125 15h3.75q-.425-.425-.9-.85T12 13.3q-.5.425-.975.85t-.9.85M7.45 19h9.1q-.2-.55-.437-1.037T15.55 17h-7.1q-.325.475-.562.95T7.45 19"/></svg>
         `
 
-                    document.getElementById("pkmn-edit-division").innerHTML =  `<span>${returnDivisionLetter(returnPkmnDivision(poke))}</span>divisão`
+                    document.getElementById("pkmn-edit-division").innerHTML =  `<span>${returnDivisionLetter(returnPkmnDivision(poke))}</span>division`
 
         if (poke.type.includes(`dragon`)) document.getElementById(`pkmn-editor-side-content`).style.backgroundImage = `url(img/bg/mini/special3.png)`
         if (poke.type.includes(`steel`)) document.getElementById(`pkmn-editor-side-content`).style.backgroundImage = `url(img/bg/mini/city.png)`
@@ -1236,7 +1236,7 @@ frontierArray.sort((a, b) => a.data.tier - b.data.tier);
     document.getElementById("pkmn-stats-lore").style.display = "none"
     document.getElementById("pkmn-stats-lore").innerHTML = ""
     if (pkmn[ttdata].lore){
-        document.getElementById("pkmn-stats-lore").innerHTML = `<div onclick="if (document.getElementById('pkmn-stats-lore-info').style.maxHeight == '10rem') {document.getElementById('pkmn-stats-lore-info').style.maxHeight = '0rem'; document.getElementById('pkmn-stats-lore-info').style.padding = '0rem'; return} document.getElementById('pkmn-stats-lore-info').style.maxHeight = '10rem'; document.getElementById('pkmn-stats-lore-info').style.padding = '1rem';">Ver história
+        document.getElementById("pkmn-stats-lore").innerHTML = `<div onclick="if (document.getElementById('pkmn-stats-lore-info').style.maxHeight == '10rem') {document.getElementById('pkmn-stats-lore-info').style.maxHeight = '0rem'; document.getElementById('pkmn-stats-lore-info').style.padding = '0rem'; return} document.getElementById('pkmn-stats-lore-info').style.maxHeight = '10rem'; document.getElementById('pkmn-stats-lore-info').style.padding = '1rem';">Expand Lore
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><g fill="none"><path fill="currentColor" fill-opacity="0.25" fill-rule="evenodd" d="M2.455 11.116C3.531 9.234 6.555 5 12 5c5.444 0 8.469 4.234 9.544 6.116c.221.386.331.58.32.868c-.013.288-.143.476-.402.852C20.182 14.694 16.706 19 12 19s-8.182-4.306-9.462-6.164c-.26-.376-.39-.564-.401-.852c-.013-.288.098-.482.318-.868M12 15a3 3 0 1 0 0-6a3 3 0 0 0 0 6" clip-rule="evenodd"/><path stroke="currentColor" stroke-width="1.2" d="M12 5c-5.444 0-8.469 4.234-9.544 6.116c-.221.386-.331.58-.32.868c.013.288.143.476.402.852C3.818 14.694 7.294 19 12 19s8.182-4.306 9.462-6.164c.26-.376.39-.564.401-.852s-.098-.482-.319-.868C20.47 9.234 17.444 5 12 5Z"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.2"/></g></svg>
                     </div>
                     <span id="pkmn-stats-lore-info"  > ${pkmn[ttdata].lore}
@@ -1433,8 +1433,8 @@ const sortedMovepool = movepool
 
         document.getElementById("tooltipTop").style.display = "none"
         document.getElementById("tooltipBottom").style.display = "none"
-        document.getElementById("tooltipTitle").innerHTML = `Ação restrita`
-        document.getElementById("tooltipMid").innerHTML = `Não é possível alterar o moveset neste momento`
+        document.getElementById("tooltipTitle").innerHTML = `Restricted action`
+        document.getElementById("tooltipMid").innerHTML = `You can't change the moveset right now`
         openTooltip()
         return
 
@@ -1447,7 +1447,7 @@ const sortedMovepool = movepool
         document.getElementById("tooltipTop").style.display = "none"
         document.getElementById("tooltipBottom").style.display = "none"
         document.getElementById("tooltipTitle").innerHTML = `Moveset restrito`
-        document.getElementById("tooltipMid").innerHTML = `Movesets restritos não podem ser alterados durante a batalha`
+        document.getElementById("tooltipMid").innerHTML = `Restricted movesets can't be changed during battle`
         openTooltip()
         return
     }
@@ -1517,9 +1517,9 @@ const sortedMovepool = movepool
 
         document.getElementById("tooltipTop").style.display = `none`
         document.getElementById("tooltipTitle").innerHTML = format(ttdata)
-        document.getElementById("tooltipMid").innerHTML = `Habilidade comum<br>${ability[ttdata].info()}`
-        if (ability[ttdata].rarity===2) document.getElementById("tooltipMid").innerHTML = `Habilidade incomum<br>${ability[ttdata].info()}`
-        if (ability[ttdata].rarity===3) document.getElementById("tooltipMid").innerHTML = `Habilidade rara<br>${ability[ttdata].info()}`
+        document.getElementById("tooltipMid").innerHTML = `Common Ability<br>${ability[ttdata].info()}`
+        if (ability[ttdata].rarity===2) document.getElementById("tooltipMid").innerHTML = `Uncommon Ability<br>${ability[ttdata].info()}`
+        if (ability[ttdata].rarity===3) document.getElementById("tooltipMid").innerHTML = `Rare Ability<br>${ability[ttdata].info()}`
         
         if (ability[ttdata].nerf) document.getElementById("tooltipMid").innerHTML += `<br><font style="opacity:0.7">${ability[ttdata].nerf}</font>`
 
@@ -1531,7 +1531,7 @@ const sortedMovepool = movepool
         for (const e in pkmn){
             if (pkmn[e].hiddenAbility?.id == ttdata) signatureArray.push(e)
         }
-        if (signatureArray.length>0) signatureText = `<br><br>Também aparece como Hidden Ability de ${joinWithAnd(signatureArray)}`
+        if (signatureArray.length>0) signatureText = `<br><br>Additionally, appears as the Hidden ability of ${joinWithAnd(signatureArray)}`
         
 
         document.getElementById("tooltipBottom").innerHTML = `
@@ -1546,11 +1546,11 @@ const sortedMovepool = movepool
 
         if (signatureArray.length>0) {
         document.getElementById("tooltipBottom").innerHTML = `
-        Esta habilidade só aparece como Hidden Ability de ${joinWithAnd(signatureArray)}
+        This ability can only appear as the Hidden Ability of ${joinWithAnd(signatureArray)}
         `
         } else{
         document.getElementById("tooltipBottom").innerHTML = `
-        Esta habilidade ainda não pode ser obtida :(
+        This ability is currently unobtainable :(
         ` 
         }
 
@@ -1580,10 +1580,10 @@ const sortedMovepool = movepool
         }
             
         let affectedText = ""
-        if (affectedAbilities.length>0) affectedText =`<br>Afetado por ${joinWithAnd(affectedAbilities)}`
+        if (affectedAbilities.length>0) affectedText =`<br>Affected by ${joinWithAnd(affectedAbilities)}`
 
 
-        document.getElementById("tooltipMid").innerHTML = `${move[ttdata].power} de poder, ${format(move[ttdata].split)}${affectedText}`
+        document.getElementById("tooltipMid").innerHTML = `${move[ttdata].power} Power, ${format(move[ttdata].split)}${affectedText}`
         if (move[ttdata].info != undefined) document.getElementById("tooltipMid").innerHTML += `<br>${move[ttdata].info()}`
         
         
@@ -1595,9 +1595,9 @@ const sortedMovepool = movepool
         
         if (move[ttdata].moveset) {
 
-        let rarity = `(Comum)`
-        if (move[ttdata].rarity == 2) rarity = `(Incomum)`
-        if (move[ttdata].rarity == 3) rarity = `(Raro)`
+        let rarity = `(Common)`
+        if (move[ttdata].rarity == 2) rarity = `(Uncommon)`
+        if (move[ttdata].rarity == 3) rarity = `(Rare)`
 
         document.getElementById("tooltipBottom").innerHTML = `
         Learnable by ${joinWithAnd(move[ttdata].moveset)} types ${rarity}
@@ -1612,10 +1612,10 @@ const sortedMovepool = movepool
 
 
         document.getElementById("tooltipBottom").innerHTML = `
-        Este golpe só aparece como Signature Move de ${joinWithAnd(signatureArray)}
+        This move can only appear as the Signature Move of ${joinWithAnd(signatureArray)}
         `
         if (eggMoveUsers.length>0) document.getElementById("tooltipBottom").innerHTML += `
-        e como Egg Move de ${joinWithAnd(eggMoveUsers)}
+        and the Egg Move of ${joinWithAnd(eggMoveUsers)}
         `
 
         }
@@ -1670,15 +1670,15 @@ const sortedMovepool = movepool
         let parkSpawn = ""
 
         let spawnLocation = ""
-        if (wildSpawn != "") spawnLocation += `<span>Encontrado na área selvagem ${format(wildSpawn)} (Rotação ${areas[wildSpawn].rotation})</span>`
-        if ( wildlifePoolCommon.includes(ttdata) || wildlifePoolUncommon.includes(ttdata) || wildlifePoolRare.includes(ttdata) ) spawnLocation += `<span>Encontrado aleatoriamente na área Wildlife Park</span>`
-        if ( exclusiveFrontierPkmn.includes(pkmn[ttdata]) ) spawnLocation += `<span>Adquirido de forma aleatória como recompensa na Battle Frontier</span>`
-        if (encounterSpawn != "") spawnLocation += `<span>Obtido no evento ${format(areas[encounterSpawn].name)} (Rotação ${areas[encounterSpawn].rotation})</span>`
-        if (eventSpawn != "") spawnLocation += `<span>Obtido no evento ${format(eventSpawn)} (Rotação ${areas[eventSpawn].rotation})</span>`
-        if (spawnLocation == "") spawnLocation = `Este Pokemon não pode ser capturado no estágio atual`
-        if (pkmn[ttdata].tagObtainedIn == "unobtainable") spawnLocation = `De que forma será que este Pokemon poderia ser capturado...`
+        if (wildSpawn != "") spawnLocation += `<span>Found in the wild area ${format(wildSpawn)} (Rotation ${areas[wildSpawn].rotation})</span>`
+        if ( wildlifePoolCommon.includes(ttdata) || wildlifePoolUncommon.includes(ttdata) || wildlifePoolRare.includes(ttdata) ) spawnLocation += `<span>Found randomly in the Wildlife Park area</span>`
+        if ( exclusiveFrontierPkmn.includes(pkmn[ttdata]) ) spawnLocation += `<span>Obtained randomly as a Battle Frontier reward</span>`
+        if (encounterSpawn != "") spawnLocation += `<span>Obtido no evento ${format(areas[encounterSpawn].name)} (Rotation ${areas[encounterSpawn].rotation})</span>`
+        if (eventSpawn != "") spawnLocation += `<span>Obtido no evento ${format(eventSpawn)} (Rotation ${areas[eventSpawn].rotation})</span>`
+        if (spawnLocation == "") spawnLocation = `This Pokemon can't be caught at the current stage`
+        if (pkmn[ttdata].tagObtainedIn == "unobtainable") spawnLocation = `How could this Pokemon ever be caught...`
         if (pkmn[ttdata].tagObtainedIn == "mart") spawnLocation = `Pode ser obtido no Poke-Mart`
-        if (pkmn[ttdata].tagObtainedIn == "arceus") spawnLocation = `Liberado quando todos os outros Pokemons tiverem sido capturados`
+        if (pkmn[ttdata].tagObtainedIn == "arceus") spawnLocation = `Unlocked once every other Pokemon has been caught`
 
         document.getElementById("tooltipMid").innerHTML = `
         <span style="display:flex; flex-direction:column">${spawnLocation}<span>
@@ -1690,8 +1690,8 @@ const sortedMovepool = movepool
             if (pkmn[ttdata].ability == ability.stamina.id ||  (  pkmn[ttdata].hiddenAbility?.id == ability.stamina.id && pkmn[ttdata].hiddenAbilityUnlocked ) ) staminaMult = 2
         }
 
-        if (saved.gamemodAfk !=true) document.getElementById("tooltipMid").innerHTML += `Este Pokemon poderá durar até ${(100 + Math.pow(1.15, 6) * (pkmn[ttdata].bst.hp*30 + (pkmn[ttdata].bst.def + pkmn[ttdata].bst.sdef)*15)*staminaMult).toFixed(0)} turnos, antes de ser nocauteado devido à fadiga (com IVs maximizados)`
-        else document.getElementById("tooltipMid").innerHTML += `Este Pokemon poderá durar até ${(100 + Math.pow(1.15, 6) * (pkmn[ttdata].bst.hp*30 + (pkmn[ttdata].bst.def + pkmn[ttdata].bst.sdef)*15)*staminaMult).toFixed(0)*3} turnos, antes de ser nocauteado devido à fadiga (com IVs maximizados)`
+        if (saved.gamemodAfk !=true) document.getElementById("tooltipMid").innerHTML += `This Pokemon can last up to ${(100 + Math.pow(1.15, 6) * (pkmn[ttdata].bst.hp*30 + (pkmn[ttdata].bst.def + pkmn[ttdata].bst.sdef)*15)*staminaMult).toFixed(0)} turns before fainting from fatigue (with maxed IVs)`
+        else document.getElementById("tooltipMid").innerHTML += `This Pokemon can last up to ${(100 + Math.pow(1.15, 6) * (pkmn[ttdata].bst.hp*30 + (pkmn[ttdata].bst.def + pkmn[ttdata].bst.sdef)*15)*staminaMult).toFixed(0)*3} turns before fainting from fatigue (with maxed IVs)`
 
 
         document.getElementById("tooltipBottom").innerHTML = `
@@ -1725,9 +1725,9 @@ const sortedMovepool = movepool
 
 
         const tooltipInfo = item[ttdata].info()
-        const tooltipCount = tooltipInfo.includes("(Você tem") || tooltipInfo.includes("(Possui")
+        const tooltipCount = tooltipInfo.includes("(You have") || tooltipInfo.includes("(Possui")
             ? ""
-            : `<br>(Você tem ${item[ttdata].got})`
+            : `<br>(You have ${item[ttdata].got})`
         document.getElementById("tooltipMid").innerHTML = `${tooltipInfo}${tooltipCount}`
 
 
@@ -1739,33 +1739,33 @@ const sortedMovepool = movepool
         for (const i in areas){
             if (areas[i].type=="wild") {
             if (areas[i].drops?.common?.includes(item[ttdata]) || areas[i].drops?.uncommon?.includes(item[ttdata]) || areas[i].drops?.rare?.includes(item[ttdata])){
-                obtainText += `<span>Pode ser dropado na área selvagem ${format(i)} (Rotação ${areas[i].rotation})</span>`
+                obtainText += `<span>Can drop in the wild area ${format(i)} (Rotation ${areas[i].rotation})</span>`
             }
             }
 
             if (areas[i].type=="event") {
             if (areas[i].drops?.common?.includes(item[ttdata]) || areas[i].drops?.uncommon?.includes(item[ttdata]) || areas[i].drops?.rare?.includes(item[ttdata])){
-                obtainText += `<span>Pode ser dropado no evento ${format(i)} (Rotação ${areas[i].rotation})</span>`
+                obtainText += `<span>Pode ser dropado no evento ${format(i)} (Rotation ${areas[i].rotation})</span>`
             }
             }
 
             if (areas[i].type=="dungeon") {
             if (areas[i].drops?.common?.includes(item[ttdata]) || areas[i].drops?.uncommon?.includes(item[ttdata]) || areas[i].drops?.rare?.includes(item[ttdata])){
-                obtainText += `<span>Pode ser dropado na área de dungeon ${format(i)} (Rotação ${areas[i].rotation})</span>`
+                obtainText += `<span>Can drop in the dungeon area ${format(i)} (Rotation ${areas[i].rotation})</span>`
             }
             }
 
 
             if (areas[i].encounter) {
             if ((areas[i].displayReward || areas[i].reward)?.includes(item[ttdata])){
-                obtainText += `<span>Recompensa do evento ${format(areas[i].name)} (Rotação ${areas[i].rotation})</span>`
+                obtainText += `<span>Recompensa do evento ${format(areas[i].name)} (Rotation ${areas[i].rotation})</span>`
             }
             }
         }
 
         if ([item.hpUp.id, item.protein.id, item.iron.id, item.calcium.id, item.zinc.id, item.carbos.id, item.timeCandy.id].includes(ttdata)) obtainText += `<span>Obtido via Export Reward</span>`
 
-        for (const i in spiralingRewards) if (spiralingRewards[i].item==ttdata) obtainText += `<span>Recompensa da Spiraling Tower</span>`
+        for (const i in spiralingRewards) if (spiralingRewards[i].item==ttdata) obtainText += `<span>Spiraling Tower reward</span>`
 
 
         for (const i in shop) {

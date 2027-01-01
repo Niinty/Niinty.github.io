@@ -9,12 +9,12 @@ function claimExportReward(){
         document.getElementById("tooltipTop").style.display = `none`
         document.getElementById("tooltipTitle").style.display = `none`
         document.getElementById("tooltipBottom").style.display = `none`
-        document.getElementById("tooltipMid").innerHTML = `Vença Gym Leader Brock em Ginásios para desbloquear`
+        document.getElementById("tooltipMid").innerHTML = `Defeat Gym Leader Brock in Gyms to unlock`
         openTooltip()
         return
         }
 
-        document.getElementById("tooltipTitle").innerHTML = `Recompensa recebida`
+        document.getElementById("tooltipTitle").innerHTML = `Reward Received`
         document.getElementById("tooltipMid").style.display = `none`
 
 
@@ -110,7 +110,7 @@ function changePkmnStarsign(){
     document.getElementById("tooltipMid").innerHTML = `
     <div style="height:1.5rem; margin-bottom:0.5rem; display:flex; justify-content:center;align-items:center; margin-top:-0rem" class="auto-build-confirm" onclick='pkmn[currentEditedPkmn].starsign = undefined;document.getElementById("pkmn-editor-sprite").style.filter = "hue-rotate(0deg)"; closeTooltip(); updatePokedex(); if (saved.currentArea == undefined) updatePreviewTeam()'>Remove star sign</div>
     <div style="height:1.5rem; margin-bottom:0.5rem; display:flex; justify-content:center;align-items:center; margin-top:-0rem" class="auto-build-confirm" onclick='if (!previewStarsignShiny) {previewStarsignShiny=true; changePkmnStarsign(); return} if (previewStarsignShiny) {previewStarsignShiny=false; changePkmnStarsign(); return}'>Switch shiny</div><div id="starsign-list" ></div>
-    <br>Os signos valem para toda a família evolutiva, desde que seja shiny
+    <br>Star signs are unlocked for all the evolutive family as long as they are shiny
     `
 
 
@@ -338,8 +338,8 @@ let geneticItemSelect = false
 
 
         document.getElementById("tooltipTop").style.display = `none`
-        document.getElementById("tooltipTitle").innerHTML = `Operação concluída!<br>Quer usar um item de auxílio genético?`
-        document.getElementById("tooltipMid").innerHTML = `O item é gasto ao usar`
+        document.getElementById("tooltipTitle").innerHTML = `Operation finished!<br>Do you want to use a genetic-aiding item?`
+        document.getElementById("tooltipMid").innerHTML = `The item will be consumed on use`
         document.getElementById("tooltipBottom").innerHTML = `
 
         <span style="display:flex; justify-content:center; align-items:center; width:100%">
@@ -380,8 +380,8 @@ let geneticItemSelect = false
 
 
         document.getElementById("tooltipTop").style.display = `none`
-        document.getElementById("tooltipTitle").innerHTML = `Cancelar a operação?`
-        document.getElementById("tooltipMid").innerHTML = `Você só perde o tempo já gasto`
+        document.getElementById("tooltipTitle").innerHTML = `Are you sure you want to abort the operation?`
+        document.getElementById("tooltipMid").innerHTML = `Nothing but time will be lost`
         document.getElementById("tooltipBottom").innerHTML = `<div onClick = "
 
         saved.geneticOperation = undefined;

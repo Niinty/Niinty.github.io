@@ -14,7 +14,7 @@ const NATURES = {
     sassy: { up: "sdef", down: "spe" },   careful: { up: "sdef", down: "satk" },
 }
 
-const NATURE_STAT_NAMES = { atk: "Ataque", def: "Defesa", satk: "At. Especial", sdef: "Def. Especial", spe: "Velocidade" }
+const NATURE_STAT_NAMES = { atk: "Attack", def: "Defense", satk: "At. Especial", sdef: "Def. Especial", spe: "Velocidade" }
 
 // +1, -1 ou 0 estrelas que a natureza dá ao atributo
 function natureMod(name, stat) {
@@ -36,6 +36,6 @@ function randomNature() {
 // ex.: "▲ Ataque ▼ At. Especial"
 function natureSummary(name) {
     const n = NATURES[name]
-    if (!n?.up) return "sem efeito"
+    if (!n?.up) return "no effect"
     return `▲ ${NATURE_STAT_NAMES[n.up]} ▼ ${NATURE_STAT_NAMES[n.down]}`
 }

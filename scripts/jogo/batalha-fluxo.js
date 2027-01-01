@@ -633,7 +633,7 @@ function leaveCombat(){
 
     if (storedAfkSeconds==0) document.getElementById("area-end-item-list").innerHTML = ""
     if (storedAfkSeconds==0) document.getElementById("area-end-pkmn-list").innerHTML = "";
-    document.getElementById("area-end-item-title").innerHTML = "Itens novos!"
+    document.getElementById("area-end-item-title").innerHTML = "New Items!"
     if (item.mysteryEgg?.newItem) item.mysteryEgg.newItem = 0
 
 
@@ -676,7 +676,7 @@ function leaveCombat(){
         const div = document.createElement("span");
         if (saved.spiralRewardsClaimed >= 50) {
             setTimeout(() => {
-                div.innerHTML = `Não há mais recompensas. Que tal bater seu recorde?`
+                div.innerHTML = `No more rewards available. Maybe try getting a hi-score?`
                 document.getElementById("area-end-moves-title").appendChild(div);
                 document.getElementById("area-end-moves-title").style.display = "flex"
             }, 1);
@@ -724,13 +724,13 @@ function leaveCombat(){
         const div = document.createElement("span");
         if (battleFactoryScore < minimumScore){
             setTimeout(() => {
-                div.innerHTML = `Faça pelo menos ${minimumScore} pontos para ganhar recompensas`
+                div.innerHTML = `Reach a minimum score of ${minimumScore} in order to get rewards`
                 document.getElementById("area-end-moves-title").appendChild(div);
                 document.getElementById("area-end-moves-title").style.display = "flex"
             }, 1);
         } else if (saved.factoryRewardsClaimed >= 100) {
             setTimeout(() => {
-                div.innerHTML = `Não há mais recompensas. Que tal bater seu recorde?`
+                div.innerHTML = `No more rewards available. Maybe try getting a hi-score?`
                 document.getElementById("area-end-moves-title").appendChild(div);
                 document.getElementById("area-end-moves-title").style.display = "flex"
             }, 1);
@@ -830,7 +830,7 @@ function leaveCombat(){
         pkmn[hatchedPkmn].moves.slot1 = newMove
         pkmn[hatchedPkmn].ability = learnPkmnAbility(pkmn[hatchedPkmn].id)
         pkmn[hatchedPkmn].nature ||= randomNature()
-        divTag = `<span>Novo!</span>`
+        divTag = `<span>New!</span>`
     }
 
 
@@ -897,7 +897,7 @@ function leaveCombat(){
         pkmn[i].moves.slot1 = newMove
         pkmn[i].ability = learnPkmnAbility(pkmn[i].id)
         pkmn[i].nature ||= randomNature()
-        divTag = `<span>Novo!</span>`
+        divTag = `<span>New!</span>`
     }
         
     // Define a chance: olha para o post-it do Pokémon. Se tiver fromGym, usa 5%. Se não, usa o padrão.
@@ -946,7 +946,7 @@ function leaveCombat(){
         if (pkmn[i].newMoves.length == 0) continue
 
         const div = document.createElement("span");
-        div.innerHTML = `${format(i)} aprendeu ${joinWithAnd(pkmn[i].newMoves)}!`
+        div.innerHTML = `${format(i)} has learnt ${joinWithAnd(pkmn[i].newMoves)}!`
 
         document.getElementById("area-end-moves-title").appendChild(div);
         document.getElementById("area-end-moves-title").style.display = "flex"
@@ -958,7 +958,7 @@ function leaveCombat(){
 
 
         const div = document.createElement("span");
-        div.innerHTML = `${format(i)} foi desbloqueado!`
+        div.innerHTML = `${format(i)} has been unlocked!`
 
         document.getElementById("area-end-moves-title").appendChild(div);
         document.getElementById("area-end-moves-title").style.display = "flex"
@@ -976,8 +976,8 @@ function leaveCombat(){
     if (noItems) document.getElementById("area-end-item-title").style.display = "none"
     if (noItems) document.getElementById("area-end-item-list").style.display = "none"
     if (noItems && noPkmn) {
-        document.getElementById("area-end-item-title").innerHTML = "Nenhum item ou Pokémon novo :("
-        if (saved.currentArea == areas.training.id) document.getElementById("area-end-item-title").innerHTML = `<div style="display:flex; flex-direction:column; width: 100%; height:auto; justify-content:center; align-items:center; flex-shrink:0; text-align:center">O treino falhou :(<br><br>Fortaleça mais o seu Pokémon:<br> <div class="genetics-overview-tags" > <div style="filter:hue-rotate(0deg)">Use golpes com vantagem de tipo</div> <div style="filter:hue-rotate(0deg)">Use golpes que combinem com seus atributos (Físico/Especial)</div> <div style="filter:hue-rotate(0deg)">Use golpes que aumentem os atributos certos</div> <div style="filter:hue-rotate(0deg)">Unlock a Hidden Ability</div> <div style="filter:hue-rotate(0deg)">Get a better Ability</div> <div style="filter:hue-rotate(0deg)">Melhore os atributos na Genética</div> </div></div>`
+        document.getElementById("area-end-item-title").innerHTML = "No new items or Pokemon :("
+        if (saved.currentArea == areas.training.id) document.getElementById("area-end-item-title").innerHTML = `<div style="display:flex; flex-direction:column; width: 100%; height:auto; justify-content:center; align-items:center; flex-shrink:0; text-align:center">Training failed :(<br><br>Make your Pokémon stronger:<br> <div class="genetics-overview-tags" > <div style="filter:hue-rotate(0deg)">Use moves with type advantage</div> <div style="filter:hue-rotate(0deg)">Use moves that match your stats (Physical/Special)</div> <div style="filter:hue-rotate(0deg)">Use moves that raise the right stats</div> <div style="filter:hue-rotate(0deg)">Unlock a Hidden Ability</div> <div style="filter:hue-rotate(0deg)">Get a better Ability</div> <div style="filter:hue-rotate(0deg)">Improve stats in Genetics</div> </div></div>`
         document.getElementById("area-end-item-title").style.display = "flex"
     }
 
@@ -1427,7 +1427,7 @@ function openMenu(){
     if (saved.firstTimePlaying){
         if (pkmn.litten.caught==0 && pkmn.turtwig.caught==0 && pkmn.froakie.caught==0){
         navigator.brave?.isBrave?.().then(esBrave => {
-        if (esBrave) alert("Desative o Brave Shield para o jogo funcionar!");
+        if (esBrave) alert("Disable brave shield to properly run the page!");
         });
         }
 
@@ -1705,7 +1705,7 @@ document.addEventListener("contextmenu", (e) => {
 function returnPkmnTypes(id){
     let html = pkmn[id].type.filter(t => t != undefined).map(t => `<div style="background:${returnTypeColor(t)}">${format(t)}</div>`).join("")
     const aura = AURA[pkmn[id].rarity]
-    if (aura) html += `<div class="aura-chip aura-${pkmn[id].rarity}" title="Causa ${Math.round((aura.deals-1)*100)}% mais dano e recebe ${Math.round((1-aura.takes)*100)}% menos">✦ ${aura.name}</div>`
+    if (aura) html += `<div class="aura-chip aura-${pkmn[id].rarity}" title="Causa ${Math.round((aura.deals-1)*100)}% more damage and takes ${Math.round((1-aura.takes)*100)}% menos">✦ ${aura.name}</div>`
     return html
 }
 
@@ -1785,7 +1785,7 @@ function returnItemLevel(id, mod) {
     else level = 1;
 
     if (mod == "left") {
-        if (level === 5) return "(nível máximo)";
+        if (level === 5) return "(max level reached)";
 
         let nextThreshold;
         if (level === 1) nextThreshold = 5;
@@ -1794,7 +1794,7 @@ function returnItemLevel(id, mod) {
         else if (level === 4) nextThreshold = 20;
 
         let left = nextThreshold - item[id].got;
-        return `(faltam ${left} para o próximo nível)`;
+        return `(${left} left for next level)`;
     }
 
     if (mod == "stars") {

@@ -23,14 +23,14 @@ function aviso(texto) {
 
 // ---- Missões do dia ----
 const MISSOES = [
-    { id: "derrotar", tipo: "derrotar", meta: 150, texto: "Derrote 150 Pokémon selvagens", premio: { bottleCap: 3 } },
-    { id: "derrotarMais", tipo: "derrotar", meta: 600, texto: "Derrote 600 Pokémon selvagens", premio: { goldenBottleCap: 4 } },
-    { id: "obter", tipo: "obter", meta: 10, texto: "Obtenha 10 Pokémon (repetidos contam)", premio: { bottleCap: 4 } },
-    { id: "treinador", tipo: "treinador", meta: 3, texto: "Vença 3 batalhas contra treinadores", premio: { goldenBottleCap: 3 } },
-    { id: "insignia", tipo: "ginasio", meta: 1, texto: "Vença 1 líder de ginásio", premio: { autoRefightTicket: 2 } },
+    { id: "derrotar", tipo: "derrotar", meta: 150, texto: "Defeat 150 wild Pokémon", premio: { bottleCap: 3 } },
+    { id: "derrotarMais", tipo: "derrotar", meta: 600, texto: "Defeat 600 wild Pokémon", premio: { goldenBottleCap: 4 } },
+    { id: "obter", tipo: "obter", meta: 10, texto: "Obtain 10 Pokémon (repeats count)", premio: { bottleCap: 4 } },
+    { id: "treinador", tipo: "treinador", meta: 3, texto: "Win 3 trainer battles", premio: { goldenBottleCap: 3 } },
+    { id: "insignia", tipo: "ginasio", meta: 1, texto: "Beat 1 gym leader", premio: { autoRefightTicket: 2 } },
     { id: "treino", tipo: "treino", meta: 1, texto: "Conclua 1 treino", premio: { goldenBottleCap: 3 }, se: () => areas.vsGymLeaderMisty.defeated },
-    { id: "genetica", tipo: "genetica", meta: 1, texto: "Conclua 1 operação genética", premio: { goldenBottleCap: 5 }, se: () => areas.vsEliteFourLance.defeated },
-    { id: "torre", tipo: "torre", meta: 10, texto: "Suba 10 andares na Torre", premio: { blackApricorn: 1 }, se: () => areas.vsTeamLeaderGiovanni.defeated },
+    { id: "genetica", tipo: "genetica", meta: 1, texto: "Complete 1 genetics operation", premio: { goldenBottleCap: 5 }, se: () => areas.vsEliteFourLance.defeated },
+    { id: "torre", tipo: "torre", meta: 10, texto: "Climb 10 Tower floors", premio: { blackApricorn: 1 }, se: () => areas.vsTeamLeaderGiovanni.defeated },
 ]
 
 const hoje = () => new Date().toLocaleDateString("sv-SE")
@@ -59,7 +59,7 @@ function metaEvento(tipo, n = 1) {
     for (const missao of missoesDoDia()) {
         if (missao.tipo !== tipo || missao.estado.feito >= missao.meta) continue
         missao.estado.feito = Math.min(missao.meta, missao.estado.feito + n)
-        if (missao.estado.feito >= missao.meta) aviso("Missão concluída! Pegue o prêmio no Diário.")
+        if (missao.estado.feito >= missao.meta) aviso("Mission complete! Claim the prize in the Journal.")
     }
 }
 
@@ -82,7 +82,7 @@ function listaDeMarcos() {
     const ids = Object.keys(pkmn)
     const total = obtidos(ids)
     const marcos = [10, 25, 50, 100, 200, 300, 500, 750, 1000].map(n => ({
-        id: "total" + n, texto: `Tenha ${n} Pokémon na Pokédex`, feito: total, meta: n,
+        id: "total" + n, texto: `Tenha ${n} Pokémon in the Pokédex`, feito: total, meta: n,
         premio: n < 100 ? { bottleCap: Math.ceil(n / 5) } : n < 500 ? { goldenBottleCap: n / 20 } : { goldenBottleCap: 30, blackApricorn: 5 },
     }))
     REGIOES_DEX.forEach(([nome, primeiro], r) => {
@@ -118,7 +118,7 @@ function torreSubiu(andar) {
     if (andar % 10 === 0 && andar > (saved.torrePremiada || 0)) {
         saved.torrePremiada = andar
         darPremio({ goldenBottleCap: 5, blackApricorn: 1 })
-        aviso(`Andar ${andar} da Torre! +5 Golden Bottle Caps e +1 Black Apricorn`)
+        aviso(`Andar ${andar} of the Tower! +5 Golden Bottle Caps and +1 Black Apricorn`)
     }
 }
 

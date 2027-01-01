@@ -4,102 +4,102 @@ const field = {}
 
 //positive
 field.simpleAura = {
-    info : function() { return `Todos os seus Pokémon ganham <strong data-ability="${ability.simple.id}" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("normal")}">${format(ability.simple.id)}</strong></strong>`},
+    info : function() { return `All of your Pokemon gain <strong data-ability="${ability.simple.id}" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("normal")}">${format(ability.simple.id)}</strong></strong>`},
     tier: 1
 }
 
 field.moodyAura = {
-    info : function() { return `Todos os seus Pokémon ganham <strong data-ability="${ability.moody.id}" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("normal")}">${format(ability.simple.id)}</strong></strong>`},
+    info : function() { return `All of your Pokemon gain <strong data-ability="${ability.moody.id}" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("normal")}">${format(ability.simple.id)}</strong></strong>`},
     tier: 1
 }
 
 field.serendipity = {
-    info : function() { return `Seus efeitos ao acertar têm o dobro de chance`},
+    info : function() { return `Your hit effects are twice as likely to happen`},
     tier: 1
 }
 
 field.harshSun = {
-    info : function() { return `Clima <strong data-buff="sunny" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("fire")}">Sunny</strong></strong> permanente`},
+    info : function() { return `Permanent <strong data-buff="sunny" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("fire")}">Sunny</strong></strong> weather`},
     tier: 1
 }
 
 field.thickFog = {
-    info : function() { return `Clima <strong data-buff="foggy" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("ghost")}">Foggy</strong></strong> permanente`},
+    info : function() { return `Permanent <strong data-buff="foggy" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("ghost")}">Foggy</strong></strong> weather`},
     tier: 1
 }
 
 field.fierceHail = {
-    info : function() { return `Clima <strong data-buff="hail" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("ice")}">Hail</strong></strong> permanente`},
+    info : function() { return `Permanent <strong data-buff="hail" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("ice")}">Hail</strong></strong> weather`},
     tier: 1
 }
 
 field.coarseSandstorm = {
-    info : function() { return `Clima <strong data-buff="sandstorm" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("ground")}">Sandstorm</strong></strong> permanente`},
+    info : function() { return `Permanent <strong data-buff="sandstorm" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("ground")}">Sandstorm</strong></strong> weather`},
     tier: 1
 }
 
 field.heavyRain = {
-    info : function() { return `Clima <strong data-buff="rainy" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("water")}">Rainy</strong></strong> permanente`},
+    info : function() { return `Permanent <strong data-buff="rainy" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("water")}">Rainy</strong></strong> weather`},
     tier: 1
 }
 
 field.mistyField = {
-    info : function() { return `Clima <strong data-buff="mistyTerrain" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("psychic")}">Misty Terrain</strong></strong> permanente`},
+    info : function() { return `Permanent <strong data-buff="mistyTerrain" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("psychic")}">Misty Terrain</strong></strong> weather`},
     tier: 1
 }
 
 field.grassyField = {
-    info : function() { return `Clima <strong data-buff="grassyTerrain" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("grass")}">Grassy Terrain</strong></strong> permanente`},
+    info : function() { return `Permanent <strong data-buff="grassyTerrain" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("grass")}">Grassy Terrain</strong></strong> weather`},
     tier: 1
 }
 
 field.electricField = {
-    info : function() { return `Clima <strong data-buff="electricTerrain" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("electric")}">Electric Terrain</strong></strong> permanente`},
+    info : function() { return `Permanent <strong data-buff="electricTerrain" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("electric")}">Electric Terrain</strong></strong> weather`},
     tier: 1
 }
 
 
 //neutral, can be both negative, or positive depending on the user
 field.trickField = {
-    info : function() { return `Os Pokémon lentos ficam rápidos e os rápidos ficam lentos`},
+    info : function() { return `Slower Pokemon become faster, faster Pokemon become slower`},
     tier: 2
 }
  
 field.reverseField = {
-    info : function() { return `Fraquezas e vantagens de tipo são invertidas`},
+    info : function() { return `Type weaknesses and strengths are reversed`},
     tier: 2,
     chance: 0.5
 }
 
 field.averageTime = {
-    info : function() { return `Todos os golpes usam a velocidade padrão (2s)`},
+    info : function() { return `All moves execute at the default speed (2s)`},
     tier: 2
 }
 
 field.noMercy = {
-    info : function() { return `Imunidades de tipo viram resistências`},
+    info : function() { return `Type-immune damage is now resisted instead of ignored`},
     tier: 2
 }
 
 //Negative, but not maiming enough to consider using other pokemon
 
 field.deltaStream = {
-    info : function() { return `O clima não pode ser mudado`},
+    info : function() { return `Weather changes are disabled`},
     tier: 3
 }
 
 field.stealthRocks = {
-    info : function() { return `Trocar de Pokémon causa dano`},
+    info : function() { return `Switching Pokemon deal damage`},
     tier: 3
 }
 
 field.heavyWeather = {
-    info : function() { return `Pokémon em campo cujo tipo não combina com o clima sofrem dano periódico`},
+    info : function() { return `If an active team Pokemon typing does not match the current Weather, deal periodic damage`},
     tier: 3
 }
 
 field.ironBody = {
-    info : function() { return `Dano super efetivo no inimigo vira neutro`},
+    info : function() { return `Super-effective damage on the enemy Pokemon is reduced to neutral`},
     tier: 3
 }
 
@@ -108,28 +108,28 @@ field.ironBody = {
 
 //negative, maiming enough to considering using other pokemon
 field.wonderWard = {
-    info : function() { return `Dano não super efetivo no inimigo é reduzido em 80%`},
+    info : function() { return `Non super-effective damage dealt to the enemy is reduced by 80%`},
     tier: 4
 }
 
 field.neutralisingGas = {
-    info : function() { return `Habilidades desativadas`},
+    info : function() { return `Abilities are disabled`},
     tier: 4
 }
 
 
 field.weakeningCurse = {
-    info : function() { return `Dano físico contra o inimigo é reduzido à metade`},
+    info : function() { return `Physical damage dealt to the enemy is halved`},
     tier: 4
 }
 
 field.fatiguingCurse = {
-    info : function() { return `Dano especial contra o inimigo é reduzido à metade`},
+    info : function() { return `Special damage dealt to the enemy is halved`},
     tier: 4
 }
 
 field.unnerve = {
-    info : function() { return `Itens desativados`},
+    info : function() { return `Items are disabled`},
     tier: 4
 }
 
@@ -144,109 +144,109 @@ field.unnerve = {
 
 
 field.firePledge = {
-    info : function() { return `Só Pokémon do tipo Fire podem participar`},
+    info : function() { return `Pokemon with no Fire-type can't participate`},
     tier: 4,
     chance: 0
 }
 
 field.fightingPledge = {
-    info : function() { return `Só Pokémon do tipo Fighting podem participar`},
+    info : function() { return `Pokemon with no Fighting-type can't participate`},
     tier: 4,
     chance: 0
 }
 
 field.darkPledge = {
-    info : function() { return `Só Pokémon do tipo Dark podem participar`},
+    info : function() { return `Pokemon with no Dark-type can't participate`},
     tier: 4,
     chance: 0
 }
 
 field.dragonPledge = {
-    info : function() { return `Só Pokémon do tipo Dragon podem participar`},
+    info : function() { return `Pokemon with no Dragon-type can't participate`},
     tier: 4,
     chance: 0
 }
 
 field.fairyPledge = {
-    info : function() { return `Só Pokémon do tipo Fairy podem participar`},
+    info : function() { return `Pokemon with no Fairy-type can't participate`},
     tier: 4,
     chance: 0
 }
 
 field.rockPledge = {
-    info : function() { return `Só Pokémon do tipo Rock podem participar`},
+    info : function() { return `Pokemon with no Rock-type can't participate`},
     tier: 4,
     chance: 0
 }
 
 field.electricPledge = {
-    info : function() { return `Só Pokémon do tipo Electric podem participar`},
+    info : function() { return `Pokemon with no Electric-type can't participate`},
     tier: 4,
     chance: 0
 }
 
 field.steelPledge = {
-    info : function() { return `Só Pokémon do tipo Steel podem participar`},
+    info : function() { return `Pokemon with no Steel-type can't participate`},
     tier: 4,
     chance: 0
 }
 
 field.grassPledge = {
-    info : function() { return `Só Pokémon do tipo Grass podem participar`},
+    info : function() { return `Pokemon with no Grass-type can't participate`},
     tier: 4,
     chance: 0
 }
 
 field.waterPledge = {
-    info : function() { return `Só Pokémon do tipo Water podem participar`},
+    info : function() { return `Pokemon with no Water-type can't participate`},
     tier: 4,
     chance: 0
 }
 
 field.IcePledge = {
-    info : function() { return `Só Pokémon do tipo Ice podem participar`},
+    info : function() { return `Pokemon with no Ice-type can't participate`},
     tier: 4,
     chance: 0
 }
 
 field.poisonPledge = {
-    info : function() { return `Só Pokémon do tipo Poison podem participar`},
+    info : function() { return `Pokemon with no Poison-type can't participate`},
     tier: 4,
     chance: 0
 }
 
 field.flyingPledge = {
-    info : function() { return `Só Pokémon do tipo Flying podem participar`},
+    info : function() { return `Pokemon with no Flying-type can't participate`},
     tier: 4,
     chance: 0
 }
 
 field.normalPledge = {
-    info : function() { return `Só Pokémon do tipo Normal podem participar`},
+    info : function() { return `Pokemon with no Normal-type can't participate`},
     tier: 4,
     chance: 0
 }
 
 field.bugPledge = {
-    info : function() { return `Só Pokémon do tipo Bug podem participar`},
+    info : function() { return `Pokemon with no Bug-type can't participate`},
     tier: 4,
     chance: 0
 }
 
 field.groundPledge = {
-    info : function() { return `Só Pokémon do tipo Ground podem participar`},
+    info : function() { return `Pokemon with no Ground-type can't participate`},
     tier: 4,
     chance: 0
 }
 
 field.ghostPledge = {
-    info : function() { return `Só Pokémon do tipo Ghost podem participar`},
+    info : function() { return `Pokemon with no Ghost-type can't participate`},
     tier: 4,
     chance: 0
 }
 
 field.psychicPledge = {
-    info : function() { return `Só Pokémon do tipo Psychic podem participar`},
+    info : function() { return `Pokemon with no Psychic-type can't participate`},
     tier: 4,
     chance: 0
 }
@@ -266,51 +266,51 @@ const skill = {}
 
 
 skill.ironWill = {
-    info : function() { return `Aumenta o Defense em 100% por 15 turnos`},
+    info : function() { return `Increase Defense by 100% for 15 turns`},
     effect : function () { moveBuff("wild","defup2",undefined,15) }
 }
 
 skill.ironSpirit = {
-    info : function() { return `Aumenta o Special Defense em 100% por 15 turnos`},
+    info : function() { return `Increase Special Defense by 100% for 15 turns`},
     effect : function () { moveBuff("wild","sdefup2",undefined,15) }
 }
 
 skill.omniboost = {
-    info : function() { return `Aumenta todos os status em 50% por 10 turnos`},
+    info : function() { return `Increase all Stats by 50% for 10 turns`},
     effect : function () { moveBuff("wild","defup1",undefined,10); moveBuff("wild","sdefup1",undefined,10); moveBuff("wild","speup1",undefined,10); moveBuff("wild","atkup1",undefined,10); moveBuff("wild","satkup1",undefined,10); }
 }
 
 
 
 skill.electroblast = {
-    info : function() { return `Causa ${tagParalysis} no seu time inteiro por 10 turnos`},
+    info : function() { return `Inflict ${tagParalysis} on your entire team for 10 turns`},
     effect : function () { moveBuff("wild",'paralysis',"team",10) }
 }
 
 skill.pyroblast = {
-    info : function() { return `Causa ${tagBurn} no seu time inteiro por 15 turnos`},
+    info : function() { return `Inflict ${tagBurn} on your entire team for 15 turns`},
     effect : function () { moveBuff("wild",'burn',"team",15) }
 }
 
 skill.cryoblast = {
-    info : function() { return `Causa ${tagFreeze} no seu time inteiro por 10 turnos`},
+    info : function() { return `Inflict ${tagFreeze} on your entire team for 10 turns`},
     effect : function () { moveBuff("wild",'freeze',"team",15) }
 }
 
 skill.toxiblast = {
-    info : function() { return `Causa ${tagPoisoned} no seu time inteiro por 15 turnos`},
+    info : function() { return `Inflict ${tagPoisoned} on your entire team for 15 turns`},
     effect : function () { moveBuff("wild",'poisoned',"team",15) }
 }
 
 
 
 skill.suddenDeath = {
-    info : function() { return `Seu Pokémon em campo desmaia`},
+    info : function() { return `Faints your currently active Pokemon`},
     effect : function () { pkmn[ team[exploreActiveMember].pkmn.id ].playerHp = 0; updateTeamPkmn() }
 }
 
 skill.demoralisingRoar = {
-    info : function() { return `Remove todos os bônus do time`},
+    info : function() { return `Removes all team buffs`},
     effect : function () {
     for (const slot in team) {
     for (const i in team[slot].buffs){
@@ -2021,7 +2021,7 @@ areas.sinnohUndergroundI = {
     type: `dungeon`,
     background : `cave`,
     level : wildAreaLevel2,
-    unlockDescription : `Vença Milo no VS para desbloquear`,
+    unlockDescription : `Defeat Milo in VS to unlock`,
     unlockRequirement : function() { return areas.vsBugCatcherMilo.defeated },
     icon: item.waterStone,
     spawns: {
@@ -2038,7 +2038,7 @@ areas.beginnerDojoI = {
     type: `dungeon`,
     background : `gym`,
     level : wildAreaLevel2,
-    unlockDescription : `Vença Milo no VS para desbloquear`,
+    unlockDescription : `Defeat Milo in VS to unlock`,
     unlockRequirement : function() { return areas.vsBugCatcherMilo.defeated },
     icon: item.tmDummy,
     spawns: {
@@ -2054,7 +2054,7 @@ areas.advancedDojoI = {
     rotation : 1,
     type: `dungeon`,
     background : `gym`,
-    unlockDescription : `Vença Aaron no VS para desbloquear`,
+    unlockDescription : `Defeat Aaron in VS to unlock`,
     unlockRequirement : function() { return areas.vsSchoolKidAaron.defeated },
     level : wildAreaLevel3,
     icon: item.tmDummy,
@@ -2071,7 +2071,7 @@ areas.expertDojoI = {
     rotation : 1,
     type: `dungeon`,
     background : `gym`,
-    unlockDescription : `Vença Swimmer Dan no VS para desbloquear`,
+    unlockDescription : `Defeat Swimmer Dan in VS to unlock`,
     unlockRequirement : function() { return areas.vsSwimmerDan.defeated },
     level : wildAreaLevel4,
     icon: item.tmDummy,
@@ -2089,7 +2089,7 @@ areas.victoryRoadI = {
     type: `dungeon`,
     background : `town`,
     level : wildAreaLevel5,
-    unlockDescription : `Vença Elite Trainer Cynthia no VS para desbloquear`,
+    unlockDescription : `Defeat Elite Trainer Cynthia in VS to unlock`,
     unlockRequirement : function() { return areas.vsEliteTrainerCynthia.defeated },
     icon: item.lightClay,
     spawns: {
@@ -2107,7 +2107,7 @@ areas.glisteringCaveI = {
     background : `iceCave`,
     level : 95,
     difficulty: 5,
-    unlockDescription : `Vença Ultra Entity Lusamine no VS para desbloquear`,
+    unlockDescription : `Defeat Ultra Entity Lusamine in VS to unlock`,
     unlockRequirement : function() { return areas.vsUltraEntityLusamine.defeated },
     icon: item.bugGem,
     spawns: {
@@ -2125,7 +2125,7 @@ areas.sunkenTempleI = {
     background : `trench`,
     level : 100,
     difficulty: 5,
-    unlockDescription : `Vença Pokemon Professor Oak no VS para desbloquear`,
+    unlockDescription : `Defeat Pokemon Professor Oak in VS to unlock`,
     unlockRequirement : function() { return areas.vsPokemonProfessorOak.defeated },
     icon: item.darkiniumZ,
     spawns: {
@@ -2145,7 +2145,7 @@ areas.sinnohUndergroundII = {
     type: `dungeon`,
     background : `cave`,
     level : wildAreaLevel2,
-    unlockDescription : `Vença Milo no VS para desbloquear`,
+    unlockDescription : `Defeat Milo in VS to unlock`,
     unlockRequirement : function() { return areas.vsBugCatcherMilo.defeated },
     icon: item.leafStone,
     spawns: {
@@ -2161,7 +2161,7 @@ areas.beginnerDojoII = {
     rotation : 2,
     type: `dungeon`,
     background : `gym`,
-    unlockDescription : `Vença Milo no VS para desbloquear`,
+    unlockDescription : `Defeat Milo in VS to unlock`,
     unlockRequirement : function() { return areas.vsBugCatcherMilo.defeated },
     level : wildAreaLevel2,
     icon: item.tmDummy,
@@ -2179,7 +2179,7 @@ areas.advancedDojoII = {
     type: `dungeon`,
     background : `gym`,
     level : wildAreaLevel3,
-    unlockDescription : `Vença Aaron no VS para desbloquear`,
+    unlockDescription : `Defeat Aaron in VS to unlock`,
     unlockRequirement : function() { return areas.vsSchoolKidAaron.defeated },
     icon: item.tmDummy,
     spawns: {
@@ -2195,7 +2195,7 @@ areas.expertDojoII = {
     rotation : 2,
     type: `dungeon`,
     background : `gym`,
-    unlockDescription : `Vença Swimmer Dan no VS para desbloquear`,
+    unlockDescription : `Defeat Swimmer Dan in VS to unlock`,
     unlockRequirement : function() { return areas.vsSwimmerDan.defeated },
     level : wildAreaLevel4,
     icon: item.tmDummy,
@@ -2213,7 +2213,7 @@ areas.victoryRoadII = {
     type: `dungeon`,
     background : `town`,
     level : wildAreaLevel5,
-    unlockDescription : `Vença Elite Trainer Cynthia no VS para desbloquear`,
+    unlockDescription : `Defeat Elite Trainer Cynthia in VS to unlock`,
     unlockRequirement : function() { return areas.vsEliteTrainerCynthia.defeated },
     icon: item.mentalHerb,
     spawns: {
@@ -2231,7 +2231,7 @@ areas.glisteringCaveII = {
     background : `iceCave`,
     level : 95,
     difficulty: 5,
-    unlockDescription : `Vença Ultra Entity Lusamine no VS para desbloquear`,
+    unlockDescription : `Defeat Ultra Entity Lusamine in VS to unlock`,
     unlockRequirement : function() { return areas.vsUltraEntityLusamine.defeated },
     icon: item.fireGem,
     spawns: {
@@ -2249,7 +2249,7 @@ areas.sunkenTempleII = {
     background : `trench`,
     level : 100,
     difficulty: 5,
-    unlockDescription : `Vença Pokemon Professor Oak no VS para desbloquear`,
+    unlockDescription : `Defeat Pokemon Professor Oak in VS to unlock`,
     unlockRequirement : function() { return areas.vsPokemonProfessorOak.defeated },
     icon: item.flyiniumZ,
     spawns: {
@@ -2268,7 +2268,7 @@ areas.sinnohUndergroundIII = {
     type: `dungeon`,
     background : `cave`,
     level : wildAreaLevel2,
-    unlockDescription : `Vença Milo no VS para desbloquear`,
+    unlockDescription : `Defeat Milo in VS to unlock`,
     unlockRequirement : function() { return areas.vsBugCatcherMilo.defeated },
     icon: item.fireStone,
     spawns: {
@@ -2284,7 +2284,7 @@ areas.beginnerDojoIII = {
     rotation : 3,
     type: `dungeon`,
     background : `gym`,
-    unlockDescription : `Vença Milo no VS para desbloquear`,
+    unlockDescription : `Defeat Milo in VS to unlock`,
     unlockRequirement : function() { return areas.vsBugCatcherMilo.defeated },
     level : wildAreaLevel2,
     icon: item.tmDummy,
@@ -2301,7 +2301,7 @@ areas.advancedDojoIII = {
     rotation : 3,
     type: `dungeon`,
     background : `gym`,
-    unlockDescription : `Vença Aaron no VS para desbloquear`,
+    unlockDescription : `Defeat Aaron in VS to unlock`,
     unlockRequirement : function() { return areas.vsSchoolKidAaron.defeated },
     level : wildAreaLevel3,
     icon: item.tmDummy,
@@ -2319,7 +2319,7 @@ areas.expertDojoIII = {
     type: `dungeon`,
     background : `gym`,
     level : wildAreaLevel4,
-    unlockDescription : `Vença Swimmer Dan no VS para desbloquear`,
+    unlockDescription : `Defeat Swimmer Dan in VS to unlock`,
     unlockRequirement : function() { return areas.vsSwimmerDan.defeated },
     icon: item.tmDummy,
     spawns: {
@@ -2337,7 +2337,7 @@ areas.victoryRoadIII = {
     type: `dungeon`,
     background : `town`,
     level : wildAreaLevel5,
-    unlockDescription : `Vença Elite Trainer Cynthia no VS para desbloquear`,
+    unlockDescription : `Defeat Elite Trainer Cynthia in VS to unlock`,
     unlockRequirement : function() { return areas.vsEliteTrainerCynthia.defeated },
     icon: item.eviolite,
     spawns: {
@@ -2355,7 +2355,7 @@ areas.glisteringCaveIII = {
     background : `iceCave`,
     level : 95,
     difficulty: 5,
-    unlockDescription : `Vença Ultra Entity Lusamine no VS para desbloquear`,
+    unlockDescription : `Defeat Ultra Entity Lusamine in VS to unlock`,
     unlockRequirement : function() { return areas.vsUltraEntityLusamine.defeated },
     icon: item.normalGem,
     spawns: {
@@ -2376,7 +2376,7 @@ areas.sunkenTempleIII = {
     background : `trench`,
     level : 100,
     difficulty: 5,
-    unlockDescription : `Vença Pokemon Professor Oak no VS para desbloquear`,
+    unlockDescription : `Defeat Pokemon Professor Oak in VS to unlock`,
     unlockRequirement : function() { return areas.vsPokemonProfessorOak.defeated },
     icon: item.flyiniumZ,
     spawns: {
@@ -2441,7 +2441,7 @@ areas.summitOfSeasons = {
     level : 90,
     icon: pkmn.luxray,
     uncatchable: true,
-    unlockDescription : `Vença Elite Trainer Cynthia no VS para desbloquear`,
+    unlockDescription : `Defeat Elite Trainer Cynthia in VS to unlock`,
     unlockRequirement : function() { return areas.vsEliteTrainerCynthia.defeated },
     spawns: {
         common : [pkmn.luxray,pkmn.avalugg,pkmn.houndoom,pkmn.marowak],
@@ -2462,7 +2462,7 @@ areas.ceruleanCave = {
     icon: pkmn.golem,
     difficulty: 5,
     uncatchable: true,
-    unlockDescription : `Vença Team Leader Giovanni no VS para desbloquear`,
+    unlockDescription : `Defeat Team Leader Giovanni in VS to unlock`,
     unlockRequirement : function() { return areas.vsTeamLeaderGiovanni.defeated },
     spawns: {
         common : [pkmn.golem,pkmn.megaGarchomp,pkmn.crobat,pkmn.chansey],
@@ -2486,7 +2486,7 @@ areas.eventMegaAbsolZ = {
     encounter: true,
     difficulty: tier1difficulty,
     encounterEffect : function() {item.epochFeather.got-=1},
-    unlockDescription : `Entrada: 1x <img src="img/items/epochFeather.png"> Epoch Feathers`,
+    unlockDescription : `Entry: 1x <img src="img/items/epochFeather.png"> Epoch Feathers`,
     unlockRequirement : function() { return item.epochFeather.got>0 },
     level : 100,
     team : {
@@ -2524,7 +2524,7 @@ areas.eventMegaCrabominable = {
     encounter: true,
     difficulty: tier1difficulty,
     encounterEffect : function() {item.epochFeather.got-=1},
-    unlockDescription : `Entrada: 1x <img src="img/items/epochFeather.png"> Epoch Feathers`,
+    unlockDescription : `Entry: 1x <img src="img/items/epochFeather.png"> Epoch Feathers`,
     unlockRequirement : function() { return item.epochFeather.got>0 },
     level : 100,
     team : {
@@ -2561,7 +2561,7 @@ areas.eventMegaEmboar = {
     encounter: true,
     difficulty: tier1difficulty,
     encounterEffect : function() {item.epochFeather.got-=1},
-    unlockDescription : `Entrada: 1x <img src="img/items/epochFeather.png"> Epoch Feathers`,
+    unlockDescription : `Entry: 1x <img src="img/items/epochFeather.png"> Epoch Feathers`,
     unlockRequirement : function() { return item.epochFeather.got>0 },
     level : 100,
     team : {
@@ -2598,7 +2598,7 @@ areas.eventMegaGolisopod = {
     encounter: true,
     difficulty: tier1difficulty,
     encounterEffect : function() {item.epochFeather.got-=1},
-    unlockDescription : `Entrada: 1x <img src="img/items/epochFeather.png"> Epoch Feathers`,
+    unlockDescription : `Entry: 1x <img src="img/items/epochFeather.png"> Epoch Feathers`,
     unlockRequirement : function() { return item.epochFeather.got>0 },
     level : 100,
     team : {
@@ -2636,7 +2636,7 @@ areas.eventMegaMeowstic = {
     encounter: true,
     difficulty: tier1difficulty,
     encounterEffect : function() {item.epochFeather.got-=1},
-    unlockDescription : `Entrada: 1x <img src="img/items/epochFeather.png"> Epoch Feathers`,
+    unlockDescription : `Entry: 1x <img src="img/items/epochFeather.png"> Epoch Feathers`,
     unlockRequirement : function() { return item.epochFeather.got>0 },
     level : 100,
     team : {
@@ -2674,7 +2674,7 @@ areas.eventMegaScolipede = {
     encounter: true,
     difficulty: tier1difficulty,
     encounterEffect : function() {item.epochFeather.got-=1},
-    unlockDescription : `Entrada: 1x <img src="img/items/epochFeather.png"> Epoch Feathers`,
+    unlockDescription : `Entry: 1x <img src="img/items/epochFeather.png"> Epoch Feathers`,
     unlockRequirement : function() { return item.epochFeather.got>0 },
     level : 100,
     team : {
@@ -2712,7 +2712,7 @@ areas.eventMegaVictreebel = {
     encounter: true,
     difficulty: tier1difficulty,
     encounterEffect : function() {item.epochFeather.got-=1},
-    unlockDescription : `Entrada: 1x <img src="img/items/epochFeather.png"> Epoch Feathers`,
+    unlockDescription : `Entry: 1x <img src="img/items/epochFeather.png"> Epoch Feathers`,
     unlockRequirement : function() { return item.epochFeather.got>0 },
     level : 100,
     team : {
@@ -2751,7 +2751,7 @@ areas.eventMegaAbomasnow = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.epochFeather.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/epochFeather.png"> Epoch Feathers`,
+    unlockDescription : `Entry: 2x <img src="img/items/epochFeather.png"> Epoch Feathers`,
     unlockRequirement : function() { return item.epochFeather.got>1 },
     level : 100,
     team : {
@@ -2794,7 +2794,7 @@ areas.eventMegaAltaria = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.epochFeather.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/epochFeather.png"> Epoch Feathers`,
+    unlockDescription : `Entry: 2x <img src="img/items/epochFeather.png"> Epoch Feathers`,
     unlockRequirement : function() { return item.epochFeather.got>1 },
     level : 100,
     team : {
@@ -2837,7 +2837,7 @@ areas.eventMegaScizor = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.epochFeather.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/epochFeather.png"> Epoch Feathers`,
+    unlockDescription : `Entry: 2x <img src="img/items/epochFeather.png"> Epoch Feathers`,
     unlockRequirement : function() { return item.epochFeather.got>1 },
     level : 100,
     team : {
@@ -2880,7 +2880,7 @@ areas.eventMegaCharizardX = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.epochFeather.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/epochFeather.png"> Epoch Feathers`,
+    unlockDescription : `Entry: 2x <img src="img/items/epochFeather.png"> Epoch Feathers`,
     unlockRequirement : function() { return item.epochFeather.got>1 },
     level : 100,
     team : {
@@ -2923,7 +2923,7 @@ areas.eventMegaGallade = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.epochFeather.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/epochFeather.png"> Epoch Feathers`,
+    unlockDescription : `Entry: 2x <img src="img/items/epochFeather.png"> Epoch Feathers`,
     unlockRequirement : function() { return item.epochFeather.got>1 },
     level : 100,
     team : {
@@ -2966,7 +2966,7 @@ areas.eventMegaGyarados = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.epochFeather.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/epochFeather.png"> Epoch Feathers`,
+    unlockDescription : `Entry: 2x <img src="img/items/epochFeather.png"> Epoch Feathers`,
     unlockRequirement : function() { return item.epochFeather.got>1 },
     level : 100,
     team : {
@@ -3009,7 +3009,7 @@ areas.eventMegaLopunny = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.epochFeather.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/epochFeather.png"> Epoch Feathers`,
+    unlockDescription : `Entry: 2x <img src="img/items/epochFeather.png"> Epoch Feathers`,
     unlockRequirement : function() { return item.epochFeather.got>1 },
     level : 100,
     team : {
@@ -3052,7 +3052,7 @@ areas.eventMegaMedicham = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.epochFeather.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/epochFeather.png"> Epoch Feathers`,
+    unlockDescription : `Entry: 2x <img src="img/items/epochFeather.png"> Epoch Feathers`,
     unlockRequirement : function() { return item.epochFeather.got>1 },
     level : 100,
     team : {
@@ -3095,7 +3095,7 @@ areas.eventMegaRaichuX = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.epochFeather.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/epochFeather.png"> Epoch Feathers`,
+    unlockDescription : `Entry: 2x <img src="img/items/epochFeather.png"> Epoch Feathers`,
     unlockRequirement : function() { return item.epochFeather.got>1 },
     level : 100,
     team : {
@@ -3138,7 +3138,7 @@ areas.eventMegaSteelix = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.epochFeather.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/epochFeather.png"> Epoch Feathers`,
+    unlockDescription : `Entry: 2x <img src="img/items/epochFeather.png"> Epoch Feathers`,
     unlockRequirement : function() { return item.epochFeather.got>1 },
     level : 100,
     team : {
@@ -3182,7 +3182,7 @@ areas.eventMegaGarchomp = {
     encounter: true,
     difficulty: tier3difficulty,
     encounterEffect : function() {item.pokeflute.got-=3},
-    unlockDescription : `Entrada: 3x <img src="img/items/pokeflute.png"> Poke Flute`,
+    unlockDescription : `Entry: 3x <img src="img/items/pokeflute.png"> Poke Flute`,
     unlockRequirement : function() { return item.pokeflute.got>2 },
     level : 100,
     team : {
@@ -3225,7 +3225,7 @@ areas.eventMegaTyranitar = {
     encounter: true,
     difficulty: tier3difficulty,
     encounterEffect : function() {item.pokeflute.got-=3},
-    unlockDescription : `Entrada: 3x <img src="img/items/pokeflute.png"> Poke Flute`,
+    unlockDescription : `Entry: 3x <img src="img/items/pokeflute.png"> Poke Flute`,
     unlockRequirement : function() { return item.pokeflute.got>2 },
     level : 100,
     team : {
@@ -3268,7 +3268,7 @@ areas.eventNihilego = {
     encounter: true,
     difficulty: tier3difficulty,
     encounterEffect : function() {item.pokeflute.got-=3},
-    unlockDescription : `Entrada: 3x <img src="img/items/pokeflute.png"> Poke Flute`,
+    unlockDescription : `Entry: 3x <img src="img/items/pokeflute.png"> Poke Flute`,
     unlockRequirement : function() { return item.pokeflute.got>2 },
     level : 100,
     team : {
@@ -3306,7 +3306,7 @@ areas.eventKartana = {
     encounter: true,
     difficulty: tier3difficulty,
     encounterEffect : function() {item.pokeflute.got-=3},
-    unlockDescription : `Entrada: 3x <img src="img/items/pokeflute.png"> Poke Flute`,
+    unlockDescription : `Entry: 3x <img src="img/items/pokeflute.png"> Poke Flute`,
     unlockRequirement : function() { return item.pokeflute.got>2 },
     level : 100,
     team : {
@@ -3345,7 +3345,7 @@ areas.eventGreatTusk = {
     encounter: true,
     difficulty: tier4difficulty,
     encounterEffect : function() {item.pokeflute.got-=4},
-    unlockDescription : `Entrada: 4x <img src="img/items/pokeflute.png"> Poke Flute`,
+    unlockDescription : `Entry: 4x <img src="img/items/pokeflute.png"> Poke Flute`,
     unlockRequirement : function() { return item.pokeflute.got>3 },
     level : 100,
     team : {
@@ -3383,7 +3383,7 @@ areas.eventSandyShocks = {
     encounter: true,
     difficulty: tier4difficulty,
     encounterEffect : function() {item.pokeflute.got-=4},
-    unlockDescription : `Entrada: 4x <img src="img/items/pokeflute.png"> Poke Flute`,
+    unlockDescription : `Entry: 4x <img src="img/items/pokeflute.png"> Poke Flute`,
     unlockRequirement : function() { return item.pokeflute.got>3 },
     level : 100,
     team : {
@@ -3421,7 +3421,7 @@ areas.eventIronTreads = {
     encounter: true,
     difficulty: tier4difficulty,
     encounterEffect : function() {item.pokeflute.got-=4},
-    unlockDescription : `Entrada: 4x <img src="img/items/pokeflute.png"> Poke Flute`,
+    unlockDescription : `Entry: 4x <img src="img/items/pokeflute.png"> Poke Flute`,
     unlockRequirement : function() { return item.pokeflute.got>3 },
     level : 100,
     team : {
@@ -3459,7 +3459,7 @@ areas.eventIronThorns = {
     encounter: true,
     difficulty: tier4difficulty,
     encounterEffect : function() {item.pokeflute.got-=4},
-    unlockDescription : `Entrada: 4x <img src="img/items/pokeflute.png"> Poke Flute`,
+    unlockDescription : `Entry: 4x <img src="img/items/pokeflute.png"> Poke Flute`,
     unlockRequirement : function() { return item.pokeflute.got>3 },
     level : 100,
     team : {
@@ -3498,7 +3498,7 @@ areas.eventGroudonPrimal = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -3536,7 +3536,7 @@ areas.eventLandorusTherian = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -3573,7 +3573,7 @@ areas.eventZygarde100 = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -3610,7 +3610,7 @@ areas.eventZamazentaCrowned = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -3647,7 +3647,7 @@ areas.eventTerapagosTerastal = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -3684,7 +3684,7 @@ areas.eventCharizardGmax = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -3721,7 +3721,7 @@ areas.eventMachampGmax = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -3758,7 +3758,7 @@ areas.eventSnorlaxGmax = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -3795,7 +3795,7 @@ areas.eventCorviknightGmax = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -3832,7 +3832,7 @@ areas.eventSandacondaGmax = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -3869,7 +3869,7 @@ areas.eventAlcremieGmax = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -3908,7 +3908,7 @@ areas.eventMegaDiancie = {
     encounter: true,
     difficulty: tier6difficulty,
     encounterEffect : function() {item.megaCluster.got-=6},
-    unlockDescription : `Entrada: 6x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 6x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>5 },
     level : 100,
     team : {
@@ -3945,7 +3945,7 @@ areas.eventTerapagosStellar = {
     encounter: true,
     difficulty: tier6difficulty,
     encounterEffect : function() {item.megaCluster.got-=6},
-    unlockDescription : `Entrada: 6x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 6x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>5 },
     level : 100,
     team : {
@@ -3979,7 +3979,7 @@ areas.articSummit = {
     type: `event`,
     background : `snow`,
     uncatchable: true,
-    unlockDescription : `Vença Elite Trainer Cynthia no VS para desbloquear`,
+    unlockDescription : `Defeat Elite Trainer Cynthia in VS to unlock`,
     unlockRequirement : function() { return areas.vsEliteTrainerCynthia.defeated },
     level : 90,
     icon: pkmn.beartic,
@@ -3998,7 +3998,7 @@ areas.fierySummit = {
     background : `volcano`,
     level : 90,
     uncatchable: true,
-    unlockDescription : `Vença Elite Trainer Cynthia no VS para desbloquear`,
+    unlockDescription : `Defeat Elite Trainer Cynthia in VS to unlock`,
     unlockRequirement : function() { return areas.vsEliteTrainerCynthia.defeated },
     icon: pkmn.houndoom,
     spawns: {
@@ -4039,7 +4039,7 @@ areas.primitiveGrove = {
     level : 90,
     icon: pkmn.yanmega,
     uncatchable: true,
-    unlockDescription : `Vença Elite Trainer Cynthia no VS para desbloquear`,
+    unlockDescription : `Defeat Elite Trainer Cynthia in VS to unlock`,
     unlockRequirement : function() { return areas.vsEliteTrainerCynthia.defeated },
     spawns: {
         common : [pkmn.haxorus,pkmn.aerodactyl,pkmn.rampardos,pkmn.yanmega],
@@ -4078,7 +4078,7 @@ areas.primalFissure = {
     icon: pkmn.salamence,
     difficulty: 5,
     uncatchable: true,
-    unlockDescription : `Vença Team Leader Giovanni no VS para desbloquear`,
+    unlockDescription : `Defeat Team Leader Giovanni in VS to unlock`,
     unlockRequirement : function() { return areas.vsTeamLeaderGiovanni.defeated },
     spawns: {
         common : [pkmn.tyranitar,pkmn.salamence,pkmn.garchomp,pkmn.heatran],
@@ -4102,7 +4102,7 @@ areas.eventMegaChandelure = {
     encounter: true,
     difficulty: tier1difficulty,
     encounterEffect : function() {item.ancientOrchid.got-=1},
-    unlockDescription : `Entrada: 1x <img src="img/items/ancientOrchid.png"> Ancient Orchid`,
+    unlockDescription : `Entry: 1x <img src="img/items/ancientOrchid.png"> Ancient Orchid`,
     unlockRequirement : function() { return item.ancientOrchid.got>0 },
     level : 100,
     team : {
@@ -4140,7 +4140,7 @@ areas.eventMegaDelphox = {
     encounter: true,
     difficulty: tier1difficulty,
     encounterEffect : function() {item.ancientOrchid.got-=1},
-    unlockDescription : `Entrada: 1x <img src="img/items/ancientOrchid.png"> Ancient Orchid`,
+    unlockDescription : `Entry: 1x <img src="img/items/ancientOrchid.png"> Ancient Orchid`,
     unlockRequirement : function() { return item.ancientOrchid.got>0 },
     level : 100,
     team : {
@@ -4178,7 +4178,7 @@ areas.eventMegaExcadrill = {
     encounter: true,
     difficulty: tier1difficulty,
     encounterEffect : function() {item.ancientOrchid.got-=1},
-    unlockDescription : `Entrada: 1x <img src="img/items/ancientOrchid.png"> Ancient Orchid`,
+    unlockDescription : `Entry: 1x <img src="img/items/ancientOrchid.png"> Ancient Orchid`,
     unlockRequirement : function() { return item.ancientOrchid.got>0 },
     level : 100,
     team : {
@@ -4216,7 +4216,7 @@ areas.eventMegaGolurk = {
     encounter: true,
     difficulty: tier1difficulty,
     encounterEffect : function() {item.ancientOrchid.got-=1},
-    unlockDescription : `Entrada: 1x <img src="img/items/ancientOrchid.png"> Ancient Orchid`,
+    unlockDescription : `Entry: 1x <img src="img/items/ancientOrchid.png"> Ancient Orchid`,
     unlockRequirement : function() { return item.ancientOrchid.got>0 },
     level : 100,
     team : {
@@ -4254,7 +4254,7 @@ areas.eventMegaScovillain = {
     encounter: true,
     difficulty: tier1difficulty,
     encounterEffect : function() {item.ancientOrchid.got-=1},
-    unlockDescription : `Entrada: 1x <img src="img/items/ancientOrchid.png"> Ancient Orchid`,
+    unlockDescription : `Entry: 1x <img src="img/items/ancientOrchid.png"> Ancient Orchid`,
     unlockRequirement : function() { return item.ancientOrchid.got>0 },
     level : 100,
     team : {
@@ -4292,7 +4292,7 @@ areas.eventMegaStarmie = {
     encounter: true,
     difficulty: tier1difficulty,
     encounterEffect : function() {item.ancientOrchid.got-=1},
-    unlockDescription : `Entrada: 1x <img src="img/items/ancientOrchid.png"> Ancient Orchid`,
+    unlockDescription : `Entry: 1x <img src="img/items/ancientOrchid.png"> Ancient Orchid`,
     unlockRequirement : function() { return item.ancientOrchid.got>0 },
     level : 100,
     team : {
@@ -4331,7 +4331,7 @@ areas.eventMegaAbsol = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.ancientOrchid.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/ancientOrchid.png"> Ancient Orchid`,
+    unlockDescription : `Entry: 2x <img src="img/items/ancientOrchid.png"> Ancient Orchid`,
     unlockRequirement : function() { return item.ancientOrchid.got>1 },
     level : 100,
     team : {
@@ -4374,7 +4374,7 @@ areas.eventMegaAmpharos = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.ancientOrchid.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/ancientOrchid.png"> Ancient Orchid`,
+    unlockDescription : `Entry: 2x <img src="img/items/ancientOrchid.png"> Ancient Orchid`,
     unlockRequirement : function() { return item.ancientOrchid.got>1 },
     level : 100,
     team : {
@@ -4417,7 +4417,7 @@ areas.eventMegaBeedrill = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.ancientOrchid.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/ancientOrchid.png"> Ancient Orchid`,
+    unlockDescription : `Entry: 2x <img src="img/items/ancientOrchid.png"> Ancient Orchid`,
     unlockRequirement : function() { return item.ancientOrchid.got>1 },
     level : 100,
     team : {
@@ -4460,7 +4460,7 @@ areas.eventMegaCharizardY = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.ancientOrchid.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/ancientOrchid.png"> Ancient Orchid`,
+    unlockDescription : `Entry: 2x <img src="img/items/ancientOrchid.png"> Ancient Orchid`,
     unlockRequirement : function() { return item.ancientOrchid.got>1 },
     level : 100,
     team : {
@@ -4503,7 +4503,7 @@ areas.eventMegaRaichuY = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.ancientOrchid.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/ancientOrchid.png"> Ancient Orchid`,
+    unlockDescription : `Entry: 2x <img src="img/items/ancientOrchid.png"> Ancient Orchid`,
     unlockRequirement : function() { return item.ancientOrchid.got>1 },
     level : 100,
     team : {
@@ -4546,7 +4546,7 @@ areas.eventMegaHawlucha = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.ancientOrchid.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/ancientOrchid.png"> Ancient Orchid`,
+    unlockDescription : `Entry: 2x <img src="img/items/ancientOrchid.png"> Ancient Orchid`,
     unlockRequirement : function() { return item.ancientOrchid.got>1 },
     level : 100,
     team : {
@@ -4589,7 +4589,7 @@ areas.eventMegaLucario = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.ancientOrchid.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/ancientOrchid.png"> Ancient Orchid`,
+    unlockDescription : `Entry: 2x <img src="img/items/ancientOrchid.png"> Ancient Orchid`,
     unlockRequirement : function() { return item.ancientOrchid.got>1 },
     level : 100,
     team : {
@@ -4632,7 +4632,7 @@ areas.eventMegaSwampert = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.ancientOrchid.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/ancientOrchid.png"> Ancient Orchid`,
+    unlockDescription : `Entry: 2x <img src="img/items/ancientOrchid.png"> Ancient Orchid`,
     unlockRequirement : function() { return item.ancientOrchid.got>1 },
     level : 100,
     team : {
@@ -4676,7 +4676,7 @@ areas.eventMegaMetagross = {
     encounter: true,
     difficulty: tier3difficulty,
     encounterEffect : function() {item.primalEarth.got-=3},
-    unlockDescription : `Entrada: 3x <img src="img/items/primalEarth.png"> Primal Earth`,
+    unlockDescription : `Entry: 3x <img src="img/items/primalEarth.png"> Primal Earth`,
     unlockRequirement : function() { return item.primalEarth.got>2 },
     level : 100,
     team : {
@@ -4719,7 +4719,7 @@ areas.eventBuzzwole = {
     encounter: true,
     difficulty: tier3difficulty,
     encounterEffect : function() {item.primalEarth.got-=3},
-    unlockDescription : `Entrada: 3x <img src="img/items/primalEarth.png"> Primal Earth`,
+    unlockDescription : `Entry: 3x <img src="img/items/primalEarth.png"> Primal Earth`,
     unlockRequirement : function() { return item.primalEarth.got>2 },
     level : 100,
     team : {
@@ -4757,7 +4757,7 @@ areas.eventGuzzlord = {
     encounter: true,
     difficulty: tier3difficulty,
     encounterEffect : function() {item.primalEarth.got-=3},
-    unlockDescription : `Entrada: 3x <img src="img/items/primalEarth.png"> Primal Earth`,
+    unlockDescription : `Entry: 3x <img src="img/items/primalEarth.png"> Primal Earth`,
     unlockRequirement : function() { return item.primalEarth.got>2 },
     level : 100,
     team : {
@@ -4796,7 +4796,7 @@ areas.eventScreamTail = {
     encounter: true,
     difficulty: tier4difficulty,
     encounterEffect : function() {item.primalEarth.got-=4},
-    unlockDescription : `Entrada: 4x <img src="img/items/primalEarth.png"> Primal Earth`,
+    unlockDescription : `Entry: 4x <img src="img/items/primalEarth.png"> Primal Earth`,
     unlockRequirement : function() { return item.primalEarth.got>3 },
     level : 100,
     team : {
@@ -4834,7 +4834,7 @@ areas.eventRoaringMoon = {
     encounter: true,
     difficulty: tier4difficulty,
     encounterEffect : function() {item.primalEarth.got-=4},
-    unlockDescription : `Entrada: 4x <img src="img/items/primalEarth.png"> Primal Earth`,
+    unlockDescription : `Entry: 4x <img src="img/items/primalEarth.png"> Primal Earth`,
     unlockRequirement : function() { return item.primalEarth.got>3 },
     level : 100,
     team : {
@@ -4872,7 +4872,7 @@ areas.eventIronBundle = {
     encounter: true,
     difficulty: tier4difficulty,
     encounterEffect : function() {item.primalEarth.got-=4},
-    unlockDescription : `Entrada: 4x <img src="img/items/primalEarth.png"> Primal Earth`,
+    unlockDescription : `Entry: 4x <img src="img/items/primalEarth.png"> Primal Earth`,
     unlockRequirement : function() { return item.primalEarth.got>3 },
     level : 100,
     team : {
@@ -4910,7 +4910,7 @@ areas.eventIronValiant = {
     encounter: true,
     difficulty: tier4difficulty,
     encounterEffect : function() {item.primalEarth.got-=4},
-    unlockDescription : `Entrada: 4x <img src="img/items/primalEarth.png"> Primal Earth`,
+    unlockDescription : `Entry: 4x <img src="img/items/primalEarth.png"> Primal Earth`,
     unlockRequirement : function() { return item.primalEarth.got>3 },
     level : 100,
     team : {
@@ -4949,7 +4949,7 @@ areas.eventKyogrePrimal = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -4986,7 +4986,7 @@ areas.eventThundurusTherian = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -5023,7 +5023,7 @@ areas.eventNecrozmaDawnWings = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -5060,7 +5060,7 @@ areas.eventUrshifuRapid = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -5097,7 +5097,7 @@ areas.eventMegaLatios = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -5134,7 +5134,7 @@ areas.eventBlastoiseGmax = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -5171,7 +5171,7 @@ areas.eventBlastoiseGmax = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -5208,7 +5208,7 @@ areas.eventGarbodorGmax = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -5245,7 +5245,7 @@ areas.eventGarbodorGmax = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -5282,7 +5282,7 @@ areas.eventToxtricityGmax = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -5319,7 +5319,7 @@ areas.eventCopperajahGmax = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -5358,7 +5358,7 @@ areas.eventEternatus = {
     encounter: true,
     difficulty: tier6difficulty,
     encounterEffect : function() {item.megaCluster.got-=6},
-    unlockDescription : `Entrada: 6x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 6x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>5 },
     level : 100,
     team : {
@@ -5395,7 +5395,7 @@ areas.eventMegaZygarde = {
     encounter: true,
     difficulty: tier6difficulty,
     encounterEffect : function() {item.megaCluster.got-=6},
-    unlockDescription : `Entrada: 6x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 6x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>5 },
     level : 100,
     team : {
@@ -5470,7 +5470,7 @@ areas.ancientTomb = {
     level : 90,
     icon: pkmn.rhyperior,
     uncatchable: true,
-    unlockDescription : `Vença Elite Trainer Cynthia no VS para desbloquear`,
+    unlockDescription : `Defeat Elite Trainer Cynthia in VS to unlock`,
     unlockRequirement : function() { return areas.vsEliteTrainerCynthia.defeated },
     spawns: {
         common : [pkmn.tyranitar,pkmn.rhyperior,pkmn.flygon,pkmn.garchomp],
@@ -5491,7 +5491,7 @@ areas.steelTomb = {
     icon: pkmn.metagross,
     difficulty: 5,
     uncatchable: true,
-    unlockDescription : `Vença Master Trainer Geeta no VS para desbloquear`,
+    unlockDescription : `Defeat Master Trainer Geeta in VS to unlock`,
     unlockRequirement : function() { return areas.vsMasterTrainerGeeta.defeated },
     spawns: {
         common : [pkmn.metagross,pkmn.bastiodon,pkmn.excadrill,pkmn.aggron],
@@ -5514,7 +5514,7 @@ areas.eventMegaChesnaught = {
     encounter: true,
     difficulty: tier1difficulty,
     encounterEffect : function() {item.ancientKeystone.got-=1},
-    unlockDescription : `Entrada: 1x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
+    unlockDescription : `Entry: 1x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
     unlockRequirement : function() { return item.ancientKeystone.got>0 },
     level : 100,
     team : {
@@ -5551,7 +5551,7 @@ areas.eventMegaDragalge = {
     encounter: true,
     difficulty: tier1difficulty,
     encounterEffect : function() {item.ancientKeystone.got-=1},
-    unlockDescription : `Entrada: 1x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
+    unlockDescription : `Entry: 1x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
     unlockRequirement : function() { return item.ancientKeystone.got>0 },
     level : 100,
     team : {
@@ -5589,7 +5589,7 @@ areas.eventMegaDragalge = {
     encounter: true,
     difficulty: tier1difficulty,
     encounterEffect : function() {item.ancientKeystone.got-=1},
-    unlockDescription : `Entrada: 1x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
+    unlockDescription : `Entry: 1x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
     unlockRequirement : function() { return item.ancientKeystone.got>0 },
     level : 100,
     team : {
@@ -5626,7 +5626,7 @@ areas.eventMegaGreninja = {
     encounter: true,
     difficulty: tier1difficulty,
     encounterEffect : function() {item.ancientKeystone.got-=1},
-    unlockDescription : `Entrada: 1x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
+    unlockDescription : `Entry: 1x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
     unlockRequirement : function() { return item.ancientKeystone.got>0 },
     level : 100,
     team : {
@@ -5663,7 +5663,7 @@ areas.eventMegaScrafty = {
     encounter: true,
     difficulty: tier1difficulty,
     encounterEffect : function() {item.ancientKeystone.got-=1},
-    unlockDescription : `Entrada: 1x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
+    unlockDescription : `Entry: 1x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
     unlockRequirement : function() { return item.ancientKeystone.got>0 },
     level : 100,
     team : {
@@ -5700,7 +5700,7 @@ areas.eventMegaTatsugiriCurly = {
     encounter: true,
     difficulty: tier1difficulty,
     encounterEffect : function() {item.ancientKeystone.got-=1},
-    unlockDescription : `Entrada: 1x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
+    unlockDescription : `Entry: 1x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
     unlockRequirement : function() { return item.ancientKeystone.got>0 },
     level : 100,
     team : {
@@ -5739,7 +5739,7 @@ areas.eventMegaAerodactyl = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.ancientKeystone.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
+    unlockDescription : `Entry: 2x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
     unlockRequirement : function() { return item.ancientKeystone.got>1 },
     level : 100,
     team : {
@@ -5781,7 +5781,7 @@ areas.eventMegaAudino = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.ancientKeystone.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
+    unlockDescription : `Entry: 2x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
     unlockRequirement : function() { return item.ancientKeystone.got>1 },
     level : 100,
     team : {
@@ -5823,7 +5823,7 @@ areas.eventMegaBlastoise = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.ancientKeystone.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
+    unlockDescription : `Entry: 2x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
     unlockRequirement : function() { return item.ancientKeystone.got>1 },
     level : 100,
     team : {
@@ -5865,7 +5865,7 @@ areas.eventMegaSceptile = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.ancientKeystone.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
+    unlockDescription : `Entry: 2x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
     unlockRequirement : function() { return item.ancientKeystone.got>1 },
     level : 100,
     team : {
@@ -5907,7 +5907,7 @@ areas.eventMegaGardevoir = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.ancientKeystone.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
+    unlockDescription : `Entry: 2x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
     unlockRequirement : function() { return item.ancientKeystone.got>1 },
     level : 100,
     team : {
@@ -5949,7 +5949,7 @@ areas.eventMegaHeracross = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.ancientKeystone.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
+    unlockDescription : `Entry: 2x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
     unlockRequirement : function() { return item.ancientKeystone.got>1 },
     level : 100,
     team : {
@@ -5991,7 +5991,7 @@ areas.eventMegaHeracross = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.ancientKeystone.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
+    unlockDescription : `Entry: 2x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
     unlockRequirement : function() { return item.ancientKeystone.got>1 },
     level : 100,
     team : {
@@ -6033,7 +6033,7 @@ areas.eventMegaPidgeot = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.ancientKeystone.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
+    unlockDescription : `Entry: 2x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
     unlockRequirement : function() { return item.ancientKeystone.got>1 },
     level : 100,
     team : {
@@ -6075,7 +6075,7 @@ areas.eventMegaSableye = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.ancientKeystone.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
+    unlockDescription : `Entry: 2x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
     unlockRequirement : function() { return item.ancientKeystone.got>1 },
     level : 100,
     team : {
@@ -6117,7 +6117,7 @@ areas.eventMegaVenusaur = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.ancientKeystone.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
+    unlockDescription : `Entry: 2x <img src="img/items/ancientKeystone.png"> Ancient Keystone`,
     unlockRequirement : function() { return item.ancientKeystone.got>1 },
     level : 100,
     team : {
@@ -6161,7 +6161,7 @@ areas.eventMegaSalamence = {
     encounter: true,
     difficulty: tier3difficulty,
     encounterEffect : function() {item.steelKeystone.got-=3},
-    unlockDescription : `Entrada: 3x <img src="img/items/steelKeystone.png"> Steel Keystone`,
+    unlockDescription : `Entry: 3x <img src="img/items/steelKeystone.png"> Steel Keystone`,
     unlockRequirement : function() { return item.steelKeystone.got>2 },
     level : 100,
     team : {
@@ -6203,7 +6203,7 @@ areas.eventPheromosa = {
     encounter: true,
     difficulty: tier3difficulty,
     encounterEffect : function() {item.steelKeystone.got-=3},
-    unlockDescription : `Entrada: 3x <img src="img/items/steelKeystone.png"> Steel Keystone`,
+    unlockDescription : `Entry: 3x <img src="img/items/steelKeystone.png"> Steel Keystone`,
     unlockRequirement : function() { return item.steelKeystone.got>2 },
     level : 100,
     team : {
@@ -6240,7 +6240,7 @@ areas.eventPoipole = {
     encounter: true,
     difficulty: tier3difficulty,
     encounterEffect : function() {item.steelKeystone.got-=3},
-    unlockDescription : `Entrada: 3x <img src="img/items/steelKeystone.png"> Steel Keystone`,
+    unlockDescription : `Entry: 3x <img src="img/items/steelKeystone.png"> Steel Keystone`,
     unlockRequirement : function() { return item.steelKeystone.got>2 },
     level : 100,
     team : {
@@ -6277,7 +6277,7 @@ areas.eventBlacephalon = {
     encounter: true,
     difficulty: tier3difficulty,
     encounterEffect : function() {item.steelKeystone.got-=3},
-    unlockDescription : `Entrada: 3x <img src="img/items/steelKeystone.png"> Steel Keystone`,
+    unlockDescription : `Entry: 3x <img src="img/items/steelKeystone.png"> Steel Keystone`,
     unlockRequirement : function() { return item.steelKeystone.got>2 },
     level : 100,
     team : {
@@ -6316,7 +6316,7 @@ areas.eventBruteBonnet = {
     encounter: true,
     difficulty: tier4difficulty,
     encounterEffect : function() {item.steelKeystone.got-=4},
-    unlockDescription : `Entrada: 4x <img src="img/items/steelKeystone.png"> Steel Keystone`,
+    unlockDescription : `Entry: 4x <img src="img/items/steelKeystone.png"> Steel Keystone`,
     unlockRequirement : function() { return item.steelKeystone.got>3 },
     level : 100,
     team : {
@@ -6353,7 +6353,7 @@ areas.eventWalkingWake = {
     encounter: true,
     difficulty: tier4difficulty,
     encounterEffect : function() {item.steelKeystone.got-=4},
-    unlockDescription : `Entrada: 4x <img src="img/items/steelKeystone.png"> Steel Keystone`,
+    unlockDescription : `Entry: 4x <img src="img/items/steelKeystone.png"> Steel Keystone`,
     unlockRequirement : function() { return item.steelKeystone.got>3 },
     level : 100,
     team : {
@@ -6390,7 +6390,7 @@ areas.eventIronHands = {
     encounter: true,
     difficulty: tier4difficulty,
     encounterEffect : function() {item.steelKeystone.got-=4},
-    unlockDescription : `Entrada: 4x <img src="img/items/steelKeystone.png"> Steel Keystone`,
+    unlockDescription : `Entry: 4x <img src="img/items/steelKeystone.png"> Steel Keystone`,
     unlockRequirement : function() { return item.steelKeystone.got>3 },
     level : 100,
     team : {
@@ -6427,7 +6427,7 @@ areas.eventIronLeaves = {
     encounter: true,
     difficulty: tier4difficulty,
     encounterEffect : function() {item.steelKeystone.got-=4},
-    unlockDescription : `Entrada: 4x <img src="img/items/steelKeystone.png"> Steel Keystone`,
+    unlockDescription : `Entry: 4x <img src="img/items/steelKeystone.png"> Steel Keystone`,
     unlockRequirement : function() { return item.steelKeystone.got>3 },
     level : 100,
     team : {
@@ -6466,7 +6466,7 @@ areas.eventDialgaOrigin = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -6503,7 +6503,7 @@ areas.eventTornadusTherian = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -6540,7 +6540,7 @@ areas.eventNecrozmaDuskMane = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -6577,7 +6577,7 @@ areas.eventUrshifuSingle = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -6614,7 +6614,7 @@ areas.eventMegaLatias = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -6651,7 +6651,7 @@ areas.eventButterfreeGmax = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -6688,7 +6688,7 @@ areas.eventKinglerGmax = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -6725,7 +6725,7 @@ areas.eventRillaboomGmax = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -6762,7 +6762,7 @@ areas.eventDrednawGmax = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -6799,7 +6799,7 @@ areas.eventCentiskorchGmax = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -6836,7 +6836,7 @@ areas.eventDuraludonGmax = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -6875,7 +6875,7 @@ areas.eventShadowMewtwo = {
     encounter: true,
     difficulty: tier6difficulty,
     encounterEffect : function() {item.megaCluster.got-=6},
-    unlockDescription : `Entrada: 6x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 6x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>5 },
     level : 100,
     team : {
@@ -6912,7 +6912,7 @@ areas.eventShadowLugia = {
     encounter: true,
     difficulty: tier6difficulty,
     encounterEffect : function() {item.megaCluster.got-=6},
-    unlockDescription : `Entrada: 6x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 6x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>5 },
     level : 100,
     team : {
@@ -6985,7 +6985,7 @@ areas.aetherHeadquarters = {
     level : 90,
     icon: pkmn.golisopod,
     uncatchable: true,
-    unlockDescription : `Vença Elite Trainer Cynthia no VS para desbloquear`,
+    unlockDescription : `Defeat Elite Trainer Cynthia in VS to unlock`,
     unlockRequirement : function() { return areas.vsEliteTrainerCynthia.defeated },
     spawns: {
         common : [pkmn.golisopod,pkmn.drampa,pkmn.kommoo,pkmn.crabominable],
@@ -7005,7 +7005,7 @@ areas.wormholeSpace = {
     icon: pkmn.porygonZ,
     difficulty: 5,
     uncatchable: true,
-    unlockDescription : `Vença Master Trainer Geeta no VS para desbloquear`,
+    unlockDescription : `Defeat Master Trainer Geeta in VS to unlock`,
     unlockRequirement : function() { return areas.vsMasterTrainerGeeta.defeated },
     spawns: {
         common : [pkmn.goodra,pkmn.porygonZ,pkmn.dusknoir,pkmn.starmie],
@@ -7029,7 +7029,7 @@ areas.eventMegaChimecho = {
     encounter: true,
     difficulty: tier1difficulty,
     encounterEffect : function() {item.aetherKeycard.got-=1},
-    unlockDescription : `Entrada: 1x <img src="img/items/aetherKeycard.png"> Aether Keycard`,
+    unlockDescription : `Entry: 1x <img src="img/items/aetherKeycard.png"> Aether Keycard`,
     unlockRequirement : function() { return item.aetherKeycard.got>0 },
     level : 100,
     team : {
@@ -7066,7 +7066,7 @@ areas.eventMegaDrampa = {
     encounter: true,
     difficulty: tier1difficulty,
     encounterEffect : function() {item.aetherKeycard.got-=1},
-    unlockDescription : `Entrada: 1x <img src="img/items/aetherKeycard.png"> Aether Keycard`,
+    unlockDescription : `Entry: 1x <img src="img/items/aetherKeycard.png"> Aether Keycard`,
     unlockRequirement : function() { return item.aetherKeycard.got>0 },
     level : 100,
     team : {
@@ -7103,7 +7103,7 @@ areas.eventMegaFroslass = {
     encounter: true,
     difficulty: tier1difficulty,
     encounterEffect : function() {item.aetherKeycard.got-=1},
-    unlockDescription : `Entrada: 1x <img src="img/items/aetherKeycard.png"> Aether Keycard`,
+    unlockDescription : `Entry: 1x <img src="img/items/aetherKeycard.png"> Aether Keycard`,
     unlockRequirement : function() { return item.aetherKeycard.got>0 },
     level : 100,
     team : {
@@ -7140,7 +7140,7 @@ areas.eventMegaMalamar = {
     encounter: true,
     difficulty: tier1difficulty,
     encounterEffect : function() {item.aetherKeycard.got-=1},
-    unlockDescription : `Entrada: 1x <img src="img/items/aetherKeycard.png"> Aether Keycard`,
+    unlockDescription : `Entry: 1x <img src="img/items/aetherKeycard.png"> Aether Keycard`,
     unlockRequirement : function() { return item.aetherKeycard.got>0 },
     level : 100,
     team : {
@@ -7177,7 +7177,7 @@ areas.eventMegaSkarmory = {
     encounter: true,
     difficulty: tier1difficulty,
     encounterEffect : function() {item.aetherKeycard.got-=1},
-    unlockDescription : `Entrada: 1x <img src="img/items/aetherKeycard.png"> Aether Keycard`,
+    unlockDescription : `Entry: 1x <img src="img/items/aetherKeycard.png"> Aether Keycard`,
     unlockRequirement : function() { return item.aetherKeycard.got>0 },
     level : 100,
     team : {
@@ -7214,7 +7214,7 @@ areas.eventMegaTatsugiriDroopy = {
     encounter: true,
     difficulty: tier1difficulty,
     encounterEffect : function() {item.aetherKeycard.got-=1},
-    unlockDescription : `Entrada: 1x <img src="img/items/aetherKeycard.png"> Aether Keycard`,
+    unlockDescription : `Entry: 1x <img src="img/items/aetherKeycard.png"> Aether Keycard`,
     unlockRequirement : function() { return item.aetherKeycard.got>0 },
     level : 100,
     team : {
@@ -7253,7 +7253,7 @@ areas.eventMegaAggron = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.aetherKeycard.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/aetherKeycard.png"> Aether Keycard`,
+    unlockDescription : `Entry: 2x <img src="img/items/aetherKeycard.png"> Aether Keycard`,
     unlockRequirement : function() { return item.aetherKeycard.got>1 },
     level : 100,
     team : {
@@ -7295,7 +7295,7 @@ areas.eventMegaBanette = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.aetherKeycard.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/aetherKeycard.png"> Aether Keycard`,
+    unlockDescription : `Entry: 2x <img src="img/items/aetherKeycard.png"> Aether Keycard`,
     unlockRequirement : function() { return item.aetherKeycard.got>1 },
     level : 100,
     team : {
@@ -7337,7 +7337,7 @@ areas.eventMegaBlaziken = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.aetherKeycard.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/aetherKeycard.png"> Aether Keycard`,
+    unlockDescription : `Entry: 2x <img src="img/items/aetherKeycard.png"> Aether Keycard`,
     unlockRequirement : function() { return item.aetherKeycard.got>1 },
     level : 100,
     team : {
@@ -7379,7 +7379,7 @@ areas.eventMegaFalinks = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.aetherKeycard.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/aetherKeycard.png"> Aether Keycard`,
+    unlockDescription : `Entry: 2x <img src="img/items/aetherKeycard.png"> Aether Keycard`,
     unlockRequirement : function() { return item.aetherKeycard.got>1 },
     level : 100,
     team : {
@@ -7421,7 +7421,7 @@ areas.eventMegaGengar = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.aetherKeycard.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/aetherKeycard.png"> Aether Keycard`,
+    unlockDescription : `Entry: 2x <img src="img/items/aetherKeycard.png"> Aether Keycard`,
     unlockRequirement : function() { return item.aetherKeycard.got>1 },
     level : 100,
     team : {
@@ -7463,7 +7463,7 @@ areas.eventMegaHoundoom = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.aetherKeycard.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/aetherKeycard.png"> Aether Keycard`,
+    unlockDescription : `Entry: 2x <img src="img/items/aetherKeycard.png"> Aether Keycard`,
     unlockRequirement : function() { return item.aetherKeycard.got>1 },
     level : 100,
     team : {
@@ -7505,7 +7505,7 @@ areas.eventMegaManectric = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.aetherKeycard.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/aetherKeycard.png"> Aether Keycard`,
+    unlockDescription : `Entry: 2x <img src="img/items/aetherKeycard.png"> Aether Keycard`,
     unlockRequirement : function() { return item.aetherKeycard.got>1 },
     level : 100,
     team : {
@@ -7547,7 +7547,7 @@ areas.eventMegaPinsir = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.aetherKeycard.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/aetherKeycard.png"> Aether Keycard`,
+    unlockDescription : `Entry: 2x <img src="img/items/aetherKeycard.png"> Aether Keycard`,
     unlockRequirement : function() { return item.aetherKeycard.got>1 },
     level : 100,
     team : {
@@ -7589,7 +7589,7 @@ areas.eventMegaSharpedo = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.aetherKeycard.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/aetherKeycard.png"> Aether Keycard`,
+    unlockDescription : `Entry: 2x <img src="img/items/aetherKeycard.png"> Aether Keycard`,
     unlockRequirement : function() { return item.aetherKeycard.got>1 },
     level : 100,
     team : {
@@ -7633,7 +7633,7 @@ areas.eventMegaDragonite = {
     encounter: true,
     difficulty: tier3difficulty,
     encounterEffect : function() {item.wormholeResidue.got-=3},
-    unlockDescription : `Entrada: 3x <img src="img/items/wormholeResidue.png"> Wormhole Residue`,
+    unlockDescription : `Entry: 3x <img src="img/items/wormholeResidue.png"> Wormhole Residue`,
     unlockRequirement : function() { return item.wormholeResidue.got>2 },
     level : 100,
     team : {
@@ -7675,7 +7675,7 @@ areas.eventXurkitree = {
     encounter: true,
     difficulty: tier3difficulty,
     encounterEffect : function() {item.wormholeResidue.got-=3},
-    unlockDescription : `Entrada: 3x <img src="img/items/wormholeResidue.png"> Wormhole Residue`,
+    unlockDescription : `Entry: 3x <img src="img/items/wormholeResidue.png"> Wormhole Residue`,
     unlockRequirement : function() { return item.wormholeResidue.got>2 },
     level : 100,
     team : {
@@ -7712,7 +7712,7 @@ areas.eventNaganadel = {
     encounter: true,
     difficulty: tier3difficulty,
     encounterEffect : function() {item.wormholeResidue.got-=3},
-    unlockDescription : `Entrada: 3x <img src="img/items/wormholeResidue.png"> Wormhole Residue`,
+    unlockDescription : `Entry: 3x <img src="img/items/wormholeResidue.png"> Wormhole Residue`,
     unlockRequirement : function() { return item.wormholeResidue.got>2 },
     level : 100,
     team : {
@@ -7751,7 +7751,7 @@ areas.eventFlutterMane = {
     encounter: true,
     difficulty: tier4difficulty,
     encounterEffect : function() {item.wormholeResidue.got-=4},
-    unlockDescription : `Entrada: 4x <img src="img/items/wormholeResidue.png"> Wormhole Residue`,
+    unlockDescription : `Entry: 4x <img src="img/items/wormholeResidue.png"> Wormhole Residue`,
     unlockRequirement : function() { return item.wormholeResidue.got>3 },
     level : 100,
     team : {
@@ -7788,7 +7788,7 @@ areas.eventRagingBolt = {
     encounter: true,
     difficulty: tier4difficulty,
     encounterEffect : function() {item.wormholeResidue.got-=4},
-    unlockDescription : `Entrada: 4x <img src="img/items/wormholeResidue.png"> Wormhole Residue`,
+    unlockDescription : `Entry: 4x <img src="img/items/wormholeResidue.png"> Wormhole Residue`,
     unlockRequirement : function() { return item.wormholeResidue.got>3 },
     level : 100,
     team : {
@@ -7825,7 +7825,7 @@ areas.eventIronJugulis = {
     encounter: true,
     difficulty: tier4difficulty,
     encounterEffect : function() {item.wormholeResidue.got-=4},
-    unlockDescription : `Entrada: 4x <img src="img/items/wormholeResidue.png"> Wormhole Residue`,
+    unlockDescription : `Entry: 4x <img src="img/items/wormholeResidue.png"> Wormhole Residue`,
     unlockRequirement : function() { return item.wormholeResidue.got>3 },
     level : 100,
     team : {
@@ -7862,7 +7862,7 @@ areas.eventIronCrown = {
     encounter: true,
     difficulty: tier4difficulty,
     encounterEffect : function() {item.wormholeResidue.got-=4},
-    unlockDescription : `Entrada: 4x <img src="img/items/wormholeResidue.png"> Wormhole Residue`,
+    unlockDescription : `Entry: 4x <img src="img/items/wormholeResidue.png"> Wormhole Residue`,
     unlockRequirement : function() { return item.wormholeResidue.got>3 },
     level : 100,
     team : {
@@ -7901,7 +7901,7 @@ areas.eventKyuremWhite = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -7938,7 +7938,7 @@ areas.eventEnamorusTherian = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -7975,7 +7975,7 @@ areas.eventCalyrexIce = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -8012,7 +8012,7 @@ areas.eventHattereneGmax = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -8049,7 +8049,7 @@ areas.eventCoalossalGmax = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -8086,7 +8086,7 @@ areas.eventPikachuGmax = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -8123,7 +8123,7 @@ areas.eventLaprasGmax = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -8160,7 +8160,7 @@ areas.eventCinderaceGmax = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -8197,7 +8197,7 @@ areas.eventUrshifuSingleGmax = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -8234,7 +8234,7 @@ areas.eventUrshifuRapidGmax = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -8271,7 +8271,7 @@ areas.eventUltraNecrozma = {
     encounter: true,
     difficulty: tier6difficulty,
     encounterEffect : function() {item.megaCluster.got-=6},
-    unlockDescription : `Entrada: 6x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 6x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>5 },
     level : 100,
     team : {
@@ -8329,7 +8329,7 @@ areas.protonCity = {
     level : 90,
     icon: pkmn.porygonZ,
     uncatchable: true,
-    unlockDescription : `Vença Elite Trainer Cynthia no VS para desbloquear`,
+    unlockDescription : `Defeat Elite Trainer Cynthia in VS to unlock`,
     unlockRequirement : function() { return areas.vsEliteTrainerCynthia.defeated },
     spawns: {
         common : [pkmn.porygonZ,pkmn.klinklang,pkmn.magnezone,pkmn.garchomp],
@@ -8369,7 +8369,7 @@ areas.fusionPlant = {
     icon: pkmn.aggron,
     difficulty: 5,
     uncatchable: true,
-    unlockDescription : `Vença Master Trainer Geeta no VS para desbloquear`,
+    unlockDescription : `Defeat Master Trainer Geeta in VS to unlock`,
     unlockRequirement : function() { return areas.vsMasterTrainerGeeta.defeated },
     spawns: {
         common : [pkmn.aggron,pkmn.megaManectric,pkmn.lucario,pkmn.bellibolt],
@@ -8393,7 +8393,7 @@ areas.eventMegaClefable = {
     encounter: true,
     difficulty: tier1difficulty,
     encounterEffect : function() {item.futureDisk.got-=1},
-    unlockDescription : `Entrada: 1x <img src="img/items/futureDisk.png"> Future Disk`,
+    unlockDescription : `Entry: 1x <img src="img/items/futureDisk.png"> Future Disk`,
     unlockRequirement : function() { return item.futureDisk.got>0 },
     level : 100,
     team : {
@@ -8430,7 +8430,7 @@ areas.eventMegaEelektross = {
     encounter: true,
     difficulty: tier1difficulty,
     encounterEffect : function() {item.futureDisk.got-=1},
-    unlockDescription : `Entrada: 1x <img src="img/items/futureDisk.png"> Future Disk`,
+    unlockDescription : `Entry: 1x <img src="img/items/futureDisk.png"> Future Disk`,
     unlockRequirement : function() { return item.futureDisk.got>0 },
     level : 100,
     team : {
@@ -8467,7 +8467,7 @@ areas.eventMegaGlimmora = {
     encounter: true,
     difficulty: tier1difficulty,
     encounterEffect : function() {item.futureDisk.got-=1},
-    unlockDescription : `Entrada: 1x <img src="img/items/futureDisk.png"> Future Disk`,
+    unlockDescription : `Entry: 1x <img src="img/items/futureDisk.png"> Future Disk`,
     unlockRequirement : function() { return item.futureDisk.got>0 },
     level : 100,
     team : {
@@ -8504,7 +8504,7 @@ areas.eventMegaMeganium = {
     encounter: true,
     difficulty: tier1difficulty,
     encounterEffect : function() {item.futureDisk.got-=1},
-    unlockDescription : `Entrada: 1x <img src="img/items/futureDisk.png"> Future Disk`,
+    unlockDescription : `Entry: 1x <img src="img/items/futureDisk.png"> Future Disk`,
     unlockRequirement : function() { return item.futureDisk.got>0 },
     level : 100,
     team : {
@@ -8541,7 +8541,7 @@ areas.eventMegaStaraptor = {
     encounter: true,
     difficulty: tier1difficulty,
     encounterEffect : function() {item.futureDisk.got-=1},
-    unlockDescription : `Entrada: 1x <img src="img/items/futureDisk.png"> Future Disk`,
+    unlockDescription : `Entry: 1x <img src="img/items/futureDisk.png"> Future Disk`,
     unlockRequirement : function() { return item.futureDisk.got>0 },
     level : 100,
     team : {
@@ -8578,7 +8578,7 @@ areas.eventMegaTatsugiriStretchy = {
     encounter: true,
     difficulty: tier1difficulty,
     encounterEffect : function() {item.futureDisk.got-=1},
-    unlockDescription : `Entrada: 1x <img src="img/items/futureDisk.png"> Future Disk`,
+    unlockDescription : `Entry: 1x <img src="img/items/futureDisk.png"> Future Disk`,
     unlockRequirement : function() { return item.futureDisk.got>0 },
     level : 100,
     team : {
@@ -8617,7 +8617,7 @@ areas.eventMegaAlakazam = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.futureDisk.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/futureDisk.png"> Future Disk`,
+    unlockDescription : `Entry: 2x <img src="img/items/futureDisk.png"> Future Disk`,
     unlockRequirement : function() { return item.futureDisk.got>1 },
     level : 100,
     team : {
@@ -8659,7 +8659,7 @@ areas.eventMegaBarbaracle = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.futureDisk.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/futureDisk.png"> Future Disk`,
+    unlockDescription : `Entry: 2x <img src="img/items/futureDisk.png"> Future Disk`,
     unlockRequirement : function() { return item.futureDisk.got>1 },
     level : 100,
     team : {
@@ -8701,7 +8701,7 @@ areas.eventMegaCamerupt = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.futureDisk.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/futureDisk.png"> Future Disk`,
+    unlockDescription : `Entry: 2x <img src="img/items/futureDisk.png"> Future Disk`,
     unlockRequirement : function() { return item.futureDisk.got>1 },
     level : 100,
     team : {
@@ -8743,7 +8743,7 @@ areas.eventMegaFeraligatr = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.futureDisk.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/futureDisk.png"> Future Disk`,
+    unlockDescription : `Entry: 2x <img src="img/items/futureDisk.png"> Future Disk`,
     unlockRequirement : function() { return item.futureDisk.got>1 },
     level : 100,
     team : {
@@ -8785,7 +8785,7 @@ areas.eventMegaGlalie = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.futureDisk.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/futureDisk.png"> Future Disk`,
+    unlockDescription : `Entry: 2x <img src="img/items/futureDisk.png"> Future Disk`,
     unlockRequirement : function() { return item.futureDisk.got>1 },
     level : 100,
     team : {
@@ -8827,7 +8827,7 @@ areas.eventMegaKangaskhan = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.futureDisk.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/futureDisk.png"> Future Disk`,
+    unlockDescription : `Entry: 2x <img src="img/items/futureDisk.png"> Future Disk`,
     unlockRequirement : function() { return item.futureDisk.got>1 },
     level : 100,
     team : {
@@ -8869,7 +8869,7 @@ areas.eventMegaMawile = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.futureDisk.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/futureDisk.png"> Future Disk`,
+    unlockDescription : `Entry: 2x <img src="img/items/futureDisk.png"> Future Disk`,
     unlockRequirement : function() { return item.futureDisk.got>1 },
     level : 100,
     team : {
@@ -8911,7 +8911,7 @@ areas.eventMegaPyroar = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.futureDisk.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/futureDisk.png"> Future Disk`,
+    unlockDescription : `Entry: 2x <img src="img/items/futureDisk.png"> Future Disk`,
     unlockRequirement : function() { return item.futureDisk.got>1 },
     level : 100,
     team : {
@@ -8953,7 +8953,7 @@ areas.eventMegaSlowbro = {
     encounter: true,
     difficulty: tier2difficulty,
     encounterEffect : function() {item.futureDisk.got-=2},
-    unlockDescription : `Entrada: 2x <img src="img/items/futureDisk.png"> Future Disk`,
+    unlockDescription : `Entry: 2x <img src="img/items/futureDisk.png"> Future Disk`,
     unlockRequirement : function() { return item.futureDisk.got>1 },
     level : 100,
     team : {
@@ -8997,7 +8997,7 @@ areas.eventMegaBaxcalibur = {
     encounter: true,
     difficulty: tier3difficulty,
     encounterEffect : function() {item.futureContraption.got-=3},
-    unlockDescription : `Entrada: 3x <img src="img/items/futureContraption.png"> Future Contraption`,
+    unlockDescription : `Entry: 3x <img src="img/items/futureContraption.png"> Future Contraption`,
     unlockRequirement : function() { return item.futureContraption.got>2 },
     level : 100,
     team : {
@@ -9039,7 +9039,7 @@ areas.eventCelesteela = {
     encounter: true,
     difficulty: tier3difficulty,
     encounterEffect : function() {item.futureContraption.got-=3},
-    unlockDescription : `Entrada: 3x <img src="img/items/futureContraption.png"> Future Contraption`,
+    unlockDescription : `Entry: 3x <img src="img/items/futureContraption.png"> Future Contraption`,
     unlockRequirement : function() { return item.futureContraption.got>2 },
     level : 100,
     team : {
@@ -9076,7 +9076,7 @@ areas.eventStakataka = {
     encounter: true,
     difficulty: tier3difficulty,
     encounterEffect : function() {item.futureContraption.got-=3},
-    unlockDescription : `Entrada: 3x <img src="img/items/futureContraption.png"> Future Contraption`,
+    unlockDescription : `Entry: 3x <img src="img/items/futureContraption.png"> Future Contraption`,
     unlockRequirement : function() { return item.futureContraption.got>2 },
     level : 100,
     team : {
@@ -9115,7 +9115,7 @@ areas.eventSlitherWing = {
     encounter: true,
     difficulty: tier4difficulty,
     encounterEffect : function() {item.futureContraption.got-=4},
-    unlockDescription : `Entrada: 4x <img src="img/items/futureContraption.png"> Future Contraption`,
+    unlockDescription : `Entry: 4x <img src="img/items/futureContraption.png"> Future Contraption`,
     unlockRequirement : function() { return item.futureContraption.got>3 },
     level : 100,
     team : {
@@ -9152,7 +9152,7 @@ areas.eventGougingFire = {
     encounter: true,
     difficulty: tier4difficulty,
     encounterEffect : function() {item.futureContraption.got-=4},
-    unlockDescription : `Entrada: 4x <img src="img/items/futureContraption.png"> Future Contraption`,
+    unlockDescription : `Entry: 4x <img src="img/items/futureContraption.png"> Future Contraption`,
     unlockRequirement : function() { return item.futureContraption.got>3 },
     level : 100,
     team : {
@@ -9189,7 +9189,7 @@ areas.eventIronMoth = {
     encounter: true,
     difficulty: tier4difficulty,
     encounterEffect : function() {item.futureContraption.got-=4},
-    unlockDescription : `Entrada: 4x <img src="img/items/futureContraption.png"> Future Contraption`,
+    unlockDescription : `Entry: 4x <img src="img/items/futureContraption.png"> Future Contraption`,
     unlockRequirement : function() { return item.futureContraption.got>3 },
     level : 100,
     team : {
@@ -9226,7 +9226,7 @@ areas.eventIronBoulder = {
     encounter: true,
     difficulty: tier4difficulty,
     encounterEffect : function() {item.futureContraption.got-=4},
-    unlockDescription : `Entrada: 4x <img src="img/items/futureContraption.png"> Future Contraption`,
+    unlockDescription : `Entry: 4x <img src="img/items/futureContraption.png"> Future Contraption`,
     unlockRequirement : function() { return item.futureContraption.got>3 },
     level : 100,
     team : {
@@ -9265,7 +9265,7 @@ areas.eventKyuremBlack = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -9302,7 +9302,7 @@ areas.eventZygarde50 = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -9339,7 +9339,7 @@ areas.eventZacianCrowned = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -9376,7 +9376,7 @@ areas.eventCalyrexShadow = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -9413,7 +9413,7 @@ areas.eventVenusaurGmax = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -9450,7 +9450,7 @@ areas.eventMeowthGmax = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -9487,7 +9487,7 @@ areas.eventEeveeGmax = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -9524,7 +9524,7 @@ areas.eventInteleonGmax = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -9561,7 +9561,7 @@ areas.eventAppletunGmax = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -9598,7 +9598,7 @@ areas.eventGrimmsnarlGmax = {
     encounter: true,
     difficulty: tier5difficulty,
     encounterEffect : function() {item.megaCluster.got-=5},
-    unlockDescription : `Entrada: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 5x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>4 },
     level : 100,
     team : {
@@ -9637,7 +9637,7 @@ areas.eventMegaRayquaza = {
     encounter: true,
     difficulty: tier6difficulty,
     encounterEffect : function() {item.megaCluster.got-=6},
-    unlockDescription : `Entrada: 6x <img src="img/items/megaCluster.png"> Mega Cluster`,
+    unlockDescription : `Entry: 6x <img src="img/items/megaCluster.png"> Mega Cluster`,
     unlockRequirement : function() { return item.megaCluster.got>5 },
     level : 100,
     team : {
@@ -11846,17 +11846,17 @@ for (const i in areas){
     if (areas[i].trainer) areas[i].defeated = false
 
     if (areas[i].type == "wild" && areas[i].level == wildAreaLevel2) {
-        areas[i].unlockDescription = `Vença Milo no VS para desbloquear`
+        areas[i].unlockDescription = `Defeat Milo in VS s to unlock`
         areas[i].unlockRequirement = function() { return areas.vsBugCatcherMilo.defeated }
     }
 
     if (areas[i].type == "wild" && areas[i].level == wildAreaLevel3) {
-        areas[i].unlockDescription = `Vença Aaron no VS para desbloquear`
+        areas[i].unlockDescription = `Defeat Aaron in VS to unlock`
         areas[i].unlockRequirement = function() { return areas.vsSchoolKidAaron.defeated }
     }
 
     if (areas[i].type == "wild" && areas[i].level == wildAreaLevel4) {
-        areas[i].unlockDescription = `Vença Toshiro no VS para desbloquear`
+        areas[i].unlockDescription = `Defeat Toshiro in VS to unlock`
         areas[i].unlockRequirement = function() { return areas.vsVeteranToshiro.defeated }
     }
 

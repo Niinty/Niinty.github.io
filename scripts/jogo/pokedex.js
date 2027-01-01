@@ -192,55 +192,55 @@ function updatePokedex(){
         document.getElementById("pokedex-filters-title").style.display = "flex"
         document.getElementById("pokedex-filters-cancel").style.display = "flex"
         document.getElementById("pokedex-filters-remove").style.display = "flex"
-        document.getElementById("pokedex-filters-title").innerHTML = `Escolha um Pokémon para o time`
+        document.getElementById("pokedex-filters-title").innerHTML = `Select a Pokemon to add to the team`
     }
 
     if (tmToTeach != undefined) {
         document.getElementById("pokedex-filters-title").style.display = "flex"
         document.getElementById("pokedex-filters-cancel").style.display = "flex"
-        document.getElementById("pokedex-filters-title").innerHTML = `Escolha um Pokémon para aprender ${format(tmToTeach)}`
+        document.getElementById("pokedex-filters-title").innerHTML = `Select a Pokemon to teach ${format(tmToTeach)}`
     }
 
     if (memoryToTeach != undefined) {
         document.getElementById("pokedex-filters-title").style.display = "flex"
         document.getElementById("pokedex-filters-cancel").style.display = "flex"
-        document.getElementById("pokedex-filters-title").innerHTML = `Escolha um Pokémon para aprender ${format(memoryToTeach)}`
+        document.getElementById("pokedex-filters-title").innerHTML = `Select a Pokemon to teach ${format(memoryToTeach)}`
     }
 
     if (evoItemToUse != undefined) {
         document.getElementById("pokedex-filters-title").style.display = "flex"
         document.getElementById("pokedex-filters-cancel").style.display = "flex"
-        document.getElementById("pokedex-filters-title").innerHTML = `Escolha um Pokémon para usar ${format(evoItemToUse)}`
+        document.getElementById("pokedex-filters-title").innerHTML = `Select a Pokemon to use the ${format(evoItemToUse)}`
     }
 
     if (vitaminToUse != undefined) {
         document.getElementById("pokedex-filters-title").style.display = "flex"
         document.getElementById("pokedex-filters-cancel").style.display = "flex"
-        document.getElementById("pokedex-filters-title").innerHTML = `Escolha um Pokémon para usar ${format(vitaminToUse)}`
+        document.getElementById("pokedex-filters-title").innerHTML = `Select a Pokemon to use the ${format(vitaminToUse)}`
     }
 
     if (itemToUse != undefined) {
         document.getElementById("pokedex-filters-title").style.display = "flex"
         document.getElementById("pokedex-filters-cancel").style.display = "flex"
-        document.getElementById("pokedex-filters-title").innerHTML = `Escolha um Pokémon para usar ${format(itemToUse)}`
+        document.getElementById("pokedex-filters-title").innerHTML = `Select a Pokemon to use the ${format(itemToUse)}`
     }
 
     if (dexHostSelect == true) {
         document.getElementById("pokedex-filters-title").style.display = "flex"
         document.getElementById("pokedex-filters-cancel").style.display = "flex"
-        document.getElementById("pokedex-filters-title").innerHTML = `Escolha o Pokémon hospedeiro`
+        document.getElementById("pokedex-filters-title").innerHTML = `Choose the host Pokémon`
     }
 
     if (dexTrainSelect == true) {
         document.getElementById("pokedex-filters-title").style.display = "flex"
         document.getElementById("pokedex-filters-cancel").style.display = "flex"
-        document.getElementById("pokedex-filters-title").innerHTML = `Escolha um Pokémon para treinar`
+        document.getElementById("pokedex-filters-title").innerHTML = `Select a Pokemon to train`
     }
 
     if (dexSampleSelect == true) {
         document.getElementById("pokedex-filters-title").style.display = "flex"
         document.getElementById("pokedex-filters-cancel").style.display = "flex"
-        document.getElementById("pokedex-filters-title").innerHTML = `Escolha o Pokémon amostra`
+        document.getElementById("pokedex-filters-title").innerHTML = `Choose the sample Pokémon`
     }
 
     let totalPokemon = 0
@@ -534,7 +534,7 @@ if (document.getElementById("pokedex-search").value!="") {
                 item[evoItemToUse].got--
                 document.getElementById("tooltipTop").style.display = "none"
                 document.getElementById("tooltipMid").style.display = "none"
-                document.getElementById("tooltipBottom").innerHTML = `${format(pkmn[ pkmn[i].evolve()[evo].pkmn.id ].id)} foi desbloqueado!`
+                document.getElementById("tooltipBottom").innerHTML = `${format(pkmn[ pkmn[i].evolve()[evo].pkmn.id ].id)} has been unlocked!`
                 openTooltip()
                 updateItemBag()
 
@@ -628,7 +628,7 @@ if (document.getElementById("pokedex-search").value!="") {
 
 
                 document.getElementById("tooltipBottom").style.display = "none"
-                document.getElementById("tooltipTitle").innerHTML = `Escolha um golpe para relembrar`
+                document.getElementById("tooltipTitle").innerHTML = `Select move to remember`
                 document.getElementById("tooltipTop").style.display = "none"
                 document.getElementById("tooltipMid").innerHTML = `
                 <div id="remember-movelist"></div>
@@ -668,7 +668,7 @@ if (document.getElementById("pokedex-search").value!="") {
                 }
 
                 if (noMoves) document.getElementById("tooltipMid").innerHTML = `
-                Nenhum golpe para relembrar
+                No new moves to remember
                 `
 
 
@@ -883,8 +883,8 @@ if (document.getElementById("pokedex-search").value!="") {
     }
 
 
-    document.getElementById(`pokedex-total`).innerHTML = `Obtidos: ${gotPokemon}/${totalPokemon}`
-    if (gotPokemon == totalPokemon) {document.getElementById(`pokedex-total`).style.background = "rgba(187, 146, 85, 1)";     document.getElementById(`pokedex-total`).innerHTML = `Obtidos: ${gotPokemon}/${totalPokemon} <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48"><defs><mask id="SVGIz3eBe9X"><g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"><path d="M8 44h8m-4 0V4"/><path fill="#555555" d="M40 6H12v16h28l-4-8z"/></g></mask></defs><path fill="currentColor" d="M0 0h48v48H0z" mask="url(#SVGIz3eBe9X)"/></svg>`
+    document.getElementById(`pokedex-total`).innerHTML = `Caught: ${gotPokemon}/${totalPokemon}`
+    if (gotPokemon == totalPokemon) {document.getElementById(`pokedex-total`).style.background = "rgba(187, 146, 85, 1)";     document.getElementById(`pokedex-total`).innerHTML = `Caught: ${gotPokemon}/${totalPokemon} <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48"><defs><mask id="SVGIz3eBe9X"><g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"><path d="M8 44h8m-4 0V4"/><path fill="#555555" d="M40 6H12v16h28l-4-8z"/></g></mask></defs><path fill="currentColor" d="M0 0h48v48H0z" mask="url(#SVGIz3eBe9X)"/></svg>`
 }
     else document.getElementById(`pokedex-total`).style.background = "rgba(91, 114, 163, 1)"
 
@@ -975,7 +975,7 @@ function updateEditorTags(){
     if (pkmn[currentEditedPkmn].tagList?.length > 0) {
         document.getElementById(`tag-system-editor-tags`).innerHTML = `` // Has tags, show nothing
     } else {
-        document.getElementById(`tag-system-editor-tags`).innerHTML = `Toque para adicionar tags` // No tags, show prompt
+        document.getElementById(`tag-system-editor-tags`).innerHTML = `Click here to add tags` // No tags, show prompt
         return
     }
 
@@ -1052,7 +1052,7 @@ function tagMenu(){
 
 function tagMenuRemove(id){
     document.getElementById("tooltipBottom").style.display = "none"
-    document.getElementById("tooltipMid").innerHTML = `<div id="remove-tag-menu" style="display:flex; flex-direction:column">Apagar esta tag? Ela será removida de todos os Pokémon</div>`
+    document.getElementById("tooltipMid").innerHTML = `<div id="remove-tag-menu" style="display:flex; flex-direction:column">Are you sure you want to delete this tag? It will be removed from all Pokemon</div>`
     const div = document.createElement(`div`)
     div.className = `tag-system-tag`
     div.style.color = saved.tagSystemTags[id].color
@@ -1177,7 +1177,7 @@ function tagMenuCreate(){
             }
 
             if (!tagSystemSelectedIcon) {
-                alert('Escolha um ícone');
+                alert('Please select an icon');
                 return;
             }
 
@@ -1202,7 +1202,7 @@ function tagMenuCreate(){
             const tagsList = document.getElementById('tag-system-tagsList');
 
             if (saved.tagSystemTags.length === 0) {
-                tagsList.innerHTML = '<div class="tag-system-empty-state">Nenhuma tag ainda. Crie a primeira acima!</div>';
+                tagsList.innerHTML = '<div class="tag-system-empty-state">No tags created yet. Create your first tag above!</div>';
                 return;
             }
 

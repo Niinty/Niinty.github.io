@@ -7,7 +7,7 @@ const mysteryGift = {
         giveRibbon(pkmn[id],"souvenir")
       },
     duration: new Date(2026, 3 - 1, 20),
-    info: `Toque e segure o presente abaixo para ganhar um Kecleon!<br>Ele vem shiny e com a Souvenir Ribbon`,
+    info: `Long Press/Right click the present below to receive a gift Kecleon!<br>It will be shiny and carrying a Souvenir Ribbon`,
     icon: pkmn.kecleon.id
 }
 
@@ -121,13 +121,13 @@ function wonderTrade() {
         const tempo = formatarTempoRestante();
         document.getElementById("wonder-menu").style.display = "flex";
         document.getElementById("wonder-text").innerHTML =
-            `O Wonder Trade está em manutenção! <br> Disponível em: <strong>${tempo}</strong>`;
+            `Wonder Trade is under maintenance! <br> Available in: <strong>${tempo}</strong>`;
         document.getElementById("wonder-pkmn").src = "img/icons/locked.png";
 
         let intervalo = setInterval(() => {
             if (document.getElementById("wonder-menu").style.display === "flex") {
                 document.getElementById("wonder-text").innerHTML =
-                    `O Wonder Trade está em manutenção! <br> Disponível em: <strong>${formatarTempoRestante()}</strong>`;
+                    `Wonder Trade is under maintenance! <br> Available in: <strong>${formatarTempoRestante()}</strong>`;
             } else {
                 clearInterval(intervalo);
             }
@@ -144,7 +144,7 @@ function wonderTrade() {
     }
 
     if (playerPool.length === 0) {
-        alert("Você não tem Pokémon disponíveis para troca!");
+        alert("You have no Pokémon available to trade!");
         return;
     }
 
@@ -207,7 +207,7 @@ function wonderTrade() {
 
     const tempoAteReset = formatarTempoAteReset();
     const resetLabel = `<div style="font-size:0.85rem; opacity:0.7; margin-bottom:0.5rem">
-    Ofertas mudam em: <strong id="wonder-trade-countdown">${tempoAteReset}</strong>
+    Offers change in: <strong id="wonder-trade-countdown">${tempoAteReset}</strong>
 </div>`;
 
     document.getElementById("tooltipTop").style.display = "none";
@@ -236,7 +236,7 @@ function wonderTrade() {
         if (!el) { clearInterval(wonderCountdownInterval); return; }
         const t = formatarTempoAteReset();
         if (t) el.textContent = t;
-        else { el.textContent = 'em breve'; clearInterval(wonderCountdownInterval); }
+        else { el.textContent = 'soon'; clearInterval(wonderCountdownInterval); }
     }, 1000);
 
     document.getElementById("tooltipBottom").innerHTML = `
@@ -310,7 +310,7 @@ function resetStoredDailyCatchIfExpired(){
 function isMythicTradePokemon(poke) {
     // Agora a função valida diretamente a variável global
     if (typeof MYTHIC_TRADES === 'undefined') {
-        console.warn("Lista de Míticos não carregada, bloqueando míticos por segurança.");
+        console.warn("Mythic list not loaded, blocking mythics for safety.");
         return true; 
     }
     return MYTHIC_TRADES.some(trade => trade.pkmnId === poke);
@@ -437,12 +437,12 @@ function chooseDailyCatchPokemon(){
 
 function claimDailyCatch(){
     if (!isDailyCatchUnlocked()){
-        document.getElementById(`tooltipMid`).innerHTML = `Complete o tutorial primeiro para desbloquear o Daily Catch.`
+        document.getElementById(`tooltipMid`).innerHTML = `Complete the tutorial first to unlock the Daily Catch.`
         openTooltip()
         return
     }
     if (!isDailyCatchAvailable()){
-        document.getElementById(`tooltipMid`).innerHTML = `Daily Catch está em cooldown. Aguarde ${getDailyCatchRemainingText()}`
+        document.getElementById(`tooltipMid`).innerHTML = `Daily Catch is on cooldown. Wait ${getDailyCatchRemainingText()}`
         openTooltip()
         return
     }
@@ -459,12 +459,12 @@ function claimDailyCatch(){
 
     // TRAVA DE SEGURANÇA IMEDIATA
     if (isMythicTradePokemon(saved.dailyCatchPokemon)) {
-        console.warn("Mítico detectado no Daily Catch, forçando reset.");
+        console.warn("Mythic detected in Daily Catch, forcing reset.");
         saved.dailyCatchPokemon = undefined;
         saved.dailyCatchPokemonHalfDay = undefined;
         saved.dailyCatchAttempts = 0;
         saveGame();
-        document.getElementById(`daily-catch-message`).textContent = "Erro ao carregar Pokémon. Tente novamente.";
+        document.getElementById(`daily-catch-message`).textContent = "Error loading Pokémon. Try again.";
         return;
     }
 
@@ -494,7 +494,7 @@ function updateDailyCatchMenu(){
         const rank = getDailyCatchRank(dailyCatchPokemon)
         document.getElementById(`daily-catch-pkmn`).src = `img/pkmn/sprite/${dailyCatchPokemon}.png`
         document.getElementById(`daily-catch-pkmn-name`).textContent = format(dailyCatchPokemon)
-        document.getElementById(`daily-catch-pkmn-rank`).textContent = `Raridade: ${({common:"Comum",uncommon:"Incomum",rare:"Rara",epic:"Épica",legendary:"Lendária"})[rank] || rank}`
+        document.getElementById(`daily-catch-pkmn-rank`).textContent = `Rank: ${rank.charAt(0).toUpperCase() + rank.slice(1)}`
     } else {
         document.getElementById(`daily-catch-pkmn`).src = `img/icons/locked.png`
         document.getElementById(`daily-catch-pkmn-name`).textContent = ``
@@ -507,8 +507,8 @@ function updateDailyCatchMenu(){
     const alreadyCaught = dailyCatchPokemon && pkmn[dailyCatchPokemon]?.caught > 0
     const defaultMessage = available
         ? alreadyCaught
-            ? `Você já tem ${format(dailyCatchPokemon)}! Usar pokébolas vai melhorar algum de seus IVs. ${triesLeft} tentativa${triesLeft == 1 ? `` : `s`} restante${triesLeft == 1 ? `` : `s`}.`
-            : `Escolha uma Poké Bola. ${triesLeft} tentativa${triesLeft == 1 ? `` : `s`} restante${triesLeft == 1 ? `` : `s`}.`
+            ? `You already have ${format(dailyCatchPokemon)}! Using Poké Balls will improve one of its IVs. ${triesLeft} tentativa${triesLeft == 1 ? `` : `s`} restante${triesLeft == 1 ? `` : `s`}.`
+            : `Choose a Poké Ball. ${triesLeft} tentativa${triesLeft == 1 ? `` : `s`} restante${triesLeft == 1 ? `` : `s`}.`
         : `Cooldown do Daily Catch: ${getDailyCatchRemainingText()}`
     
     
@@ -528,7 +528,7 @@ function updateDailyCatchMenu(){
 
 function attemptDailyCatch(ballId){
     if (!isDailyCatchUnlocked()){
-        document.getElementById(`daily-catch-message`).textContent = `Complete o tutorial primeiro para desbloquear o Daily Catch.`
+        document.getElementById(`daily-catch-message`).textContent = `Complete the tutorial first to unlock the Daily Catch.`
         return
     }
     if (!isDailyCatchAvailable()){
@@ -550,7 +550,7 @@ function attemptDailyCatch(ballId){
     }
     const ballItem = item[ballId]
     if (!ballItem || ballItem.got <= 0){
-        document.getElementById(`daily-catch-message`).textContent = `Você precisa de pelo menos uma ${format(ballId)}.`
+        document.getElementById(`daily-catch-message`).textContent = `You need at least one ${format(ballId)}.`
         return
     }
     ballItem.got--
@@ -562,9 +562,9 @@ function attemptDailyCatch(ballId){
     if (pkmn[dailyCatchPokemon].caught > 0){
         const improvedStat = improveOwnedDailyCatchIv(dailyCatchPokemon)
         if (improvedStat){
-            document.getElementById(`daily-catch-message`).textContent = `Você já tem ${format(dailyCatchPokemon)}. O IV de ${formatIvStat(improvedStat)} aumentou em 1!`
+            document.getElementById(`daily-catch-message`).textContent = `You already have ${format(dailyCatchPokemon)}. The IV of ${formatIvStat(improvedStat)} went up by 1!`
         } else {
-            document.getElementById(`daily-catch-message`).textContent = `Você já tem ${format(dailyCatchPokemon)} e seus IVs já estão no máximo.`
+            document.getElementById(`daily-catch-message`).textContent = `You already have ${format(dailyCatchPokemon)} and its IVs are already maxed.`
         }
         if (dailyCatchAttempts >= DAILY_CATCH_MAX_ATTEMPTS){
             saved.dailyCatchLastUsedHalfDay = currentHalfDay
@@ -587,7 +587,7 @@ function attemptDailyCatch(ballId){
         givePkmn(pkmn[caughtPokemon], 1)
         saved.dailyCatchLastUsedHalfDay = currentHalfDay
         saved.dailyCatchAttempts = 0
-        dailyCatchStatusMessage = `Parabéns pela captura! Você pegou ${format(caughtPokemon)} com ${format(ballId)}!`
+        dailyCatchStatusMessage = `Congratulations! You caught ${format(caughtPokemon)} with ${format(ballId)}!`
         updateItemBag()
         updateDailyCatchMenu()
         return
@@ -596,9 +596,9 @@ function attemptDailyCatch(ballId){
     if (dailyCatchAttempts >= DAILY_CATCH_MAX_ATTEMPTS){
         saved.dailyCatchLastUsedHalfDay = currentHalfDay
         saved.dailyCatchAttempts = 0
-        dailyCatchStatusMessage = `Não foi dessa vez! Você usou todas as tentativas. Volte em ${getDailyCatchRemainingText()}.`
+        dailyCatchStatusMessage = `Not this time! You used every attempt. Come back in ${getDailyCatchRemainingText()}.`
     } else {
-        dailyCatchStatusMessage = `Não foi dessa vez! ${DAILY_CATCH_MAX_ATTEMPTS - dailyCatchAttempts} tentativa${dailyCatchAttempts == 1 ? `` : `s`} restante${dailyCatchAttempts == 1 ? `` : `s`}.`
+        dailyCatchStatusMessage = `Not this time! ${DAILY_CATCH_MAX_ATTEMPTS - dailyCatchAttempts} tentativa${dailyCatchAttempts == 1 ? `` : `s`} restante${dailyCatchAttempts == 1 ? `` : `s`}.`
     }
     updateItemBag()
     updateDailyCatchMenu()
@@ -612,7 +612,7 @@ function claimMysteryGift(){
         document.getElementById("tooltipTop").style.display = `none`
         document.getElementById("tooltipTitle").style.display = `none`
         document.getElementById("tooltipBottom").style.display = `none`
-        document.getElementById("tooltipMid").innerHTML = `Vença Gym Leader Brock em Ginásios para desbloquear`
+        document.getElementById("tooltipMid").innerHTML = `Defeat Gym Leader Brock in Gyms to unlock`
         openTooltip()
         return
         }
@@ -620,7 +620,7 @@ function claimMysteryGift(){
     openMenu()
     document.getElementById("tooltipTop").innerHTML = `<img src="img/pkmn/shiny/${mysteryGift.icon}.png">`
     document.getElementById("tooltipTitle").innerHTML = `Mystery Gift`
-    document.getElementById("tooltipMid").innerHTML = `${mysteryGift.info}<br>Disponível até ${mysteryGift.duration.toLocaleString("pt-BR", {month: "long",day: "numeric"})}`
+    document.getElementById("tooltipMid").innerHTML = `${mysteryGift.info}<br>You have until ${mysteryGift.duration.toLocaleString("en-US", {month: "long",day: "numeric"})} to claim`
     document.getElementById("tooltipBottom").innerHTML = `<span data-pkmn-editor=${mysteryGift.icon} id="mystery-claim-button"><img src="img/items/gift.png" style="scale:4; image-rendering:pixelated; padding: 3rem 0; cursor:help"
     style="cursor:pointer; font-size:2rem" id="prevent-tooltip-exit"></span>`
     openTooltip()
@@ -770,8 +770,8 @@ function seasonalSwitch(){
 
 
     //document.getElementById("tooltipTop").innerHTML = `<img src="img/pkmn/shiny/${mysteryGift.icon}.png">`
-    document.getElementById("tooltipTitle").innerHTML = `Escolha um evento`
-    document.getElementById("tooltipMid").innerHTML = `Escolha o evento sazonal para iniciar. Ele dura 10 dias e é substituído pelo evento em andamento, se houver. A loja sazonal desse evento não abre`
+    document.getElementById("tooltipTitle").innerHTML = `Select an event`
+    document.getElementById("tooltipMid").innerHTML = `Choose the seasonal event to start. It lasts 10 days and replaces any event already running. That event's seasonal shop does not open`
     document.getElementById("tooltipBottom").innerHTML = `<div id="seasonal-pick-listing"></div>`
     openTooltip()
 
@@ -1024,7 +1024,7 @@ function updateMegaDimension(tier){
 
     <div class="rotation-timer" style="background:transparent; color:white; border-color:white">
     <strong><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M6.94 2c.416 0 .753.324.753.724v1.46c.668-.012 1.417-.012 2.26-.012h4.015c.842 0 1.591 0 2.259.013v-1.46c0-.4.337-.725.753-.725s.753.324.753.724V4.25c1.445.111 2.394.384 3.09 1.055c.698.67.982 1.582 1.097 2.972L22 9H2v-.724c.116-1.39.4-2.302 1.097-2.972s1.645-.944 3.09-1.055V2.724c0-.4.337-.724.753-.724"/><path fill="currentColor" d="M22 14v-2c0-.839-.004-2.335-.017-3H2.01c-.013.665-.01 2.161-.01 3v2c0 3.771 0 5.657 1.172 6.828S6.228 22 10 22h4c3.77 0 5.656 0 6.828-1.172S22 17.772 22 14" opacity="0.5"/><path fill="currentColor" d="M18 17a1 1 0 1 1-2 0a1 1 0 0 1 2 0m0-4a1 1 0 1 1-2 0a1 1 0 0 1 2 0m-5 4a1 1 0 1 1-2 0a1 1 0 0 1 2 0m0-4a1 1 0 1 1-2 0a1 1 0 0 1 2 0m-5 4a1 1 0 1 1-2 0a1 1 0 0 1 2 0m0-4a1 1 0 1 1-2 0a1 1 0 0 1 2 0"/></svg>
-    Rotação ${rotationDimensionCurrent}/${rotationDimensionMax}</strong>
+    Rotation ${rotationDimensionCurrent}/${rotationDimensionMax}</strong>
     <div class="time-counter-event" style="background:#9F50B5"></div>
     </div>
     `
@@ -1127,7 +1127,7 @@ function updateMegaDimension(tier){
 
     document.getElementById("dimension-listing").innerHTML += `<div class="dimension-return" onclick="updateMegaDimension()">
     <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48"><defs><mask id="SVGt9zVddCE"><path fill="#555555" fill-rule="evenodd" stroke="#fff" stroke-linejoin="round" stroke-width="4" d="M44 40.836q-7.34-8.96-13.036-10.168t-10.846-.365V41L4 23.545L20.118 7v10.167q9.523.075 16.192 6.833q6.668 6.758 7.69 16.836Z" clip-rule="evenodd"/></mask></defs><path fill="currentColor" d="M0 0h48v48H0z" mask="url(#SVGt9zVddCE)"/></svg>
-    Voltar
+    Go back
     </div>`
 
 
@@ -1158,7 +1158,7 @@ function updateMegaDimension(tier){
                 <span class="explore-ticket-left">
 
                         <span style="font-size:1.2rem; color:white">${areas[i].name}</span>
-                        <span><strong style="background:#9F50B5">Nível: ${Math.max(1,areas[i].level-10)}-${areas[i].level}</strong><span></span></span>
+                        <span><strong style="background:#9F50B5">Level: ${Math.max(1,areas[i].level-10)}-${areas[i].level}</strong><span></span></span>
                     </span>
                 </div>
                 <div style="width: 8rem;" class="explore-ticket-right">

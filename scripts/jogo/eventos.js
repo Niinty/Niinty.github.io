@@ -22,7 +22,7 @@ const CALENDARIO = [
       comuns: ["lotad", "spinda", "chatot", "sunflora"], raros: ["ludicolo", "toxel", "hawlucha"] },
     { id: "pokemonDay", nome: "Pokémon Day", inicio: fixo(2, 20), fim: fixo(2, 28), especial: fixo(2, 27), cor: 40, fundo: "route", icone: "pikachu",
       comuns: ["pikachu", "eevee", "jigglypuff", "psyduck"], raros: ["munchlax", "riolu", "zorua"] },
-    { id: "pascoa", nome: "Páscoa", inicio: daPascoa(-10), fim: daPascoa(3), especial: daPascoa(0), cor: 320, fundo: "forest", icone: "togepi",
+    { id: "pascoa", nome: "Easter", inicio: daPascoa(-10), fim: daPascoa(3), especial: daPascoa(0), cor: 320, fundo: "forest", icone: "togepi",
       comuns: ["buneary", "bunnelby", "togepi", "exeggcute"], raros: ["happiny", "scorbunny", "togetic"] },
     { id: "festaJunina", nome: "Festa Junina", inicio: fixo(6, 10), fim: fixo(6, 30), especial: fixo(6, 24), cor: 20, fundo: "night", icone: "volbeat",
       comuns: ["sunkern", "volbeat", "illumise", "litleo"], raros: ["fletchinder", "larvesta", "charcadet"] },
@@ -49,7 +49,7 @@ for (const e of CALENDARIO) {
     const idArea = e.id === "halloween" ? "trickyForest" : "evento_" + e.id
     if (e.id !== "halloween") {
         areas[idArea] = {
-            id: idArea, season: e.id, type: "season", name: "Festa de " + e.nome, background: e.fundo, icon: season[e.id].icon,
+            id: idArea, season: e.id, type: "season", name: "Festival of " + e.nome, background: e.fundo, icon: season[e.id].icon,
             spawns: { common: existentes(e.comuns), rare: existentes(e.raros) },
             drops: { common: [item.mysteryEgg], uncommon: [item.oldGateau] },
         }
@@ -73,4 +73,4 @@ function periodoDoEvento(e, agora = new Date()) {
     }
 }
 const eventoAtivo = () => CALENDARIO.find(e => e.id === saved.currentSeason)
-const dataCurta = d => d.toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit" })
+const dataCurta = d => d.toLocaleDateString("en-US", { month: "short", day: "numeric" })

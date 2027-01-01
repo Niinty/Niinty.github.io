@@ -37,17 +37,17 @@ function cartaoMeta(texto, feito, meta, premio, pego, acao) {
 }
 
 const EXTRAS = [
-    { id: "menu-daily-catch", nome: "Captura Diária", livre: () => isDailyCatchAvailable(), trava: "Disponível de tempos em tempos, depois que você tiver um Pokémon forte" },
-    { id: "menu-wonder-trade", nome: "Wonder Trade", livre: () => areas.vsMasterTrainerGeeta.defeated && !saved.wonderTradeClaimed, trava: "Libera ao vencer Master Trainer Geeta (uma troca por período)" },
-    { id: "menu-mystery-gift", nome: "Mystery Gift", livre: () => areas.vsGymLeaderBrock.defeated && !saved.mysteryGiftClaimed && new Date() <= mysteryGift.duration, trava: "Sem presente disponível agora" },
-    { id: "menu-export-reward", nome: "Bônus de Backup", livre: () => areas.vsGymLeaderBrock.defeated && !saved.claimedExportReward, trava: "Já recebido, ou ainda não liberado (vença Leader Brock)" },
+    { id: "menu-daily-catch", nome: "Daily Catch", livre: () => isDailyCatchAvailable(), trava: "Available from time to time, once you have a strong Pokémon" },
+    { id: "menu-wonder-trade", nome: "Wonder Trade", livre: () => areas.vsMasterTrainerGeeta.defeated && !saved.wonderTradeClaimed, trava: "Unlocks by beating Master Trainer Geeta (one trade per period)" },
+    { id: "menu-mystery-gift", nome: "Mystery Gift", livre: () => areas.vsGymLeaderBrock.defeated && !saved.mysteryGiftClaimed && new Date() <= mysteryGift.duration, trava: "No gift available right now" },
+    { id: "menu-export-reward", nome: "Backup Bonus", livre: () => areas.vsGymLeaderBrock.defeated && !saved.claimedExportReward, trava: "Already claimed, or not unlocked yet (beat Leader Brock)" },
 ]
 
 const ABAS = {
     missoes() {
         const lista = missoesDoDia().map(x => cartaoMeta(x.texto, x.estado.feito, x.meta, x.premio, x.estado.pego, `data-missao="${x.id}"`)).join("")
-        const torre = saved.torreRecorde ? `<p class="hub-nota">Recorde na Torre: andar ${saved.torreRecorde}. A cada 10 andares novos há um prêmio.</p>` : ""
-        return `<p class="hub-nota">Três missões novas por dia.</p>${lista}${torre}`
+        const torre = saved.torreRecorde ? `<p class="hub-nota">Tower record: floor ${saved.torreRecorde}. Every 10 new floors gives a prize.</p>` : ""
+        return `<p class="hub-nota">Three new missions every day.</p>${lista}${torre}`
     },
     marcos() {
         const m = metas().marcos
@@ -58,12 +58,12 @@ const ABAS = {
     shiny() {
         const ids = Object.keys(pkmn).filter(i => pkmn[i].shiny && pkmn[i].caught > 0)
         const cacada = saved.cacada && areas[saved.cacada.area]
-            ? `<p class="hub-nota">Corrente atual: ${format(saved.cacada.area)} · ${saved.cacada.n} vitórias</p>`
+            ? `<p class="hub-nota">Corrente atual: ${format(saved.cacada.area)} · ${saved.cacada.n} wins</p>`
             : ""
         const grade = ids.length
             ? `<div class="album">${ids.map(i => `<div data-pkmn-editor="${i}"><img class="sprite-trim" src="img/pkmn/shiny/${i}.png" alt=""><small>${format(i)}</small></div>`).join("")}</div>`
             : `<p class="hub-nota">Nenhum Shiny ainda.</p>`
-        return `<p class="hub-nota"><strong>${ids.length}</strong> Shiny na coleção. A chance é de 1/4096. Vencer 100 vezes seguidas na mesma área dá um segundo sorteio, e 300 vezes um terceiro. Sair ou ser derrotado quebra a corrente.</p>${cacada}${grade}`
+        return `<p class="hub-nota"><strong>${ids.length}</strong> Shiny in your collection. The chance is 1/4096. Winning 100 times in a row in the same area gives a second roll, and 300 times a third. Leaving or being defeated breaks the chain.</p>${cacada}${grade}`
     },
     extras() {
         return EXTRAS.map(x => {
@@ -77,12 +77,12 @@ function desenharHub() {
     const el = hubEl()
     if (_hubModo === "lab") {
         const genetica = areas.vsEliteFourLance.defeated
-        el.innerHTML = `<div class="hub-titulo">Laboratório</div><div class="hub-lista">
-            <button type="button" class="hub-grande" data-lab="training">Treino<small>Fortaleça um Pokémon: nível, IVs, golpes e Hidden Ability</small></button>
-            <button type="button" class="hub-grande" data-lab="genetics">${genetica ? "" : "🔒 "}Genética<small>${genetica ? "Combine dois Pokémon para melhorar um deles" : "Libera ao vencer Elite Four Lance no VS"}</small></button></div>`
+        el.innerHTML = `<div class="hub-titulo">Lab</div><div class="hub-lista">
+            <button type="button" class="hub-grande" data-lab="training">Training<small>Strengthen a Pokémon: level, IVs, moves and Hidden Ability</small></button>
+            <button type="button" class="hub-grande" data-lab="genetics">${genetica ? "" : "🔒 "}Genetics<small>${genetica ? "Combine two Pokémon to improve one of them" : "Unlocks by beating Elite Four Lance in VS"}</small></button></div>`
     } else {
-        const nomes = { eventos: "Eventos", missoes: "Missões", conquistas: "Conquistas", marcos: "Marcos", shiny: "Álbum Shiny", extras: "Extras" }
-        el.innerHTML = `<div class="hub-titulo">Diário</div>
+        const nomes = { eventos: "Events", missoes: "Missions", conquistas: "Achievements", marcos: "Milestones", shiny: "Álbum Shiny", extras: "Extras" }
+        el.innerHTML = `<div class="hub-titulo">Journal</div>
             <div class="hub-abas">${Object.entries(nomes).map(([id, n]) => `<button type="button" data-aba="${id}"${id === _hubAba ? ` class="ativa"` : ""}>${n}</button>`).join("")}</div>
             <div class="hub-lista">${ABAS[_hubAba]()}</div>`
     }
@@ -90,7 +90,7 @@ function desenharHub() {
     el.querySelectorAll("[data-missao]").forEach(b => b.onclick = () => { pegarMissao(b.dataset.missao); desenharHub() })
     el.querySelectorAll("[data-marco]").forEach(b => b.onclick = () => { pegarMarco(b.dataset.marco); desenharHub() })
     el.querySelectorAll("[data-lab]").forEach(b => b.onclick = () => {
-        if (b.dataset.lab === "training" && saved.currentArea !== undefined && saved.currentArea !== areas.training.id) return aviso("Termine a batalha antes de treinar")
+        if (b.dataset.lab === "training" && saved.currentArea !== undefined && saved.currentArea !== areas.training.id) return aviso("Finish the battle before training")
         switchMenu(b.dataset.lab)
         // switchMenu alterna o menu: aqui ele já estava fechado, então fecha de novo
         if (document.getElementById("menu-button").classList.contains("menu-button-open")) openMenu()
@@ -100,9 +100,9 @@ function desenharHub() {
 
 // ---- Menu: só aparece o que já foi liberado ----
 const LIBERACOES = [
-    { id: "menu-item-shop", nome: "Loja", livre: () => areas.vsGymLeaderBrock.defeated, como: "vença Leader Brock em Ginásios" },
-    { id: "menu-item-lab", nome: "Laboratório", livre: () => areas.vsGymLeaderMisty.defeated, como: "vença Leader Misty em Ginásios" },
-    { id: "menu-item-legends", nome: "Lendários", livre: () => regiaoCompleta("kanto") || item.blackApricorn.got > 0 || Object.values(saved.legendsData || {}).some(l => l.unlockedAt || l.defeatCount > 0), como: "complete as insígnias de Kanto" },
+    { id: "menu-item-shop", nome: "Loja", livre: () => areas.vsGymLeaderBrock.defeated, como: "beat Leader Brock in Gyms" },
+    { id: "menu-item-lab", nome: "Lab", livre: () => areas.vsGymLeaderMisty.defeated, como: "beat Leader Misty in Gyms" },
+    { id: "menu-item-legends", nome: "Legends", livre: () => regiaoCompleta("kanto") || item.blackApricorn.got > 0 || Object.values(saved.legendsData || {}).some(l => l.unlockedAt || l.defeatCount > 0), como: "complete the Kanto badges" },
 ]
 
 function atualizarLiberacoes() {

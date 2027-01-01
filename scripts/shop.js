@@ -1805,7 +1805,7 @@ function updateItemShop(){
         document.getElementById("tooltipTop").style.display = `none`
         document.getElementById("tooltipTitle").style.display = `none`
         document.getElementById("tooltipBottom").style.display = `none`
-        document.getElementById("tooltipMid").innerHTML = `Vença Legend Trainer Brendan no VS para desbloquear`
+        document.getElementById("tooltipMid").innerHTML = `Defeat Legend Trainer Brendan in VS mode to unlock`
         openTooltip()
         return
         }
@@ -1818,7 +1818,7 @@ function updateItemShop(){
         document.getElementById("tooltipTop").style.display = `none`
         document.getElementById("tooltipTitle").style.display = `none`
         document.getElementById("tooltipBottom").style.display = `none`
-        document.getElementById("tooltipMid").innerHTML = `Vença Legend Trainer Brendan no VS para desbloquear`
+        document.getElementById("tooltipMid").innerHTML = `Defeat Legend Trainer Brendan in VS mode to unlock`
         openTooltip()
         return
         }
@@ -1848,7 +1848,7 @@ function updateItemShop(){
     goBack.id = "shop-back"
     goBack.innerHTML =`
     <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><g fill="currentColor"><path d="M224 56v144a8 8 0 0 1-8 8H40a8 8 0 0 1-8-8V56a8 8 0 0 1 8-8h176a8 8 0 0 1 8 8" opacity="0.2"/><path d="M184 104v32a8 8 0 0 1-8 8H99.31l10.35 10.34a8 8 0 0 1-11.32 11.32l-24-24a8 8 0 0 1 0-11.32l24-24a8 8 0 0 1 11.32 11.32L99.31 128H168v-24a8 8 0 0 1 16 0m48-48v144a16 16 0 0 1-16 16H40a16 16 0 0 1-16-16V56a16 16 0 0 1 16-16h176a16 16 0 0 1 16 16m-16 144V56H40v144z"/></g></svg>
-    Voltar`
+    Back`
     document.getElementById("shop-listing").appendChild(goBack);
     goBack.addEventListener("click", () => {
     shopCategory = undefined
@@ -2035,7 +2035,7 @@ function updateItemShop(){
 div.addEventListener("click", () => {
 
     document.getElementById("tooltipTop").style.display = "none"
-    document.getElementById("tooltipTitle").innerHTML = "Quantos você quer comprar?"
+    document.getElementById("tooltipTitle").innerHTML = "How many will you buy?"
     document.getElementById("tooltipMid").style.display = "none"
 
     document.getElementById("tooltipBottom").innerHTML = `
@@ -2109,11 +2109,11 @@ div.addEventListener("click", () => {
             updateItemShop()
             closeTooltip()
         } else{
-            document.getElementById("tooltipTitle").innerHTML = "Saldo insuficiente";
+            document.getElementById("tooltipTitle").innerHTML = "Cant afford";
             document.getElementById("tooltipTop").style.display = "none"    
             document.getElementById("tooltipTop").style.display = "none"    
             document.getElementById("tooltipMid").style.display = "none"
-            document.getElementById("tooltipBottom").innerHTML = `Você não tem como pagar isto<span id="prevent-tooltip-exit"></span>`
+            document.getElementById("tooltipBottom").innerHTML = `You cant afford to purchase this<span id="prevent-tooltip-exit"></span>`
         }
     }
 
@@ -2206,7 +2206,7 @@ function updateCurry(){
 
 
     document.getElementById(`curry-ingredients`).innerHTML = ``
-    document.getElementById(`curry-title`).innerHTML = `Escolha os ingredientes do curry! [${curryIngredientList.length}/3]`
+    document.getElementById(`curry-title`).innerHTML = `Select ingredients to add to the curry! [${curryIngredientList.length}/3]`
     
     
     
@@ -2216,7 +2216,7 @@ function updateCurry(){
         totalPrice += ingredient[i].price
     }
     
-    document.getElementById(`curry-pay`).innerHTML = `Pagar e cozinhar (${totalPrice} <img src="img/items/goldenBottleCap.png">)`
+    document.getElementById(`curry-pay`).innerHTML = `Pay and cook (${totalPrice} <img src="img/items/goldenBottleCap.png">)`
 
     document.getElementById(`curry-effects`).innerHTML = `
     <svg data-help="curry" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path stroke-linecap="round" d="M10 8.484C10.5 7.494 11 7 12 7c1.246 0 2 .989 2 1.978s-.5 1.483-2 2.473V13m0 3.5v.5"/></g></svg>
@@ -2264,7 +2264,7 @@ function makeCurry(){
         document.getElementById("tooltipTop").style.display = `none`
         document.getElementById("tooltipTitle").style.display = `none`
         document.getElementById("tooltipBottom").style.display = `none`
-        document.getElementById("tooltipMid").innerHTML = `Escolha pelo menos um ingrediente`
+        document.getElementById("tooltipMid").innerHTML = `Select at least one ingredient first`
         openTooltip()
         return
     }
@@ -2284,7 +2284,7 @@ function makeCurry(){
         document.getElementById("tooltipTop").style.display = `none`
         document.getElementById("tooltipTitle").style.display = `none`
         document.getElementById("tooltipBottom").style.display = `none`
-        document.getElementById("tooltipMid").innerHTML = `Você não tem como pagar`
+        document.getElementById("tooltipMid").innerHTML = `You can't afford this`
         openTooltip()
         return
     }
@@ -2307,7 +2307,7 @@ function makeCurry(){
         document.getElementById(`curry-pot`).style.animation = ``
         document.getElementById("tooltipTop").style.display = `none`
         document.getElementById("tooltipTitle").style.display = `none`
-        document.getElementById("tooltipMid").innerHTML = `Temporariamente ganhe as seguintes habilidades para todos os Pokémon em seu time:`
+        document.getElementById("tooltipMid").innerHTML = `Temporarily gain the following abilities for every Pokémon on your team:`
         document.getElementById("tooltipBottom").innerHTML = joinWithAnd(curryAbilities)
         openTooltip()
         item.goldenBottleCap.got -= totalPrice

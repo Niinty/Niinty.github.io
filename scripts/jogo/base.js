@@ -64,7 +64,7 @@ function performTrade(playerOfferId, systemOfferId, isShiny) {
         // Se já possui, exibe a mensagem de aviso e encerra a "troca"
         document.getElementById("wonder-menu").style.display = "flex";
         document.getElementById("wonder-text").innerHTML =
-            `Troca realizada! Você enviou ${format(playerOfferId)}, mas já possui ${format(systemOfferId)}! Ele não foi adicionado.`;
+            `Trade done! You sent ${format(playerOfferId)}, but you already have ${format(systemOfferId)}! It wasn't added.`;
 
         // Mantém a imagem do Pokémon recebido para o jogador ver o que "perdeu"
         document.getElementById("wonder-pkmn").src = `img/pkmn/sprite/${systemOfferId}.png`;
@@ -75,7 +75,7 @@ function performTrade(playerOfferId, systemOfferId, isShiny) {
 
         document.getElementById("wonder-menu").style.display = "flex";
         document.getElementById("wonder-text").innerHTML =
-            `Troca completada! Você recebeu um ${format(systemOfferId)}${isShiny ? " ✨ Shiny! ✨" : ""}!`;
+            `Trade complete! You received a ${format(systemOfferId)}${isShiny ? " ✨ Shiny! ✨" : ""}!`;
         document.getElementById("wonder-pkmn").src = isShiny
             ? `img/pkmn/shiny/${systemOfferId}.png`
             : `img/pkmn/sprite/${systemOfferId}.png`;
