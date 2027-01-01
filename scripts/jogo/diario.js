@@ -38,7 +38,7 @@ function cartaoMeta(texto, feito, meta, premio, pego, acao) {
 
 const EXTRAS = [
     { id: "menu-daily-catch", nome: "Daily Catch", livre: () => isDailyCatchAvailable(), trava: "Available from time to time, once you have a strong Pokémon" },
-    { id: "menu-wonder-trade", nome: "Wonder Trade", livre: () => areas.vsMasterTrainerGeeta.defeated && !saved.wonderTradeClaimed, trava: "Unlocks by beating Master Trainer Geeta (one trade per period)" },
+    { id: "menu-wonder-trade", nome: "Wonder Trade", livre: () => areas.vsMasterTrainerGeeta.defeated, trava: "Unlocks by beating Master Trainer Geeta" },
     { id: "menu-mystery-gift", nome: "Mystery Gift", livre: () => areas.vsGymLeaderBrock.defeated && !saved.mysteryGiftClaimed && new Date() <= mysteryGift.duration, trava: "No gift available right now" },
     { id: "menu-export-reward", nome: "Backup Bonus", livre: () => areas.vsGymLeaderBrock.defeated && !saved.claimedExportReward, trava: "Already claimed, or not unlocked yet (beat Leader Brock)" },
 ]

@@ -136,74 +136,49 @@ function wonderTrade() {
         return;
     }
 
-    let playerPool = [];
-    for (const i in pkmn) {
-        if (pkmn[i].caught > 0 && !isPkmnEquipped(i)) {
-            playerPool.push(i);
-        }
-    }
+    // Shiny nunca é pedido na troca: é raro demais para sair por engano
+    const playerPool = Object.keys(pkmn).filter(i => pkmn[i].caught > 0 && !pkmn[i].shiny && !isPkmnEquipped(i));
 
-    if (playerPool.length === 0) {
-        alert("You have no Pokémon available to trade!");
+    let playerOffer = saved.wonderTradeOffered ? saved.wonderTradePlayerPkmn : null;
+    let systemOffer = saved.wonderTradeOffered ? saved.wonderTradeSystemPkmn : null;
+    let chosenShiny = saved.wonderTradeOffered ? saved.wonderTradeShiny : rng(1/512);
+
+    // o pedido salvo só vale se o jogador ainda tiver aquele Pokémon (se ele estiver em uso, a oferta fica, mas não dá para aceitar)
+    if (!playerOffer || !pkmn[playerOffer] || !(pkmn[playerOffer].caught > 0) || pkmn[playerOffer].shiny) playerOffer = arrayPick(playerPool);
+
+    if (!playerOffer) {
+        document.getElementById("wonder-menu").style.display = "flex";
+        document.getElementById("wonder-text").innerHTML = "You have no Pokémon free to trade. Shiny Pokémon and Pokémon in a team, training or genetics are never asked for.";
+        document.getElementById("wonder-pkmn").src = "img/icons/locked.png";
         return;
     }
 
-    let playerOffer, systemOffer, chosenShiny;
-
-    if (saved.wonderTradeOffered) {
-        playerOffer = saved.wonderTradePlayerPkmn;
-        systemOffer = saved.wonderTradeSystemPkmn;
-        chosenShiny = saved.wonderTradeShiny;
-    } else {
-        playerOffer = arrayPick(playerPool);
-
-        let systemPool = [];
-        for (const i in pkmn) {
-            const div = returnPkmnDivision(pkmn[i]);
-            if (!pkmn[i].hidden && pkmn[i].tagObtainedIn !== "unobtainable" && i !== playerOffer && div !== "SS" && div !== "SSS") {
-                systemPool.push(i);
-            }
-        }
-        
-        systemOffer = arrayPick(systemPool) || "magikarp";
-        chosenShiny = rng(1/512);
-
-        saved.wonderTradeOffered = true;
-        saved.wonderTradePlayerPkmn = playerOffer;
-        saved.wonderTradeSystemPkmn = systemOffer;
-        saved.wonderTradeShiny = chosenShiny;
-
-        // --- NOVO: Registra o "período" exato em que esta oferta foi criada ---
-        const dozeHoras = 43200000;
-        saved.wonderTradeOfferPeriod = Math.floor(Date.now() / 43200000);
-        
-        saveGame();
+    // o que chega é sempre um Pokémon que o jogador ainda não tem (enquanto existir algum)
+    if (!systemOffer || !pkmn[systemOffer] || pkmn[systemOffer].caught > 0) {
+        const podeVir = i => i !== playerOffer && !pkmn[i].hidden && pkmn[i].tagObtainedIn !== "unobtainable"
+            && !["SS", "SSS"].includes(returnPkmnDivision(pkmn[i])) && !MYTHICAL_IDS.includes(i) && !/^mega[A-Z]|Gmax$/.test(i);
+        const todos = Object.keys(pkmn).filter(podeVir);
+        const novos = todos.filter(i => !(pkmn[i].caught > 0));
+        systemOffer = arrayPick(novos.length ? novos : todos) || "magikarp";
     }
 
-    // --- NOVO: calcula tempo até reset ---
-    function formatarTempoAteReset() {
-    const dozeHoras = 43200000;
+    saved.wonderTradeOffered = true;
+    saved.wonderTradePlayerPkmn = playerOffer;
+    saved.wonderTradeSystemPkmn = systemOffer;
+    saved.wonderTradeShiny = chosenShiny;
+    saved.wonderTradeOfferPeriod = Math.floor(Date.now() / 43200000);
+    saveGame();
 
-    // Se já trocou antes, conta regressiva das 12h desde a última troca
-    if (saved.wonderTradeLastUsed) {
-        const tempoRestante = dozeHoras - (Date.now() - saved.wonderTradeLastUsed);
-        if (tempoRestante <= 0) return null;
-        const h = String(Math.floor(tempoRestante / 3600000)).padStart(2, '0');
-        const m = String(Math.floor((tempoRestante % 3600000) / 60000)).padStart(2, '0');
-        const s = String(Math.floor((tempoRestante % 60000) / 1000)).padStart(2, '0');
+    const emUso = isPkmnEquipped(playerOffer);
+
+    // a oferta vence na virada do próximo período de 12 horas
+    function formatarTempoAteReset() {
+        const restante = 43200000 - (Date.now() % 43200000);
+        const h = String(Math.floor(restante / 3600000)).padStart(2, '0');
+        const m = String(Math.floor((restante % 3600000) / 60000)).padStart(2, '0');
+        const s = String(Math.floor((restante % 60000) / 1000)).padStart(2, '0');
         return `${h}:${m}:${s}`;
     }
-
-    // Se nunca trocou, mostra tempo até o próximo meio-período do dia (igual ao daily counter)
-    const agora = Date.now();
-    const halfDayNumber = Math.floor(agora / dozeHoras);
-    const proximoReset = (halfDayNumber + 1) * dozeHoras;
-    const tempoRestante = proximoReset - agora;
-    const h = String(Math.floor(tempoRestante / 3600000)).padStart(2, '0');
-    const m = String(Math.floor((tempoRestante % 3600000) / 60000)).padStart(2, '0');
-    const s = String(Math.floor((tempoRestante % 60000) / 1000)).padStart(2, '0');
-    return `${h}:${m}:${s}`;
-}
 
     const tempoAteReset = formatarTempoAteReset();
     const resetLabel = `<div style="font-size:0.85rem; opacity:0.7; margin-bottom:0.5rem">
@@ -218,15 +193,15 @@ function wonderTrade() {
             <div class="trade-preview">
                 <div class="trade-side">
                     <img src="img/pkmn/sprite/${playerOffer}.png">
-                    <span>${format(playerOffer)}</span>
+                    <span>${format(playerOffer)}<br><small>lvl ${pkmn[playerOffer].level}</small></span>
                 </div>
                 <div class="trade-arrow">⇄</div>
                 <div class="trade-side">
-                    <img src="img/pkmn/sprite/${systemOffer}.png">
-                    <span>${format(systemOffer)}</span>
+                    <img src="img/pkmn/${chosenShiny ? "shiny" : "sprite"}/${systemOffer}.png">
+                    <span>${format(systemOffer)}<br><small>lvl 1${chosenShiny ? " ✨ Shiny" : ""}</small></span>
                 </div>
             </div>
-            <p>Trade <strong>${format(playerOffer)}</strong> for <strong>${format(systemOffer)}</strong>?</p>
+            <p>${emUso ? `<strong>${format(playerOffer)}</strong> is in a team, training or genetics. Remove it to trade.` : `Trade <strong>${format(playerOffer)}</strong> for <strong>${format(systemOffer)}</strong>?`}</p>
         </div>
     `;
 
@@ -241,7 +216,7 @@ function wonderTrade() {
 
     document.getElementById("tooltipBottom").innerHTML = `
         <div class="trade-buttons">
-            <div onclick="performTrade('${playerOffer}', '${systemOffer}', ${chosenShiny})" class="custom-challenge-button" style="background:#60BE58">Accept</div>
+            ${emUso ? "" : `<div onclick="performTrade('${playerOffer}', '${systemOffer}', ${chosenShiny})" class="custom-challenge-button" style="background:#60BE58">Accept</div>`}
             <div onclick="fecharEGuardar()" class="custom-challenge-button" style="background:#D3425F">Decline</div>
         </div>
     `;
@@ -1308,7 +1283,7 @@ function checkWonderTradeReset() {
     const agora = Date.now();
 
     // Verifique se o lastUsed existe. Se não existir, crie-o.
-    if (!saved.wonderTradeLastUsed) return;
+    if (!saved.wonderTradeLastUsed) { saved.wonderTradeClaimed = false; return; }
 
     if (agora - saved.wonderTradeLastUsed >= dozeHoras) {
         // Tempo expirou — reseta independente de ter aceitado ou recusado

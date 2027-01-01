@@ -5903,6 +5903,7 @@ transform: translateY(-1rem);
     padding: 0.5rem;   /* Adicione um respiro interno */
     
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
     text-align: center; /* Garante alinhamento do texto caso ele quebre em 2 linhas */

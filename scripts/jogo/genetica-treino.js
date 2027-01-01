@@ -5,7 +5,6 @@ function resetDailyTimers() {
     saved.lastDailyReset = rotationWildCurrent;
 
             saved.claimedExportReward = false;
-            saved.wonderTradeClaimed = false;
 
     }
 

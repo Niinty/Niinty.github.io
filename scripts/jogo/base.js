@@ -54,32 +54,29 @@ function performTrade(playerOfferId, systemOfferId, isShiny) {
     closeTooltip();
     openMenu();
 
-    // 1. Remove o Pokémon dado
+    // confere de novo na hora de aceitar (evita troca repetida ou de um Pokémon que entrou num time)
+    if (saved.wonderTradeClaimed || !(pkmn[playerOfferId].caught > 0) || isPkmnEquipped(playerOfferId)) return;
+
     pkmn[playerOfferId].caught = 0;
+    const recebido = pkmn[systemOfferId];
+    let texto;
 
-    // 2. Verifica se já possui o Pokémon recebido
-    let jaPossui = pkmn[systemOfferId].caught > 0;
-
-    if (jaPossui) {
-        // Se já possui, exibe a mensagem de aviso e encerra a "troca"
-        document.getElementById("wonder-menu").style.display = "flex";
-        document.getElementById("wonder-text").innerHTML =
-            `Trade done! You sent ${format(playerOfferId)}, but you already have ${format(systemOfferId)}! It wasn't added.`;
-
-        // Mantém a imagem do Pokémon recebido para o jogador ver o que "perdeu"
-        document.getElementById("wonder-pkmn").src = `img/pkmn/sprite/${systemOfferId}.png`;
+    if (recebido.caught > 0) {
+        // já tem a espécie (só acontece com a coleção quase completa): ganha um IV e, se vier Shiny, o brilho
+        const baixos = Object.keys(recebido.ivs).filter(k => recebido.ivs[k] < 6);
+        const iv = baixos.length ? arrayPick(baixos) : null;
+        if (iv) recebido.ivs[iv]++;
+        if (isShiny) recebido.shiny = true;
+        texto = `Trade complete! Your ${format(systemOfferId)} ${iv ? "gained +1 IV" : "is already at max IVs"}${isShiny ? " and is now ✨ Shiny! ✨" : ""}!`;
     } else {
-        // Se NÃO possui, adiciona normalmente
-        givePkmn(pkmn[systemOfferId], 1);
-        if (isShiny) pkmn[systemOfferId].shiny = true;
-
-        document.getElementById("wonder-menu").style.display = "flex";
-        document.getElementById("wonder-text").innerHTML =
-            `Trade complete! You received a ${format(systemOfferId)}${isShiny ? " ✨ Shiny! ✨" : ""}!`;
-        document.getElementById("wonder-pkmn").src = isShiny
-            ? `img/pkmn/shiny/${systemOfferId}.png`
-            : `img/pkmn/sprite/${systemOfferId}.png`;
+        givePkmn(recebido, 1);
+        if (isShiny) recebido.shiny = true;
+        texto = `Trade complete! You received a ${format(systemOfferId)}${isShiny ? " ✨ Shiny! ✨" : ""}!`;
     }
+
+    document.getElementById("wonder-menu").style.display = "flex";
+    document.getElementById("wonder-text").innerHTML = texto;
+    document.getElementById("wonder-pkmn").src = `img/pkmn/${isShiny ? "shiny" : "sprite"}/${systemOfferId}.png`;
 
     // 3. Finaliza o processo de cooldown
     saved.wonderTradeOffered = false;
