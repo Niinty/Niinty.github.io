@@ -33,14 +33,15 @@ const CALENDARIO = [
 
 const nivelDoEvento = () => areas.vsVeteranToshiro?.defeated ? wildAreaLevel4 : areas.vsSchoolKidAaron?.defeated ? wildAreaLevel3 : areas.vsBugCatcherMilo?.defeated ? wildAreaLevel2 : wildAreaLevel1
 
-const svgEvento = season.halloween.svg
+const svgHalloween = season.halloween.svg
+const svgFesta = `<svg class="frontier-flair" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" d="m12 2 2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2l-6.1 3.4 1.4-6.8-5.1-4.7 6.9-.8Z"/></svg>`
 const areaDoHalloween = areas.trickyForest
 delete season.halloween
 
 for (const e of CALENDARIO) {
     const existentes = ids => (ids || []).filter(i => pkmn[i]).map(i => pkmn[i])
     season[e.id] = {
-        id: e.id, name: e.nome, background: e.fundo, hue: e.cor, svg: svgEvento,
+        id: e.id, name: e.nome, background: e.fundo, hue: e.cor, svg: e.id === "halloween" ? svgHalloween : svgFesta,
         icon: pkmn[e.icone] || pkmn.pikachu,
         get start() { return e.inicio(new Date().getFullYear()) },
         get end() { return e.fim(new Date().getFullYear()) },
