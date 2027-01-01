@@ -4,6 +4,7 @@ saved.firstTimePlaying = true //esta flag se tiene que quitar cuando seleccione 
 
 function saveGame() {
   if (saved.firstTimePlaying == true) return //scary!
+  if (window.saveBloqueado) return // apagando ou carregando um save: não regravar por cima
   if (typeof scanNewShinies === "function") scanNewShinies()
   let data = {};
 
@@ -211,9 +212,8 @@ function importData() {
     reader.onload = () => {
       try {
         const data = JSON.parse(reader.result);
+        window.saveBloqueado = true; // o reload carrega o save importado; salvar antes misturaria com o atual
         localStorage.setItem("gameData", JSON.stringify(data));
-
-        loadGame();
 
         window.location.reload();
       } catch (err) {
@@ -258,8 +258,8 @@ function loadFromText() {
 
   try {
     const data = JSON.parse(jsonData);
+    window.saveBloqueado = true; // o reload carrega o save importado; salvar antes misturaria com o atual
     localStorage.setItem("gameData", JSON.stringify(data));
-    loadGame();
     window.location.reload();
   } catch (err) {
     alert("Error loading data: " + err.message);
@@ -350,6 +350,7 @@ document.addEventListener("keydown", (ev) => {
 });
 
 function clearData() {
-  localStorage.clear();
+  window.saveBloqueado = true; // sem isso o "salvar ao sair" gravava o progresso de volta
+  localStorage.removeItem("gameData"); // só o save do Chillmoon (o site tem outros jogos)
   window.location.reload();
 }
