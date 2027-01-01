@@ -1426,11 +1426,11 @@ const GYMS_LEADERS = [
         level: 100,
         description: "Especialista em Pokémon do tipo Grass.",
         team: {
-            slot1: pkmn.appletun, slot5Moves: [move.barrage.id, move.tropKick.id, move.chloroblast.id, move.magicalLeaf.id],
+            slot1: pkmn.appletun, slot1Moves: [move.barrage.id, move.tropKick.id, move.chloroblast.id, move.magicalLeaf.id],
             slot2: pkmn.rillaboom, slot2Moves: [move.drumBeating.id, move.trailblaze.id, move.chloroblast.id, move.razorLeaf.id],
             slot3: pkmn.ferrothorn, slot3Moves: [move.barrage.id, move.kingsShield.id, move.magicalLeaf.id, move.shiftGear.id],
             slot4: pkmn.venusaur, slot4Moves: [move.seedFlare.id, move.toxic.id, move.cottonGuard.id, move.trailblaze.id],
-            slot5: pkmn.tangrowth, slot4Moves: [move.seedBomb.id, move.leafage.id, move.razorLeaf.id, move.tropKick.id],
+            slot5: pkmn.tangrowth, slot5Moves: [move.seedBomb.id, move.leafage.id, move.razorLeaf.id, move.tropKick.id],
             slot6: pkmn.amoonguss, slot6Moves: [move.barbBarrage.id, move.seedFlare.id, move.poisonTail.id, move.chloroblast.id],
         },
     },

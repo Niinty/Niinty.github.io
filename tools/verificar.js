@@ -34,5 +34,16 @@ for (const arq of scripts.filter(a => dados.test(a))) {
       if (!definidos[m[1]].has(m[2])) problemas.push(`${arq}:${i + 1}: ${m[1]}.${m[2]} não existe`);
   });
 }
+// Todo Pokémon de um time precisa dos seus golpes (slotN e slotNMoves)
+for (const arq of scripts.filter(a => dados.test(a))) {
+  for (const t of fontes[arq].matchAll(/team\s*:\s*\{([\s\S]*?)\}/g)) {
+    const chaves = [...t[1].matchAll(/\b(slot[1-6](?:Moves)?)\s*:/g)].map(m => m[1]);
+    const linha = fontes[arq].slice(0, t.index).split('\n').length;
+    for (const c of new Set(chaves)) {
+      if (chaves.filter(x => x === c).length > 1) problemas.push(`${arq}:${linha}: ${c} repetido no time`);
+      if (!c.endsWith('Moves') && !chaves.includes(c + 'Moves')) problemas.push(`${arq}:${linha}: ${c} sem ${c}Moves`);
+    }
+  }
+}
 console.log(problemas.length ? problemas.join('\n') + `\n\n${problemas.length} problema(s).` : 'Tudo certo.');
 process.exit(problemas.length ? 1 : 0);
