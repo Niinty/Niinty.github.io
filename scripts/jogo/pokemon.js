@@ -15,6 +15,11 @@ function claimExportReward(){
         }
 
         document.getElementById("tooltipTitle").innerHTML = `Reward Received`
+        // limpa o que sobrou da última janela (ex.: a troca do Wonder Trade aparecia junto)
+        document.getElementById("tooltipTop").style.display = `none`
+        document.getElementById("tooltipTitle").style.display = `block`
+        document.getElementById("tooltipBottom").style.display = `block`
+        document.getElementById("tooltipBottom").innerHTML = ""
         document.getElementById("tooltipMid").style.display = `none`
 
 
