@@ -256,7 +256,7 @@ function setSearchTags() {
                 }
             }
             if (areas[i].encounter) {
-                if ( areas[i].team.slot1 == pkmn[e] || areas[i].reward?.includes(pkmn[e])) {
+                if ( areas[i].team.slot1 == pkmn[e] || (areas[i].displayReward || areas[i].reward)?.includes(pkmn[e])) {
                     pkmn[e].tagObtainedIn = "event"
                 }
             }

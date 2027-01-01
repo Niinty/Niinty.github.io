@@ -7368,3 +7368,4 @@ transform: translateY(-1rem);
 #resumo-fora button { font: inherit; border: 0; border-radius: .4rem; padding: .5rem 1.4rem; background: #eaddb2; color: #222; cursor: pointer; }
 .vs-libera { position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; background: rgba(0,0,0,.72); color: #ffe27a; font-size: .75rem; text-align: center; padding: .1rem .3rem; pointer-events: none; }
 .vs-card:has(.vs-libera) { height: 9rem; align-items: flex-start; flex-shrink: 0; }
+.preview-chance { flex-basis: 100%; width: 100%; text-align: center; font-size: .8rem; color: #ffe27a; }

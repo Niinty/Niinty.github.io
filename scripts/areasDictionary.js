@@ -2499,12 +2499,7 @@ areas.eventMegaAbsolZ = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaAbsolZ];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -2542,12 +2537,7 @@ areas.eventMegaCrabominable = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaCrabominable];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -2584,12 +2574,7 @@ areas.eventMegaEmboar = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaEmboar];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -2626,12 +2611,7 @@ areas.eventMegaGolisopod = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaGolisopod];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -2669,12 +2649,7 @@ areas.eventMegaMeowstic = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaMeowstic];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -2712,12 +2687,7 @@ areas.eventMegaScolipede = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaScolipede];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -2755,12 +2725,7 @@ areas.eventMegaVictreebel = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaVictreebel];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -2799,12 +2764,7 @@ areas.eventMegaAbomasnow = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaAbomasnow, item.abomasite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -2847,12 +2807,7 @@ areas.eventMegaAltaria = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaAltaria, item.altarianite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -2895,12 +2850,7 @@ areas.eventMegaScizor = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaScizor, item.scizorite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -2943,12 +2893,7 @@ areas.eventMegaCharizardX = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaCharizardX, item.charizarditeX];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -2991,12 +2936,7 @@ areas.eventMegaGallade = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaGallade, item.galladite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -3039,12 +2979,7 @@ areas.eventMegaGyarados = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaGyarados, item.gyaradosite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -3087,12 +3022,7 @@ areas.eventMegaLopunny = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaLopunny, item.lopunnite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -3135,12 +3065,7 @@ areas.eventMegaMedicham = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaMedicham, item.medichamite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -3183,12 +3108,7 @@ areas.eventMegaRaichuX = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaRaichuX, item.raichutiteX];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -3231,12 +3151,7 @@ areas.eventMegaSteelix = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaSteelix, item.steelixite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -3280,12 +3195,7 @@ areas.eventMegaGarchomp = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaGarchomp, item.garchompite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -3328,12 +3238,7 @@ areas.eventMegaTyranitar = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaTyranitar, item.tyranitarite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -3376,12 +3281,7 @@ areas.eventNihilego = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.nihilego];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -3419,12 +3319,7 @@ areas.eventKartana = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.kartana];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -3463,12 +3358,7 @@ areas.eventGreatTusk = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.greatTusk];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -3506,12 +3396,7 @@ areas.eventSandyShocks = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.sandyShocks];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -3549,12 +3434,7 @@ areas.eventIronTreads = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.ironTreads];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -3592,12 +3472,7 @@ areas.eventIronThorns = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.ironThorns];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -3636,12 +3511,7 @@ areas.eventGroudonPrimal = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.groudonPrimal];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -3679,12 +3549,7 @@ areas.eventLandorusTherian = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.landorusTherian];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -3721,12 +3586,7 @@ areas.eventZygarde100 = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.zygarde100];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -3763,12 +3623,7 @@ areas.eventZamazentaCrowned = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.zamazentaCrowned];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -3805,12 +3660,7 @@ areas.eventTerapagosTerastal = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.terapagosTerastal];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -3847,12 +3697,7 @@ areas.eventCharizardGmax = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.charizardGmax];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -3889,12 +3734,7 @@ areas.eventMachampGmax = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.machampGmax];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -3931,12 +3771,7 @@ areas.eventSnorlaxGmax = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.snorlaxGmax];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -3973,12 +3808,7 @@ areas.eventCorviknightGmax = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.corviknightGmax];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -4015,12 +3845,7 @@ areas.eventSandacondaGmax = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.sandacondaGmax];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -4057,12 +3882,7 @@ areas.eventAlcremieGmax = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.alcremieGmax];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -4101,12 +3921,7 @@ areas.eventMegaDiancie = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [item.diancite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -4143,12 +3958,7 @@ areas.eventTerapagosStellar = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.terapagosStellar];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -4305,12 +4115,7 @@ areas.eventMegaChandelure = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaChandelure];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -4348,12 +4153,7 @@ areas.eventMegaDelphox = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaDelphox];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -4391,12 +4191,7 @@ areas.eventMegaExcadrill = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaExcadrill];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -4434,12 +4229,7 @@ areas.eventMegaGolurk = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaGolurk];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -4477,12 +4267,7 @@ areas.eventMegaScovillain = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaScovillain];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -4520,12 +4305,7 @@ areas.eventMegaStarmie = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaStarmie];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -4564,12 +4344,7 @@ areas.eventMegaAbsol = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaAbsol, item.absolite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -4612,12 +4387,7 @@ areas.eventMegaAmpharos = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaAmpharos, item.ampharosite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -4660,12 +4430,7 @@ areas.eventMegaBeedrill = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaBeedrill, item.beedrillite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -4708,12 +4473,7 @@ areas.eventMegaCharizardY = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaCharizardY, item.charizarditeY];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -4756,12 +4516,7 @@ areas.eventMegaRaichuY = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaRaichuY, item.raichutiteY];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -4804,12 +4559,7 @@ areas.eventMegaHawlucha = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaHawlucha, item.hawluchanite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -4852,12 +4602,7 @@ areas.eventMegaLucario = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaLucario, item.lucarionite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -4900,12 +4645,7 @@ areas.eventMegaSwampert = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaSwampert, item.swampertite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -4949,12 +4689,7 @@ areas.eventMegaMetagross = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaMetagross, item.metagrossite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -4997,12 +4732,7 @@ areas.eventBuzzwole = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.buzzwole];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -5040,12 +4770,7 @@ areas.eventGuzzlord = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.guzzlord];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -5084,12 +4809,7 @@ areas.eventScreamTail = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.screamTail];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -5127,12 +4847,7 @@ areas.eventRoaringMoon = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.roaringMoon];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -5170,12 +4885,7 @@ areas.eventIronBundle = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.ironBundle];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -5213,12 +4923,7 @@ areas.eventIronValiant = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.ironValiant];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -5257,12 +4962,7 @@ areas.eventKyogrePrimal = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.kyogrePrimal];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -5299,12 +4999,7 @@ areas.eventThundurusTherian = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.thundurusTherian];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -5341,12 +5036,7 @@ areas.eventNecrozmaDawnWings = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.necrozmaDawnWings];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -5383,12 +5073,7 @@ areas.eventUrshifuRapid = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.urshifuRapid];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -5425,12 +5110,7 @@ areas.eventMegaLatios = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaLatios];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -5467,12 +5147,7 @@ areas.eventBlastoiseGmax = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.blastoiseGmax];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -5509,12 +5184,7 @@ areas.eventBlastoiseGmax = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.gengarGmax];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -5551,12 +5221,7 @@ areas.eventGarbodorGmax = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.garbodorGmax];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -5593,12 +5258,7 @@ areas.eventGarbodorGmax = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.orbeetleGmax];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -5635,12 +5295,7 @@ areas.eventToxtricityGmax = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.toxtricityGmax];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -5677,12 +5332,7 @@ areas.eventCopperajahGmax = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.copperajahGmax];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -5721,12 +5371,7 @@ areas.eventEternatus = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.eternatus];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -5763,12 +5408,7 @@ areas.eventMegaZygarde = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaZygarde];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -5887,12 +5527,7 @@ areas.eventMegaChesnaught = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaChesnaught];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -5929,12 +5564,7 @@ areas.eventMegaDragalge = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaDragalge];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -5972,12 +5602,7 @@ areas.eventMegaDragalge = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaFloette];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -6014,12 +5639,7 @@ areas.eventMegaGreninja = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaGreninja];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -6056,12 +5676,7 @@ areas.eventMegaScrafty = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaScrafty];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -6098,12 +5713,7 @@ areas.eventMegaTatsugiriCurly = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaTatsugiriCurly];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -6142,12 +5752,7 @@ areas.eventMegaAerodactyl = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaAerodactyl, item.aerodactylite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -6189,12 +5794,7 @@ areas.eventMegaAudino = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaAudino, item.audinite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -6236,12 +5836,7 @@ areas.eventMegaBlastoise = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaBlastoise, item.blastoisinite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -6283,12 +5878,7 @@ areas.eventMegaSceptile = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaSceptile, item.sceptilite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -6330,12 +5920,7 @@ areas.eventMegaGardevoir = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaGardevoir, item.gardevoirite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -6377,12 +5962,7 @@ areas.eventMegaHeracross = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaHeracross, item.heracronite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -6424,12 +6004,7 @@ areas.eventMegaHeracross = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaLucarioZ, item.lucarioniteZ];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -6471,12 +6046,7 @@ areas.eventMegaPidgeot = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaPidgeot, item.pidgeotite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -6518,12 +6088,7 @@ areas.eventMegaSableye = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaSableye, item.sablenite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -6565,12 +6130,7 @@ areas.eventMegaVenusaur = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaVenusaur, item.venusaurite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -6614,12 +6174,7 @@ areas.eventMegaSalamence = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaSalamence, item.salamencite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -6661,12 +6216,7 @@ areas.eventPheromosa = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.pheromosa];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -6703,12 +6253,7 @@ areas.eventPoipole = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.poipole];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -6745,12 +6290,7 @@ areas.eventBlacephalon = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.blacephalon];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -6789,12 +6329,7 @@ areas.eventBruteBonnet = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.bruteBonnet];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -6831,12 +6366,7 @@ areas.eventWalkingWake = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.walkingWake];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -6873,12 +6403,7 @@ areas.eventIronHands = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.ironHands];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -6915,12 +6440,7 @@ areas.eventIronLeaves = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.ironLeaves];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -6959,12 +6479,7 @@ areas.eventDialgaOrigin = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.dialgaOrigin];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -7001,12 +6516,7 @@ areas.eventTornadusTherian = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.tornadusTherian];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -7043,12 +6553,7 @@ areas.eventNecrozmaDuskMane = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.necrozmaDuskMane];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -7085,12 +6590,7 @@ areas.eventUrshifuSingle = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.urshifuSingle];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -7127,12 +6627,7 @@ areas.eventMegaLatias = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaLatias];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -7169,12 +6664,7 @@ areas.eventButterfreeGmax = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.butterfreeGmax];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -7211,12 +6701,7 @@ areas.eventKinglerGmax = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.kinglerGmax];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -7253,12 +6738,7 @@ areas.eventRillaboomGmax = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.rillaboomGmax];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -7295,12 +6775,7 @@ areas.eventDrednawGmax = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.drednawGmax];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -7337,12 +6812,7 @@ areas.eventCentiskorchGmax = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.centiskorchGmax];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -7379,12 +6849,7 @@ areas.eventDuraludonGmax = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.duraludonGmax];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -7423,12 +6888,7 @@ areas.eventShadowMewtwo = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.shadowMewtwo];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -7465,12 +6925,7 @@ areas.eventShadowLugia = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.shadowLugia];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -7587,12 +7042,7 @@ areas.eventMegaChimecho = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaChimecho];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -7629,12 +7079,7 @@ areas.eventMegaDrampa = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaDrampa];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -7671,12 +7116,7 @@ areas.eventMegaFroslass = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaFroslass];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -7713,12 +7153,7 @@ areas.eventMegaMalamar = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaMalamar];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -7755,12 +7190,7 @@ areas.eventMegaSkarmory = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaSkarmory];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -7797,12 +7227,7 @@ areas.eventMegaTatsugiriDroopy = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaTatsugiriDroopy];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -7841,12 +7266,7 @@ areas.eventMegaAggron = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaAggron, item.aggronite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -7888,12 +7308,7 @@ areas.eventMegaBanette = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaBanette, item.banettite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -7935,12 +7350,7 @@ areas.eventMegaBlaziken = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaBlaziken, item.blazikenite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -7982,12 +7392,7 @@ areas.eventMegaFalinks = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaFalinks, item.falinksite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -8029,12 +7434,7 @@ areas.eventMegaGengar = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaGengar, item.gengarite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -8076,12 +7476,7 @@ areas.eventMegaHoundoom = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaHoundoom, item.houndoominite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -8123,12 +7518,7 @@ areas.eventMegaManectric = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaManectric, item.manectite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -8170,12 +7560,7 @@ areas.eventMegaPinsir = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaPinsir, item.pinsirite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -8217,12 +7602,7 @@ areas.eventMegaSharpedo = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaSharpedo, item.sharpedonite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -8266,12 +7646,7 @@ areas.eventMegaDragonite = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaDragonite, item.dragonitite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -8313,12 +7688,7 @@ areas.eventXurkitree = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.xurkitree];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -8355,12 +7725,7 @@ areas.eventNaganadel = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.naganadel];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -8399,12 +7764,7 @@ areas.eventFlutterMane = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.flutterMane];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -8441,12 +7801,7 @@ areas.eventRagingBolt = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.ragingBolt];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -8483,12 +7838,7 @@ areas.eventIronJugulis = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.ironJugulis];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -8525,12 +7875,7 @@ areas.eventIronCrown = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.ironCrown];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -8569,12 +7914,7 @@ areas.eventKyuremWhite = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.kyuremWhite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -8611,12 +7951,7 @@ areas.eventEnamorusTherian = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.enamorusTherian];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -8653,12 +7988,7 @@ areas.eventCalyrexIce = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.calyrexIce];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -8695,12 +8025,7 @@ areas.eventHattereneGmax = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.hattereneGmax];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -8737,12 +8062,7 @@ areas.eventCoalossalGmax = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.coalossalGmax];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -8779,12 +8099,7 @@ areas.eventPikachuGmax = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.pikachuGmax];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -8821,12 +8136,7 @@ areas.eventLaprasGmax = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.laprasGmax];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -8863,12 +8173,7 @@ areas.eventCinderaceGmax = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.cinderaceGmax];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -8905,12 +8210,7 @@ areas.eventUrshifuSingleGmax = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.urshifuSingleGmax];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -8947,12 +8247,7 @@ areas.eventUrshifuRapidGmax = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.urshifuRapidGmax];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -8989,12 +8284,7 @@ areas.eventUltraNecrozma = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.ultraNecrozma];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -9116,12 +8406,7 @@ areas.eventMegaClefable = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaClefable];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -9158,12 +8443,7 @@ areas.eventMegaEelektross = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaEelektross];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -9200,12 +8480,7 @@ areas.eventMegaGlimmora = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaGlimmora];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -9242,12 +8517,7 @@ areas.eventMegaMeganium = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaMeganium];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -9284,12 +8554,7 @@ areas.eventMegaStaraptor = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaStaraptor];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -9326,12 +8591,7 @@ areas.eventMegaTatsugiriStretchy = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaTatsugiriStretchy];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -9370,12 +8630,7 @@ areas.eventMegaAlakazam = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaAlakazam, item.alakazite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -9417,12 +8672,7 @@ areas.eventMegaBarbaracle = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaBarbaracle, item.barbaracite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -9464,12 +8714,7 @@ areas.eventMegaCamerupt = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaCamerupt, item.cameruptite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -9511,12 +8756,7 @@ areas.eventMegaFeraligatr = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaFeraligatr, item.feralitite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -9558,12 +8798,7 @@ areas.eventMegaGlalie = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaGlalie, item.glalitite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -9605,12 +8840,7 @@ areas.eventMegaKangaskhan = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaKangaskhan, item.kangaskhanite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -9652,12 +8882,7 @@ areas.eventMegaMawile = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaMawile, item.mawilite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -9699,12 +8924,7 @@ areas.eventMegaPyroar = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaPyroar, item.pyroarite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -9746,12 +8966,7 @@ areas.eventMegaSlowbro = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaSlowbro, item.slowbronite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -9795,12 +9010,7 @@ areas.eventMegaBaxcalibur = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaBaxcalibur, item.baxcaliburite];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -9842,12 +9052,7 @@ areas.eventCelesteela = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.celesteela];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -9884,12 +9089,7 @@ areas.eventStakataka = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.stakataka];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -9928,12 +9128,7 @@ areas.eventSlitherWing = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.slitherWing];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -9970,12 +9165,7 @@ areas.eventGougingFire = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.gougingFire];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -10012,12 +9202,7 @@ areas.eventIronMoth = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.ironMoth];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -10054,12 +9239,7 @@ areas.eventIronBoulder = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.ironBoulder];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -10098,12 +9278,7 @@ areas.eventKyuremBlack = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.kyuremBlack];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -10140,12 +9315,7 @@ areas.eventZygarde50 = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.zygarde50];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -10182,12 +9352,7 @@ areas.eventZacianCrowned = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.zacianCrowned];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -10224,12 +9389,7 @@ areas.eventCalyrexShadow = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.calyrexShadow];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -10266,12 +9426,7 @@ areas.eventVenusaurGmax = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.venusaurGmax];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -10308,12 +9463,7 @@ areas.eventMeowthGmax = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.meowthGmax];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -10350,12 +9500,7 @@ areas.eventEeveeGmax = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.eeveeGmax];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -10392,12 +9537,7 @@ areas.eventInteleonGmax = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.inteleonGmax];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -10434,12 +9574,7 @@ areas.eventAppletunGmax = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.appletunGmax];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -10476,12 +9611,7 @@ areas.eventGrimmsnarlGmax = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.grimmsnarlGmax];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -10520,12 +9650,7 @@ areas.eventMegaRayquaza = {
 
     // 2. O reward real calcula as chances separadas na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
         
-        // Se quem estiver chamando for a interface gráfica, mostra sempre os dois prêmios estáveis na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.megaRayquaza];
-        }
         
         // Sistema de loot real pós-batalha
         const nishLoot = [];
@@ -12196,12 +11321,7 @@ areas.dimensionRaid1 = {
     displayReward: [pkmn.nihilego],
     // 2. O reward real calcula a chance na hora do loot pós-batalha
     get reward() {
-        const stack = new Error().stack || "";
 
-        // Se quem estiver chamando for a interface gráfica, mostra sempre o prêmio estável na tela
-        if (stack.includes("tooltip") || stack.includes("draw") || stack.includes("menu") || stack.includes("display")) {
-            return [pkmn.nihilego];
-        }
 
         // Sistema de loot real pós-batalha
         const nishLoot = [];
