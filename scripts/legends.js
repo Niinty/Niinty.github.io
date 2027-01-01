@@ -2194,7 +2194,7 @@ var _legendsTimerInterval = null;
 
 function openLegendsMenu() {
     _legendsCurrentRegion = null;
-    _openLegendsScreen("Legends", _buildRegionTickets());
+    _openLegendsScreen("Lendários", _buildRegionTickets());
 }
 
 function openLegendsRegion(regionId) {
@@ -2250,7 +2250,7 @@ function _buildRegionTickets() {
             '<span class="hitbox"></span>' +
             '<div class="explore-ticket-left">' +
                 '<span class="legends-name">' + region.name + '</span>' +
-                '<strong>' + (soon ? 'Coming soon' : list.length + ' Legendaries' + (active ? ' · ' + active + ' unlocked' : '')) + '</strong>' +
+                '<strong>' + (soon ? 'Em breve' : list.length + ' Lendários' + (active ? ' · ' + active + ' unlocked' : '')) + '</strong>' +
             '</div>' +
             '<div class="explore-ticket-right legends-ticket-right">' +
                 (soon ? '' : '<div class="explore-ticket-bg"></div><img class="explore-ticket-sprite sprite-trim" src="' + _legendSprite(list[0].id) + '">') +
@@ -2348,13 +2348,13 @@ function _showLegendUnlockConfirm(legendId) {
     var have     = _getApricornCount();
 
     if (have < legend.unlockCost) {
-        _showLegendToast("Not enough Black Apricorns (need " + legend.unlockCost + ", have " + have + ")", "error");
+        _showLegendToast("Black Apricorns insuficientes (precisa de " + legend.unlockCost + ", você tem " + have + ")", "error");
         return;
     }
 
     // A tela continua aberta por baixo: fechar o aviso devolve para a região
     document.getElementById("tooltipTop").style.display = "none";
-    document.getElementById("tooltipTitle").innerHTML = "Legends";
+    document.getElementById("tooltipTitle").innerHTML = "Lendários";
     document.getElementById("tooltipMid").innerHTML = `
         <div style="display:flex; flex-direction:column; align-items:center; gap:10px; padding:10px 0">
             <img src="img/pkmn/sprite/${legendId}.png" style="width:64px; image-rendering:pixelated">
@@ -2362,7 +2362,7 @@ function _showLegendUnlockConfirm(legendId) {
             <div style="font-size:0.85rem; opacity:0.8; text-align:center">
                 Spend <strong>${legend.unlockCost} Black Apricorn(s)</strong> to unlock ${pkmnName} for <strong>72 hours</strong>?
             </div>
-            <div style="font-size:0.8rem; opacity:0.6">You have: ${have} Black Apricorn(s)</div>
+            <div style="font-size:0.8rem; opacity:0.6">Você tem: ${have} Black Apricorn(s)</div>
         </div>
     `;
     document.getElementById("tooltipBottom").innerHTML = `
@@ -2389,7 +2389,7 @@ function _confirmLegendUnlock(legendId) {
         else openLegendsMenu();
         _showLegendToast(pkmnName + " unlocked for 72 hours!", "success");
     } else {
-        _showLegendToast("Could not unlock. Check your Black Apricorns.", "error");
+        _showLegendToast("Não foi possível desbloquear. Confira suas Black Apricorns.", "error");
     }
 }
 

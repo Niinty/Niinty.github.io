@@ -4,102 +4,102 @@ const field = {}
 
 //positive
 field.simpleAura = {
-    info : function() { return `All of your Pokemon gain <strong data-ability="${ability.simple.id}" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("normal")}">${format(ability.simple.id)}</strong></strong>`},
+    info : function() { return `Todos os seus Pokémon ganham <strong data-ability="${ability.simple.id}" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("normal")}">${format(ability.simple.id)}</strong></strong>`},
     tier: 1
 }
 
 field.moodyAura = {
-    info : function() { return `All of your Pokemon gain <strong data-ability="${ability.moody.id}" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("normal")}">${format(ability.simple.id)}</strong></strong>`},
+    info : function() { return `Todos os seus Pokémon ganham <strong data-ability="${ability.moody.id}" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("normal")}">${format(ability.simple.id)}</strong></strong>`},
     tier: 1
 }
 
 field.serendipity = {
-    info : function() { return `Your hit effects are twice as likely to happen`},
+    info : function() { return `Seus efeitos ao acertar têm o dobro de chance`},
     tier: 1
 }
 
 field.harshSun = {
-    info : function() { return `Permanent <strong data-buff="sunny" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("fire")}">Sunny</strong></strong> weather`},
+    info : function() { return `Clima <strong data-buff="sunny" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("fire")}">Sunny</strong></strong> permanente`},
     tier: 1
 }
 
 field.thickFog = {
-    info : function() { return `Permanent <strong data-buff="foggy" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("ghost")}">Foggy</strong></strong> weather`},
+    info : function() { return `Clima <strong data-buff="foggy" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("ghost")}">Foggy</strong></strong> permanente`},
     tier: 1
 }
 
 field.fierceHail = {
-    info : function() { return `Permanent <strong data-buff="hail" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("ice")}">Hail</strong></strong> weather`},
+    info : function() { return `Clima <strong data-buff="hail" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("ice")}">Hail</strong></strong> permanente`},
     tier: 1
 }
 
 field.coarseSandstorm = {
-    info : function() { return `Permanent <strong data-buff="sandstorm" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("ground")}">Sandstorm</strong></strong> weather`},
+    info : function() { return `Clima <strong data-buff="sandstorm" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("ground")}">Sandstorm</strong></strong> permanente`},
     tier: 1
 }
 
 field.heavyRain = {
-    info : function() { return `Permanent <strong data-buff="rainy" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("water")}">Rainy</strong></strong> weather`},
+    info : function() { return `Clima <strong data-buff="rainy" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("water")}">Rainy</strong></strong> permanente`},
     tier: 1
 }
 
 field.mistyField = {
-    info : function() { return `Permanent <strong data-buff="mistyTerrain" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("psychic")}">Misty Terrain</strong></strong> weather`},
+    info : function() { return `Clima <strong data-buff="mistyTerrain" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("psychic")}">Misty Terrain</strong></strong> permanente`},
     tier: 1
 }
 
 field.grassyField = {
-    info : function() { return `Permanent <strong data-buff="grassyTerrain" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("grass")}">Grassy Terrain</strong></strong> weather`},
+    info : function() { return `Clima <strong data-buff="grassyTerrain" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("grass")}">Grassy Terrain</strong></strong> permanente`},
     tier: 1
 }
 
 field.electricField = {
-    info : function() { return `Permanent <strong data-buff="electricTerrain" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("electric")}">Electric Terrain</strong></strong> weather`},
+    info : function() { return `Clima <strong data-buff="electricTerrain" ><strong  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor("electric")}">Electric Terrain</strong></strong> permanente`},
     tier: 1
 }
 
 
 //neutral, can be both negative, or positive depending on the user
 field.trickField = {
-    info : function() { return `Slower Pokemon become faster, faster Pokemon become slower`},
+    info : function() { return `Os Pokémon lentos ficam rápidos e os rápidos ficam lentos`},
     tier: 2
 }
  
 field.reverseField = {
-    info : function() { return `Type weaknesses and strengths are reversed`},
+    info : function() { return `Fraquezas e vantagens de tipo são invertidas`},
     tier: 2,
     chance: 0.5
 }
 
 field.averageTime = {
-    info : function() { return `All moves execute at the default speed (2s)`},
+    info : function() { return `Todos os golpes usam a velocidade padrão (2s)`},
     tier: 2
 }
 
 field.noMercy = {
-    info : function() { return `Type-immune damage is now resisted instead of ignored`},
+    info : function() { return `Imunidades de tipo viram resistências`},
     tier: 2
 }
 
 //Negative, but not maiming enough to consider using other pokemon
 
 field.deltaStream = {
-    info : function() { return `Weather changes are disabled`},
+    info : function() { return `O clima não pode ser mudado`},
     tier: 3
 }
 
 field.stealthRocks = {
-    info : function() { return `Switching Pokemon deal damage`},
+    info : function() { return `Trocar de Pokémon causa dano`},
     tier: 3
 }
 
 field.heavyWeather = {
-    info : function() { return `If an active team Pokemon typing does not match the current Weather, deal periodic damage`},
+    info : function() { return `Pokémon em campo cujo tipo não combina com o clima sofrem dano periódico`},
     tier: 3
 }
 
 field.ironBody = {
-    info : function() { return `Super-effective damage on the enemy Pokemon is reduced to neutral`},
+    info : function() { return `Dano super efetivo no inimigo vira neutro`},
     tier: 3
 }
 
@@ -108,28 +108,28 @@ field.ironBody = {
 
 //negative, maiming enough to considering using other pokemon
 field.wonderWard = {
-    info : function() { return `Non super-effective damage dealt to the enemy is reduced by 80%`},
+    info : function() { return `Dano não super efetivo no inimigo é reduzido em 80%`},
     tier: 4
 }
 
 field.neutralisingGas = {
-    info : function() { return `Abilities are disabled`},
+    info : function() { return `Habilidades desativadas`},
     tier: 4
 }
 
 
 field.weakeningCurse = {
-    info : function() { return `Physical damage dealt to the enemy is halved`},
+    info : function() { return `Dano físico contra o inimigo é reduzido à metade`},
     tier: 4
 }
 
 field.fatiguingCurse = {
-    info : function() { return `Special damage dealt to the enemy is halved`},
+    info : function() { return `Dano especial contra o inimigo é reduzido à metade`},
     tier: 4
 }
 
 field.unnerve = {
-    info : function() { return `Items are disabled`},
+    info : function() { return `Itens desativados`},
     tier: 4
 }
 
@@ -144,109 +144,109 @@ field.unnerve = {
 
 
 field.firePledge = {
-    info : function() { return `Pokemon with no Fire-type can't participate`},
+    info : function() { return `Só Pokémon do tipo Fire podem participar`},
     tier: 4,
     chance: 0
 }
 
 field.fightingPledge = {
-    info : function() { return `Pokemon with no Fighting-type can't participate`},
+    info : function() { return `Só Pokémon do tipo Fighting podem participar`},
     tier: 4,
     chance: 0
 }
 
 field.darkPledge = {
-    info : function() { return `Pokemon with no Dark-type can't participate`},
+    info : function() { return `Só Pokémon do tipo Dark podem participar`},
     tier: 4,
     chance: 0
 }
 
 field.dragonPledge = {
-    info : function() { return `Pokemon with no Dragon-type can't participate`},
+    info : function() { return `Só Pokémon do tipo Dragon podem participar`},
     tier: 4,
     chance: 0
 }
 
 field.fairyPledge = {
-    info : function() { return `Pokemon with no Fairy-type can't participate`},
+    info : function() { return `Só Pokémon do tipo Fairy podem participar`},
     tier: 4,
     chance: 0
 }
 
 field.rockPledge = {
-    info : function() { return `Pokemon with no Rock-type can't participate`},
+    info : function() { return `Só Pokémon do tipo Rock podem participar`},
     tier: 4,
     chance: 0
 }
 
 field.electricPledge = {
-    info : function() { return `Pokemon with no Electric-type can't participate`},
+    info : function() { return `Só Pokémon do tipo Electric podem participar`},
     tier: 4,
     chance: 0
 }
 
 field.steelPledge = {
-    info : function() { return `Pokemon with no Steel-type can't participate`},
+    info : function() { return `Só Pokémon do tipo Steel podem participar`},
     tier: 4,
     chance: 0
 }
 
 field.grassPledge = {
-    info : function() { return `Pokemon with no Grass-type can't participate`},
+    info : function() { return `Só Pokémon do tipo Grass podem participar`},
     tier: 4,
     chance: 0
 }
 
 field.waterPledge = {
-    info : function() { return `Pokemon with no Water-type can't participate`},
+    info : function() { return `Só Pokémon do tipo Water podem participar`},
     tier: 4,
     chance: 0
 }
 
 field.IcePledge = {
-    info : function() { return `Pokemon with no Ice-type can't participate`},
+    info : function() { return `Só Pokémon do tipo Ice podem participar`},
     tier: 4,
     chance: 0
 }
 
 field.poisonPledge = {
-    info : function() { return `Pokemon with no Poison-type can't participate`},
+    info : function() { return `Só Pokémon do tipo Poison podem participar`},
     tier: 4,
     chance: 0
 }
 
 field.flyingPledge = {
-    info : function() { return `Pokemon with no Flying-type can't participate`},
+    info : function() { return `Só Pokémon do tipo Flying podem participar`},
     tier: 4,
     chance: 0
 }
 
 field.normalPledge = {
-    info : function() { return `Pokemon with no Normal-type can't participate`},
+    info : function() { return `Só Pokémon do tipo Normal podem participar`},
     tier: 4,
     chance: 0
 }
 
 field.bugPledge = {
-    info : function() { return `Pokemon with no Bug-type can't participate`},
+    info : function() { return `Só Pokémon do tipo Bug podem participar`},
     tier: 4,
     chance: 0
 }
 
 field.groundPledge = {
-    info : function() { return `Pokemon with no Ground-type can't participate`},
+    info : function() { return `Só Pokémon do tipo Ground podem participar`},
     tier: 4,
     chance: 0
 }
 
 field.ghostPledge = {
-    info : function() { return `Pokemon with no Ghost-type can't participate`},
+    info : function() { return `Só Pokémon do tipo Ghost podem participar`},
     tier: 4,
     chance: 0
 }
 
 field.psychicPledge = {
-    info : function() { return `Pokemon with no Psychic-type can't participate`},
+    info : function() { return `Só Pokémon do tipo Psychic podem participar`},
     tier: 4,
     chance: 0
 }
@@ -266,51 +266,51 @@ const skill = {}
 
 
 skill.ironWill = {
-    info : function() { return `Increase Defense by 100% for 15 turns`},
+    info : function() { return `Aumenta o Defense em 100% por 15 turnos`},
     effect : function () { moveBuff("wild","defup2",undefined,15) }
 }
 
 skill.ironSpirit = {
-    info : function() { return `Increase Special Defense by 100% for 15 turns`},
+    info : function() { return `Aumenta o Special Defense em 100% por 15 turnos`},
     effect : function () { moveBuff("wild","sdefup2",undefined,15) }
 }
 
 skill.omniboost = {
-    info : function() { return `Increase all Stats by 50% for 10 turns`},
+    info : function() { return `Aumenta todos os status em 50% por 10 turnos`},
     effect : function () { moveBuff("wild","defup1",undefined,10); moveBuff("wild","sdefup1",undefined,10); moveBuff("wild","speup1",undefined,10); moveBuff("wild","atkup1",undefined,10); moveBuff("wild","satkup1",undefined,10); }
 }
 
 
 
 skill.electroblast = {
-    info : function() { return `Inflict ${tagParalysis} on your entire team for 10 turns`},
+    info : function() { return `Causa ${tagParalysis} no seu time inteiro por 10 turnos`},
     effect : function () { moveBuff("wild",'paralysis',"team",10) }
 }
 
 skill.pyroblast = {
-    info : function() { return `Inflict ${tagBurn} on your entire team for 15 turns`},
+    info : function() { return `Causa ${tagBurn} no seu time inteiro por 15 turnos`},
     effect : function () { moveBuff("wild",'burn',"team",15) }
 }
 
 skill.cryoblast = {
-    info : function() { return `Inflict ${tagFreeze} on your entire team for 10 turns`},
+    info : function() { return `Causa ${tagFreeze} no seu time inteiro por 10 turnos`},
     effect : function () { moveBuff("wild",'freeze',"team",15) }
 }
 
 skill.toxiblast = {
-    info : function() { return `Inflict ${tagPoisoned} on your entire team for 15 turns`},
+    info : function() { return `Causa ${tagPoisoned} no seu time inteiro por 15 turnos`},
     effect : function () { moveBuff("wild",'poisoned',"team",15) }
 }
 
 
 
 skill.suddenDeath = {
-    info : function() { return `Faints your currently active Pokemon`},
+    info : function() { return `Seu Pokémon em campo desmaia`},
     effect : function () { pkmn[ team[exploreActiveMember].pkmn.id ].playerHp = 0; updateTeamPkmn() }
 }
 
 skill.demoralisingRoar = {
-    info : function() { return `Removes all team buffs`},
+    info : function() { return `Remove todos os bônus do time`},
     effect : function () {
     for (const slot in team) {
     for (const i in team[slot].buffs){
@@ -2021,7 +2021,7 @@ areas.sinnohUndergroundI = {
     type: `dungeon`,
     background : `cave`,
     level : wildAreaLevel2,
-    unlockDescription : `Defeat Gym Leader Brock in Ginásios to unlock`,
+    unlockDescription : `Vença Gym Leader Brock em Ginásios para desbloquear`,
     unlockRequirement : function() { return areas.vsBugCatcherMilo.defeated },
     icon: item.waterStone,
     spawns: {
@@ -2038,7 +2038,7 @@ areas.beginnerDojoI = {
     type: `dungeon`,
     background : `gym`,
     level : wildAreaLevel2,
-    unlockDescription : `Defeat Milo in VS to unlock`,
+    unlockDescription : `Vença Milo no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsBugCatcherMilo.defeated },
     icon: item.tmDummy,
     spawns: {
@@ -2054,7 +2054,7 @@ areas.advancedDojoI = {
     rotation : 1,
     type: `dungeon`,
     background : `gym`,
-    unlockDescription : `Defeat Aaron in VS to unlock`,
+    unlockDescription : `Vença Aaron no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsSchoolKidAaron.defeated },
     level : wildAreaLevel3,
     icon: item.tmDummy,
@@ -2071,7 +2071,7 @@ areas.expertDojoI = {
     rotation : 1,
     type: `dungeon`,
     background : `gym`,
-    unlockDescription : `Defeat Swimmer Dan in VS to unlock`,
+    unlockDescription : `Vença Swimmer Dan no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsSwimmerDan.defeated },
     level : wildAreaLevel4,
     icon: item.tmDummy,
@@ -2089,7 +2089,7 @@ areas.victoryRoadI = {
     type: `dungeon`,
     background : `town`,
     level : wildAreaLevel5,
-    unlockDescription : `Defeat Elite Trainer Cynthia in VS to unlock`,
+    unlockDescription : `Vença Elite Trainer Cynthia no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsEliteTrainerCynthia.defeated },
     icon: item.lightClay,
     spawns: {
@@ -2107,7 +2107,7 @@ areas.glisteringCaveI = {
     background : `iceCave`,
     level : 95,
     difficulty: 5,
-    unlockDescription : `Defeat Ultra Entity Lusamine in VS to unlock`,
+    unlockDescription : `Vença Ultra Entity Lusamine no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsUltraEntityLusamine.defeated },
     icon: item.bugGem,
     spawns: {
@@ -2125,7 +2125,7 @@ areas.sunkenTempleI = {
     background : `trench`,
     level : 100,
     difficulty: 5,
-    unlockDescription : `Defeat Pokemon Professor Oak in VS to unlock`,
+    unlockDescription : `Vença Pokemon Professor Oak no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsPokemonProfessorOak.defeated },
     icon: item.darkiniumZ,
     spawns: {
@@ -2145,7 +2145,7 @@ areas.sinnohUndergroundII = {
     type: `dungeon`,
     background : `cave`,
     level : wildAreaLevel2,
-    unlockDescription : `Defeat Milo in VS to unlock`,
+    unlockDescription : `Vença Milo no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsBugCatcherMilo.defeated },
     icon: item.leafStone,
     spawns: {
@@ -2161,7 +2161,7 @@ areas.beginnerDojoII = {
     rotation : 2,
     type: `dungeon`,
     background : `gym`,
-    unlockDescription : `Defeat Milo in VS to unlock`,
+    unlockDescription : `Vença Milo no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsBugCatcherMilo.defeated },
     level : wildAreaLevel2,
     icon: item.tmDummy,
@@ -2179,7 +2179,7 @@ areas.advancedDojoII = {
     type: `dungeon`,
     background : `gym`,
     level : wildAreaLevel3,
-    unlockDescription : `Defeat Aaron in VS to unlock`,
+    unlockDescription : `Vença Aaron no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsSchoolKidAaron.defeated },
     icon: item.tmDummy,
     spawns: {
@@ -2195,7 +2195,7 @@ areas.expertDojoII = {
     rotation : 2,
     type: `dungeon`,
     background : `gym`,
-    unlockDescription : `Defeat Swimmer Dan in VS to unlock`,
+    unlockDescription : `Vença Swimmer Dan no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsSwimmerDan.defeated },
     level : wildAreaLevel4,
     icon: item.tmDummy,
@@ -2213,7 +2213,7 @@ areas.victoryRoadII = {
     type: `dungeon`,
     background : `town`,
     level : wildAreaLevel5,
-    unlockDescription : `Defeat Elite Trainer Cynthia in VS to unlock`,
+    unlockDescription : `Vença Elite Trainer Cynthia no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsEliteTrainerCynthia.defeated },
     icon: item.mentalHerb,
     spawns: {
@@ -2231,7 +2231,7 @@ areas.glisteringCaveII = {
     background : `iceCave`,
     level : 95,
     difficulty: 5,
-    unlockDescription : `Defeat Ultra Entity Lusamine in VS to unlock`,
+    unlockDescription : `Vença Ultra Entity Lusamine no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsUltraEntityLusamine.defeated },
     icon: item.fireGem,
     spawns: {
@@ -2249,7 +2249,7 @@ areas.sunkenTempleII = {
     background : `trench`,
     level : 100,
     difficulty: 5,
-    unlockDescription : `Defeat Pokemon Professor Oak in VS to unlock`,
+    unlockDescription : `Vença Pokemon Professor Oak no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsPokemonProfessorOak.defeated },
     icon: item.flyiniumZ,
     spawns: {
@@ -2268,7 +2268,7 @@ areas.sinnohUndergroundIII = {
     type: `dungeon`,
     background : `cave`,
     level : wildAreaLevel2,
-    unlockDescription : `Defeat Milo in to unlock`,
+    unlockDescription : `Vença Milo no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsBugCatcherMilo.defeated },
     icon: item.fireStone,
     spawns: {
@@ -2284,7 +2284,7 @@ areas.beginnerDojoIII = {
     rotation : 3,
     type: `dungeon`,
     background : `gym`,
-    unlockDescription : `Defeat Milo in VS to unlock`,
+    unlockDescription : `Vença Milo no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsBugCatcherMilo.defeated },
     level : wildAreaLevel2,
     icon: item.tmDummy,
@@ -2301,7 +2301,7 @@ areas.advancedDojoIII = {
     rotation : 3,
     type: `dungeon`,
     background : `gym`,
-    unlockDescription : `Defeat Aaron in VS to unlock`,
+    unlockDescription : `Vença Aaron no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsSchoolKidAaron.defeated },
     level : wildAreaLevel3,
     icon: item.tmDummy,
@@ -2319,7 +2319,7 @@ areas.expertDojoIII = {
     type: `dungeon`,
     background : `gym`,
     level : wildAreaLevel4,
-    unlockDescription : `Defeat Swimmer Dan in VS to unlock`,
+    unlockDescription : `Vença Swimmer Dan no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsSwimmerDan.defeated },
     icon: item.tmDummy,
     spawns: {
@@ -2337,7 +2337,7 @@ areas.victoryRoadIII = {
     type: `dungeon`,
     background : `town`,
     level : wildAreaLevel5,
-    unlockDescription : `Defeat Elite Trainer Cynthia in VS to unlock`,
+    unlockDescription : `Vença Elite Trainer Cynthia no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsEliteTrainerCynthia.defeated },
     icon: item.eviolite,
     spawns: {
@@ -2355,7 +2355,7 @@ areas.glisteringCaveIII = {
     background : `iceCave`,
     level : 95,
     difficulty: 5,
-    unlockDescription : `Defeat Ultra Entity Lusamine in VS to unlock`,
+    unlockDescription : `Vença Ultra Entity Lusamine no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsUltraEntityLusamine.defeated },
     icon: item.normalGem,
     spawns: {
@@ -2376,7 +2376,7 @@ areas.sunkenTempleIII = {
     background : `trench`,
     level : 100,
     difficulty: 5,
-    unlockDescription : `Defeat Pokemon Professor Oak in VS to unlock`,
+    unlockDescription : `Vença Pokemon Professor Oak no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsPokemonProfessorOak.defeated },
     icon: item.flyiniumZ,
     spawns: {
@@ -2441,7 +2441,7 @@ areas.summitOfSeasons = {
     level : 90,
     icon: pkmn.luxray,
     uncatchable: true,
-    unlockDescription : `Defeat Elite Trainer Cynthia in VS to unlock`,
+    unlockDescription : `Vença Elite Trainer Cynthia no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsEliteTrainerCynthia.defeated },
     spawns: {
         common : [pkmn.luxray,pkmn.avalugg,pkmn.houndoom,pkmn.marowak],
@@ -2462,7 +2462,7 @@ areas.ceruleanCave = {
     icon: pkmn.golem,
     difficulty: 5,
     uncatchable: true,
-    unlockDescription : `Defeat Team Leader Giovanni in VS to unlock`,
+    unlockDescription : `Vença Team Leader Giovanni no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsTeamLeaderGiovanni.defeated },
     spawns: {
         common : [pkmn.golem,pkmn.megaGarchomp,pkmn.crobat,pkmn.chansey],
@@ -4169,7 +4169,7 @@ areas.articSummit = {
     type: `event`,
     background : `snow`,
     uncatchable: true,
-    unlockDescription : `Defeat Elite Trainer Cynthia in VS to unlock`,
+    unlockDescription : `Vença Elite Trainer Cynthia no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsEliteTrainerCynthia.defeated },
     level : 90,
     icon: pkmn.beartic,
@@ -4188,7 +4188,7 @@ areas.fierySummit = {
     background : `volcano`,
     level : 90,
     uncatchable: true,
-    unlockDescription : `Defeat Elite Trainer Cynthia in VS to unlock`,
+    unlockDescription : `Vença Elite Trainer Cynthia no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsEliteTrainerCynthia.defeated },
     icon: pkmn.houndoom,
     spawns: {
@@ -4229,7 +4229,7 @@ areas.primitiveGrove = {
     level : 90,
     icon: pkmn.yanmega,
     uncatchable: true,
-    unlockDescription : `Defeat Elite Trainer Cynthia in VS to unlock`,
+    unlockDescription : `Vença Elite Trainer Cynthia no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsEliteTrainerCynthia.defeated },
     spawns: {
         common : [pkmn.haxorus,pkmn.aerodactyl,pkmn.rampardos,pkmn.yanmega],
@@ -4268,7 +4268,7 @@ areas.primalFissure = {
     icon: pkmn.salamence,
     difficulty: 5,
     uncatchable: true,
-    unlockDescription : `Defeat Team Leader Giovanni in VS to unlock`,
+    unlockDescription : `Vença Team Leader Giovanni no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsTeamLeaderGiovanni.defeated },
     spawns: {
         common : [pkmn.tyranitar,pkmn.salamence,pkmn.garchomp,pkmn.heatran],
@@ -5830,7 +5830,7 @@ areas.ancientTomb = {
     level : 90,
     icon: pkmn.rhyperior,
     uncatchable: true,
-    unlockDescription : `Defeat Elite Trainer Cynthia in VS to unlock`,
+    unlockDescription : `Vença Elite Trainer Cynthia no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsEliteTrainerCynthia.defeated },
     spawns: {
         common : [pkmn.tyranitar,pkmn.rhyperior,pkmn.flygon,pkmn.garchomp],
@@ -5851,7 +5851,7 @@ areas.steelTomb = {
     icon: pkmn.metagross,
     difficulty: 5,
     uncatchable: true,
-    unlockDescription : `Defeat Master Trainer Geeta in VS to unlock`,
+    unlockDescription : `Vença Master Trainer Geeta no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsMasterTrainerGeeta.defeated },
     spawns: {
         common : [pkmn.metagross,pkmn.bastiodon,pkmn.excadrill,pkmn.aggron],
@@ -7530,7 +7530,7 @@ areas.aetherHeadquarters = {
     level : 90,
     icon: pkmn.golisopod,
     uncatchable: true,
-    unlockDescription : `Defeat Elite Trainer Cynthia in VS to unlock`,
+    unlockDescription : `Vença Elite Trainer Cynthia no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsEliteTrainerCynthia.defeated },
     spawns: {
         common : [pkmn.golisopod,pkmn.drampa,pkmn.kommoo,pkmn.crabominable],
@@ -7550,7 +7550,7 @@ areas.wormholeSpace = {
     icon: pkmn.porygonZ,
     difficulty: 5,
     uncatchable: true,
-    unlockDescription : `Defeat Master Trainer Geeta in VS to unlock`,
+    unlockDescription : `Vença Master Trainer Geeta no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsMasterTrainerGeeta.defeated },
     spawns: {
         common : [pkmn.goodra,pkmn.porygonZ,pkmn.dusknoir,pkmn.starmie],
@@ -9039,7 +9039,7 @@ areas.protonCity = {
     level : 90,
     icon: pkmn.porygonZ,
     uncatchable: true,
-    unlockDescription : `Defeat Elite Trainer Cynthia in VS to unlock`,
+    unlockDescription : `Vença Elite Trainer Cynthia no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsEliteTrainerCynthia.defeated },
     spawns: {
         common : [pkmn.porygonZ,pkmn.klinklang,pkmn.magnezone,pkmn.garchomp],
@@ -9079,7 +9079,7 @@ areas.fusionPlant = {
     icon: pkmn.aggron,
     difficulty: 5,
     uncatchable: true,
-    unlockDescription : `Defeat Master Trainer Geeta in VS to unlock`,
+    unlockDescription : `Vença Master Trainer Geeta no VS para desbloquear`,
     unlockRequirement : function() { return areas.vsMasterTrainerGeeta.defeated },
     spawns: {
         common : [pkmn.aggron,pkmn.megaManectric,pkmn.lucario,pkmn.bellibolt],
@@ -11394,7 +11394,7 @@ areas.vsUltraEntityLusamine = {
         document.getElementById("tooltipMid").innerHTML = `
         <div class="genetics-overview-tags" >
         <div style="filter:hue-rotate(100deg)" >Tier IV Event Raids unlocked</div>
-        <div style="filter:hue-rotate(300deg)" >Master League is now available in the Battle Frontier</div>
+        <div style="filter:hue-rotate(300deg)" >A Master League já está disponível na Battle Frontier</div>
         <div style="filter:hue-rotate(0deg)" >New Dungeon: Glistering Cave</div>
         </div>
         `
@@ -11511,8 +11511,8 @@ areas.vsLegendTrainerBrendan = {
         document.getElementById("tooltipBottom").style.display = `none`
         document.getElementById("tooltipMid").innerHTML = `
         <div class="genetics-overview-tags" >
-        <div style="filter:hue-rotate(100deg)" >Apricorn exchange is now available in the Poke-Mart</div>
-        <div style="filter:hue-rotate(300deg)" >Restaurant is now available in the Poke-Mart</div>
+        <div style="filter:hue-rotate(100deg)" >A troca de Apricorns já está disponível na Loja</div>
+        <div style="filter:hue-rotate(300deg)" >O Restaurante já está disponível na Loja</div>
         <div style="filter:hue-rotate(200deg)" >Mega-Dimension unlocked</div>
         <div style="filter:hue-rotate(50deg)" >Nature Training unlocked</div>
         </div>
@@ -12866,17 +12866,17 @@ for (const i in areas){
     if (areas[i].trainer) areas[i].defeated = false
 
     if (areas[i].type == "wild" && areas[i].level == wildAreaLevel2) {
-        areas[i].unlockDescription = `Defeat Milo in VS s to unlock`
+        areas[i].unlockDescription = `Vença Milo no VS para desbloquear`
         areas[i].unlockRequirement = function() { return areas.vsBugCatcherMilo.defeated }
     }
 
     if (areas[i].type == "wild" && areas[i].level == wildAreaLevel3) {
-        areas[i].unlockDescription = `Defeat Aaron in VS to unlock`
+        areas[i].unlockDescription = `Vença Aaron no VS para desbloquear`
         areas[i].unlockRequirement = function() { return areas.vsSchoolKidAaron.defeated }
     }
 
     if (areas[i].type == "wild" && areas[i].level == wildAreaLevel4) {
-        areas[i].unlockDescription = `Defeat Toshiro in VS to unlock`
+        areas[i].unlockDescription = `Vença Toshiro no VS para desbloquear`
         areas[i].unlockRequirement = function() { return areas.vsVeteranToshiro.defeated }
     }
 

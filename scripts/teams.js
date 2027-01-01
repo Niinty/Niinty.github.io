@@ -88,7 +88,7 @@ function updatePreviewTeam(){
         document.getElementById(`pokedex-menu`).scrollTop = 0
         dexTeamSelect = i
         document.getElementById("pokedex-filters-title").style.display = "flex"
-        document.getElementById("pokedex-filters-title").innerHTML = `Select a Pokemon to add to the team`
+        document.getElementById("pokedex-filters-title").innerHTML = `Escolha um Pokémon para o time`
         document.getElementById(`team-menu`).style.display = "none"
         setTimeout(() => {
         updatePokedex()    
@@ -130,8 +130,8 @@ function updatePreviewTeam(){
 
 
 
-    let pkmnName = `${format(currentTeam[i].pkmn)} ${nameTag} <span class="explore-pkmn-level" id="explore-${i}-lvl">lvl ${pkmn[ currentTeam[i].pkmn ].level}</span>`
-    if (pkmn[currentTeam[i].pkmn].shiny) pkmnName = `${format(currentTeam[i].pkmn)} ${nameTag} <span style="color:#FF4671;">✦</span> <span class="explore-pkmn-level" id="explore-${i}-lvl">lvl ${pkmn[ currentTeam[i].pkmn ].level}</span>`
+    let pkmnName = `${format(currentTeam[i].pkmn)} ${nameTag} <span class="explore-pkmn-level" id="explore-${i}-lvl">Nv ${pkmn[ currentTeam[i].pkmn ].level}</span>`
+    if (pkmn[currentTeam[i].pkmn].shiny) pkmnName = `${format(currentTeam[i].pkmn)} ${nameTag} <span style="color:#FF4671;">✦</span> <span class="explore-pkmn-level" id="explore-${i}-lvl">Nv ${pkmn[ currentTeam[i].pkmn ].level}</span>`
 
     let pkmnSprite = `<img class="sprite-trim" src="img/pkmn/sprite/${currentTeam[i].pkmn}.png" id="explore-team-member-${i}-sprite">`
     if (pkmn[currentTeam[i].pkmn].shiny) pkmnSprite = `<img class="sprite-trim" src="img/pkmn/shiny/${currentTeam[i].pkmn}.png" id="explore-team-member-${i}-sprite">`
@@ -205,7 +205,7 @@ function updatePreviewTeam(){
         </div>
         <div class="explore-header-infobox">
         <div class="explore-header-hpbox">
-        <span style="color: white;">Add Pokemon</span>
+        <span style="color: white;">Adicionar Pokémon</span>
         </div>
         <div class="explore-header-moves" id="explore-team-member-${i}-moves-preview">
         </div>
@@ -318,7 +318,7 @@ function injectPreviewTeam(){
         document.getElementById("tooltipTop").style.display = "none"
         document.getElementById("tooltipBottom").style.display = "none"
         document.getElementById("tooltipTitle").innerHTML = `Banned Pokemon`
-        document.getElementById("tooltipMid").innerHTML = `One or more Pokemon in the current team do not met the division restrictions of the current league`
+        document.getElementById("tooltipMid").innerHTML = `Um ou mais Pokémon do time não respeitam a divisão desta liga`
         openTooltip()
         return
     }
@@ -327,7 +327,7 @@ function injectPreviewTeam(){
         document.getElementById("tooltipTop").style.display = "none"
         document.getElementById("tooltipBottom").style.display = "none"
         document.getElementById("tooltipTitle").innerHTML = `Restricted Pokemon`
-        document.getElementById("tooltipMid").innerHTML = `One or more Pokemon in the current team cannot be used as per Nuzlocke restrictions`
+        document.getElementById("tooltipMid").innerHTML = `Um ou mais Pokémon do time não podem ser usados pelas regras Nuzlocke`
         openTooltip()
         return
     }
@@ -353,7 +353,7 @@ function injectPreviewTeam(){
         document.getElementById("tooltipTop").style.display = "none"
         document.getElementById("tooltipBottom").style.display = "none"
         document.getElementById("tooltipTitle").innerHTML = `Restricted Moves`
-        document.getElementById("tooltipMid").innerHTML = `One or more Pokemon in the current team have multiple restricted moves (${restrictedIcon}) equipped`
+        document.getElementById("tooltipMid").innerHTML = `Um ou mais Pokémon do time têm vários golpes restritos (${restrictedIcon}) equipados`
         openTooltip()
         return
     }
@@ -372,7 +372,7 @@ function injectPreviewTeam(){
         document.getElementById("tooltipTop").style.display = "none"
         document.getElementById("tooltipBottom").style.display = "none"
         document.getElementById("tooltipTitle").innerHTML = `Restricted Z Moves`
-        document.getElementById("tooltipMid").innerHTML = `Multiple Z-Crystals cannot be equiped in a single team`
+        document.getElementById("tooltipMid").innerHTML = `Só um Z-Crystal por time`
         openTooltip()
         return
     }
@@ -398,7 +398,7 @@ function injectPreviewTeam(){
         document.getElementById("tooltipTop").style.display = "none"
         document.getElementById("tooltipBottom").style.display = "none"
         document.getElementById("tooltipTitle").innerHTML = `Baton Pass Clause`
-        document.getElementById("tooltipMid").innerHTML = `You can only have one Baton Pass in your team`
+        document.getElementById("tooltipMid").innerHTML = `Só um Baton Pass por time`
         openTooltip()
         return
     }
@@ -432,7 +432,7 @@ function injectPreviewTeam(){
         document.getElementById("tooltipTop").style.display = "none"
         document.getElementById("tooltipBottom").style.display = "none"
         document.getElementById("tooltipTitle").innerHTML = `Repeated Egg Moves`
-        document.getElementById("tooltipMid").innerHTML = `Multiple of the same Egg Move cannot exist on the same team if the host does not have said move as an inherent Egg Move or Signature Move`
+        document.getElementById("tooltipMid").innerHTML = `Não dá para repetir o mesmo Egg Move no time, a não ser que o Pokémon já o tenha como Egg Move ou Signature Move`
         openTooltip()
         return
     }
@@ -453,7 +453,7 @@ function injectPreviewTeam(){
     if (pkmn[currentTeam.slot1.pkmn]===undefined){
         document.getElementById("tooltipTop").style.display = "none"    
         document.getElementById("tooltipMid").style.display = "none"
-        document.getElementById("tooltipBottom").innerHTML = "First team slot must not be empty!"
+        document.getElementById("tooltipBottom").innerHTML = "O primeiro espaço do time não pode ficar vazio!"
         openTooltip()
         return
     }
@@ -713,8 +713,8 @@ function setPkmnTeam(){
     let nickname = format(team[i].pkmn.id)
     if (pkmn[team[i].pkmn.id].nickname) nickname = pkmn[team[i].pkmn.id].nickname
 
-    let pkmnName = `${nickname} <span class="explore-pkmn-level" id="explore-${i}-lvl">lvl ${pkmn[team[i].pkmn.id].level}</span>`
-    if (pkmn[team[i].pkmn.id].shiny) pkmnName = `${nickname} <span style="color:#FF4671;">✦</span> <span class="explore-pkmn-level" id="explore-${i}-lvl">lvl ${pkmn[team[i].pkmn.id].level}</span>`
+    let pkmnName = `${nickname} <span class="explore-pkmn-level" id="explore-${i}-lvl">Nv ${pkmn[team[i].pkmn.id].level}</span>`
+    if (pkmn[team[i].pkmn.id].shiny) pkmnName = `${nickname} <span style="color:#FF4671;">✦</span> <span class="explore-pkmn-level" id="explore-${i}-lvl">Nv ${pkmn[team[i].pkmn.id].level}</span>`
 
 
     let pkmnSprite = `<img class="sprite-trim" src="img/pkmn/sprite/${team[i].pkmn.id}.png" id="explore-team-member-${i}-sprite">`
@@ -900,7 +900,7 @@ function updatePreviewTeam(){
             document.getElementById(`pokedex-menu`).scrollTop = 0
             dexTeamSelect = i
             document.getElementById("pokedex-filters-title").style.display = "flex"
-            document.getElementById("pokedex-filters-title").innerHTML = `Select a Pokemon to add to the team`
+            document.getElementById("pokedex-filters-title").innerHTML = `Escolha um Pokémon para o time`
             document.getElementById(`team-menu`).style.display = "none"
             setTimeout(() => {
                 updatePokedex()    
@@ -939,8 +939,8 @@ function updatePreviewTeam(){
             let nickname = format(currentTeam[i].pkmn)
             if (pkmn[currentTeam[i].pkmn].nickname) nickname = pkmn[currentTeam[i].pkmn].nickname
 
-            let pkmnName = `${nickname} ${nameTag} <span class="explore-pkmn-level" id="explore-${i}-lvl">lvl ${pkmn[ currentTeam[i].pkmn ].level}</span>`
-            if (pkmn[currentTeam[i].pkmn].shiny) pkmnName = `${nickname} ${nameTag} <span style="color:#FF4671;">✦</span> <span class="explore-pkmn-level" id="explore-${i}-lvl">lvl ${pkmn[ currentTeam[i].pkmn ].level}</span>`
+            let pkmnName = `${nickname} ${nameTag} <span class="explore-pkmn-level" id="explore-${i}-lvl">Nv ${pkmn[ currentTeam[i].pkmn ].level}</span>`
+            if (pkmn[currentTeam[i].pkmn].shiny) pkmnName = `${nickname} ${nameTag} <span style="color:#FF4671;">✦</span> <span class="explore-pkmn-level" id="explore-${i}-lvl">Nv ${pkmn[ currentTeam[i].pkmn ].level}</span>`
 
 
             let pkmnSprite = `<img class="sprite-trim" src="img/pkmn/sprite/${currentTeam[i].pkmn}.png" id="explore-team-member-${i}-sprite">`
@@ -1055,7 +1055,7 @@ function updatePreviewTeam(){
                 </div>
                 <div class="explore-header-infobox">
                 <div class="explore-header-hpbox">
-                <span style="color: white;">Add Pokemon</span>
+                <span style="color: white;">Adicionar Pokémon</span>
                 </div>
                 <div class="explore-header-moves" id="explore-team-member-${i}-moves-preview">
                 </div>

@@ -1656,7 +1656,7 @@ function updateGyms() {
     const infoText = document.createElement("div");
     infoText.style.cssText = "font-size:1rem; text-align:center; color:var(--light2);"
     const regionConfig = GYM_REGIONS.find(r => r.id === gym.region);
-    infoText.textContent = `A challenger from ${regionConfig ? regionConfig.name : gym.region} appears!`;
+    infoText.textContent = `Um desafiante de ${regionConfig ? regionConfig.name : gym.region} apareceu!`;
     rouletteContainer.appendChild(infoText);
 
     // Renderiza o card do líder sorteado
@@ -1686,7 +1686,7 @@ function updateGyms() {
             <span style="font-size:1.3rem">${area.name}</span>
             <span style="font-size:0.9rem; opacity:0.85">${gym.city || ""}</span>
             <span>
-                <strong style="font-size:1rem; background:#8B6914">Level ${GYM_CUSTOM_LEVEL}</strong>
+                <strong style="font-size:1rem; background:#8B6914">Nível ${GYM_CUSTOM_LEVEL}</strong>
                 <strong style="font-size:0.85rem; background:#725AA4; margin-left:0.2rem">HP x${GYM_CUSTOM_HP_MULT}</strong>
             </span>
         </span>
@@ -1701,7 +1701,7 @@ function updateGyms() {
     const rerollBtn = document.createElement("div");
     rerollBtn.className = "custom-challenge-button";
     rerollBtn.style.cssText = "background:var(--light2); color:var(--dark1); width:100%; padding:0.6rem 0; cursor:pointer;"
-    rerollBtn.textContent = "Roll another leader";
+    rerollBtn.textContent = "Sortear outro líder";
     rerollBtn.onclick = function() {
         rollRandomGymLeader();
         updateGyms();

@@ -674,19 +674,19 @@ ability.multiscale = {
 ability.guts = {
     type: [`normal`],
     rarity: 3,
-    info: function() {return `Increases Attack by 50% if afflicted with a status effect, and nullifies the stat redution of the condition`},
+    info: function() {return `Aumenta o Attack em 50% se estiver com uma condição de status, e anula a redução de status da condição`},
 }
 
 ability.skillLink = {
     type: [`bug`,`normal`],
     rarity: 3,
-    info: function() {return `Moves that hit multiple times always hit their maximum amount`},
+    info: function() {return `Golpes de múltiplos acertos sempre acertam o máximo de vezes`},
 }
 
 ability.sharpness = {
     type: [`steel`],
     rarity: 3,
-    info: function() {return `"Sharp"-related moves have their base power multiplied by x1.5 <span style="opacity:0.7">(${joinWithAnd(movesAffectedBySharpness)})</span>`},
+    info: function() {return `Golpes ligados a "Sharp" têm o poder base multiplicado por x1.5 <span style="opacity:0.7">(${joinWithAnd(movesAffectedBySharpness)})</span>`},
 }
 
 ability.angerPoint = {
@@ -698,79 +698,79 @@ ability.angerPoint = {
 ability.justified = {
     type: [`fighting`],
     rarity: 3,
-    info: function() {return `Increase Special Attack by 100% when hit with a super-effective move`},
+    info: function() {return `Aumenta o Special Attack em 100% ao ser atingido por um golpe super efetivo`},
 }
 
 ability.filter = {
     type: [`bug`,`ground`],
     rarity: 3,
-    info: function() {return `Super-effective damage taken multiplier is halved`},
+    info: function() {return `O multiplicador de dano super efetivo recebido cai pela metade`},
 }
 
 ability.reckless = {
     type: [`flying`],
     rarity: 3,
-    info: function() {return `Moves that execute slower than usual have their base power multiplied by x1.5`},
+    info: function() {return `Golpes mais lentos que o normal têm o poder base multiplicado por x1.5`},
 }
 
 ability.libero = {
     type: [`fairy`,`psychic`],
     rarity: 3,
-    info: function() {return `Moves that execute faster than usual have their base power multiplied by x2`},
+    info: function() {return `Golpes mais rápidos que o normal têm o poder base multiplicado por x2`},
 }
 
 ability.flashElectro = {
     type: [`electric`],
     rarity: 3,
-    info: function() {return `Nullifies received Electric-type moves and increases Speed by 50% after being hit with one`},
+    info: function() {return `Anula golpes Electric recebidos e aumenta o Speed em 50% ao ser atingido por um`},
 }
 
 ability.flashAqua = {
     type: [`water`],
     rarity: 3,
-    info: function() {return `Nullifies received Water-type moves and increases Speed by 50% after being hit with one`},
+    info: function() {return `Anula golpes Water recebidos e aumenta o Speed em 50% ao ser atingido por um`},
 }
 
 ability.flashPyro = {
     type: [`fire`],
     rarity: 3,
-    info: function() {return `Nullifies received Fire-type moves and increases Speed by 50% after being hit with one`},
+    info: function() {return `Anula golpes Fire recebidos e aumenta o Speed em 50% ao ser atingido por um`},
 }
 
 ability.flashUmbra = {
     type: [`dark`],
     rarity: 3,
-    info: function() {return `Nullifies received Ghost-type moves and increases Speed by 50% after being hit with one`},
+    info: function() {return `Anula golpes Ghost recebidos e aumenta o Speed em 50% ao ser atingido por um`},
 }
 
 ability.flashVenum = {
     type: [`poison`],
     rarity: 3,
-    info: function() {return `Nullifies received Poison-type moves and increases Speed by 50% after being hit with one`},
+    info: function() {return `Anula golpes Poison recebidos e aumenta o Speed em 50% ao ser atingido por um`},
 }
 
 ability.flashCryo = {
     type: [`ice`],
     rarity: 3,
-    info: function() {return `Nullifies received Ice-type moves and increases Speed by 50% after being hit with one`},
+    info: function() {return `Anula golpes Ice recebidos e aumenta o Speed em 50% ao ser atingido por um`},
 }
 
 ability.flashPsycha = {
     type: [`psychic`],
     rarity: 3,
-    info: function() {return `Nullifies received Psychic-type moves and increases Speed by 50% after being hit with one`},
+    info: function() {return `Anula golpes Psychic recebidos e aumenta o Speed em 50% ao ser atingido por um`},
 }
 
 ability.flashFae = {
     type: [`fairy`],
     rarity: 3,
-    info: function() {return `Nullifies received Fairy-type moves and increases Speed by 50% after being hit with one`},
+    info: function() {return `Anula golpes Fairy recebidos e aumenta o Speed em 50% ao ser atingido por um`},
 }
 
 ability.flashHerba = {
     type: [`grass`],
     rarity: 3,
-    info: function() {return `Nullifies received Grass-type moves and increases Speed by 50% after being hit with one`},
+    info: function() {return `Anula golpes Grass recebidos e aumenta o Speed em 50% ao ser atingido por um`},
 }
 
 
@@ -782,70 +782,70 @@ ability.flashHerba = {
 
 ability.stoned = {
     rarity: 3,
-    info: function() {return `Positive stats up last x3 longer`},
-    nerf: `When slotted as a non-hidden ability: Turns reduced to x2`
+    info: function() {return `Aumentos de status duram 3x mais`},
+    nerf: `Como habilidade normal (não Hidden): dura só 2x mais`
 }
 
 ability.powerOfAlchemy = {
     rarity: 3,
-    info: function() {return `The user temporarily gets the (non-hidden) ability of the last defeated Pokemon on your team. This temporary ability works on top of your existing abilities. Applying a second temporary ability replaces the first one`},
+    info: function() {return `O usuário ganha temporariamente a habilidade normal do último Pokémon do time que foi derrotado, além das que já tem. Uma segunda habilidade temporária substitui a primeira`},
 }
 
 ability.stamina = {
     rarity: 3,
-    info: function() {return `Decreases fatigue damage of the user by x2`},
+    info: function() {return `O dano por cansaço do usuário cai pela metade`},
 }
 
 ability.gooey = {
     rarity: 3,
-    info: function() {return `Decrease enemy Speed by 50% on getting hit`},
+    info: function() {return `Reduz o Speed do inimigo em 50% ao ser atingido`},
 }
 
 ability.flowerVeil = {
     rarity: 3,
-    info: function() {return `Prevents all Pokemon on your team from ${tagParalysis}`},
+    info: function() {return `Impede ${tagParalysis} em todo o seu time`},
 }
 
 ability.aromaVeil = {
     rarity: 3,
-    info: function() {return `Prevents all Pokemon on your team from ${tagBurn}`},
+    info: function() {return `Impede ${tagBurn} em todo o seu time`},
 }
 
 ability.sweetVeil = {
     rarity: 3,
-    info: function() {return `Prevents all Pokemon on your team from ${tagConfused}`},
+    info: function() {return `Impede ${tagConfused} em todo o seu time`},
 }
 
 ability.pastelVeil = {
     rarity: 3,
-    info: function() {return `Prevents all Pokemon on your team from ${tagPoisoned}`},
+    info: function() {return `Impede ${tagPoisoned} em todo o seu time`},
 }
 
 ability.shieldsDown = {
     rarity: 3,
-    info: function() {return `Super-effective damage becomes neutral`},
+    info: function() {return `Dano super efetivo vira neutro`},
 }
 
 ability.colorSpore = {
     rarity: 3,
-    info: function() {return `Status effects applied to the target last x3 longer`},
-    //nerf: `When slotted as a non-hidden ability: Turns reduced to x2`
+    info: function() {return `Condições de status no alvo duram 3x mais`},
+    //nerf: `Como habilidade normal (não Hidden): dura só 2x mais`
 }
 
 ability.merciless = {
     rarity: 3,
-    info: function() {return `Multiply the damage dealt by x1.5 if the target has a status effect`},
-    nerf: `When slotted as a non-hidden ability: Damage reduced to x1.35`
+    info: function() {return `Causa x1.5 de dano se o alvo tiver uma condição de status`},
+    nerf: `Como habilidade normal (não Hidden): o dano é x1.35`
 }
 
 ability.costar = {
     rarity: 3,
-    info: function() {return `Whenever anyone in the team gets a stat risen, the user will get it too`},
+    info: function() {return `Sempre que alguém do time ganha um aumento de status, o usuário ganha também`},
 }
 
 ability.purifyingSalt = {
     rarity: 3,
-    info: function() {return `Decreases the damage of all ghost moves by 25% (Can stack). Works always for everyone regardless of the user`},
+    info: function() {return `Reduz em 25% o dano de todos os golpes Ghost (acumula). Vale para todos, mesmo fora de campo`},
 }
 
 
@@ -855,84 +855,84 @@ ability.purifyingSalt = {
 
 ability.treasureOfRuin = {
     rarity: 3,
-    info: function() {return `Increases Cross-Power by +0.5`},
+    info: function() {return `Aumenta o Cross-Power em +0.5`},
 }
 
 ability.thousandArms = {
     rarity: 3,
-    info: function() {return `All hits become super-effective regardless of the typing`},
+    info: function() {return `Todos os golpes viram super efetivos, independentemente do tipo`},
 }
 
 ability.goodAsGold = {
     rarity: 3,
-    info: function() {return `Increases the chance of encountering a wild shiny pokemon by 2,5%. Works always for everyone regardless of the user`},
+    info: function() {return `Aumenta em 2,5% a chance de encontrar um Pokémon selvagem shiny. Vale sempre, mesmo fora de campo`},
 }
 
 ability.wonderGuard = {
     rarity: 3,
-    info: function() {return `Received damage from non-Super-Effective moves are reduced by 80%`},
+    info: function() {return `Dano de golpes que não são super efetivos é reduzido em 80%`},
 }
 
 ability.tintedLens = {  
     rarity: 3,
-    info: function() {return `Moves that are resisted by typing do instead normal damage`},
+    info: function() {return `Golpes que seriam resistidos pelo tipo causam dano normal`},
 }
 
 ability.prankster = {
     rarity: 3,
-    info: function() {return `Ghost and Dark-type moves are executed x1.5 faster than usual`},
+    info: function() {return `Golpes Ghost e Dark são usados x1.5 mais rápido`},
 }
 
 ability.galeWings = {
     rarity: 3,
-    info: function() {return `Flying and Bug moves are executed x1.5 faster than usual`},
+    info: function() {return `Golpes Flying e Bug são usados x1.5 mais rápido`},
 }
 
 ability.neuroforce = {
     rarity: 3,
-    info: function() {return `Psychic and Fairy moves are executed x1.5 faster than usual`},
+    info: function() {return `Golpes Psychic e Fairy são usados x1.5 mais rápido`},
 }
 
 ability.speedBoost = {
     rarity: 3,
-    info: function() {return `Increases Speed by 50% when defeating a Pokemon`},
+    info: function() {return `Aumenta o Speed em 50% ao derrotar um Pokémon`},
 }
 
 ability.scorch = {
     rarity: 3,
-    info: function() {return `Enemy damage over time from ${tagBurn} is doubled while this Pokemon is active`},
-    nerf: `When slotted as a non-hidden ability: Damage reduced to x1.5`
+    info: function() {return `O dano contínuo de ${tagBurn} no inimigo dobra enquanto este Pokémon estiver em campo`},
+    nerf: `Como habilidade normal (não Hidden): o dano é x1.5`
 }
 
 ability.corrosion = {
     rarity: 3,
-    info: function() {return `Enemy damage over time from ${tagPoisoned} is doubled while this Pokemon is active`},
-    nerf: `When slotted as a non-hidden ability: Damage reduced to x1.5`
+    info: function() {return `O dano contínuo de ${tagPoisoned} no inimigo dobra enquanto este Pokémon estiver em campo`},
+    nerf: `Como habilidade normal (não Hidden): o dano é x1.5`
 }
 
 ability.dancer = {
     rarity: 3,
-    info: function() {return `"Dance"-related moves are executed twice as fast <span style="opacity:0.7">(${joinWithAnd(movesAffectedByDancer)})<span>`},
-    nerf: `When slotted as a non-hidden ability: Speed reduced to x1.5`
+    info: function() {return `Golpes ligados a "Dance" são usados duas vezes mais rápido <span style="opacity:0.7">(${joinWithAnd(movesAffectedByDancer)})<span>`},
+    nerf: `Como habilidade normal (não Hidden): a velocidade é x1.5`
 }
 
 ability.cacophony = {
     rarity: 3,
-    info: function() {return `"Sound"-related moves are executed twice as fast <span style="opacity:0.7">(${joinWithAnd(movesAffectedByCacophony)})<span>`},
-    nerf: `When slotted as a non-hidden ability: Speed reduced to x1.5`
+    info: function() {return `Golpes ligados a "Sound" são usados duas vezes mais rápido <span style="opacity:0.7">(${joinWithAnd(movesAffectedByCacophony)})<span>`},
+    nerf: `Como habilidade normal (não Hidden): a velocidade é x1.5`
 }
 
 ability.windRider = {
     rarity: 3,
-    info: function() {return `"Wind"-related moves are executed twice as fast <span style="opacity:0.7">(${joinWithAnd(movesAffectedByWindRider)})<span>`},
-    nerf: `When slotted as a non-hidden ability: Speed reduced to x1.5`
+    info: function() {return `Golpes ligados a "Wind" são usados duas vezes mais rápido <span style="opacity:0.7">(${joinWithAnd(movesAffectedByWindRider)})<span>`},
+    nerf: `Como habilidade normal (não Hidden): a velocidade é x1.5`
 }
 
 
 ability.iaido = {
     rarity: 3,
-    info: function() {return `"Sharp"-related moves are executed twice as fast <span style="opacity:0.7">(${joinWithAnd(movesAffectedBySharpness)})<span>`},
-    nerf: `When slotted as a non-hidden ability: Speed reduced to x1.5`
+    info: function() {return `Golpes ligados a "Sharp" são usados duas vezes mais rápido <span style="opacity:0.7">(${joinWithAnd(movesAffectedBySharpness)})<span>`},
+    nerf: `Como habilidade normal (não Hidden): a velocidade é x1.5`
 }
 
 
@@ -941,221 +941,221 @@ ability.iaido = {
 
 ability.megaLauncher = {
     rarity: 3,
-    info: function() {return `"Pulse"-related moves have their base power multiplied by x1.5 <span style="opacity:0.7">(${joinWithAnd(movesAffectedByMegaLauncher)})<span>`},
+    info: function() {return `Golpes ligados a "Pulse" têm o poder base multiplicado por x1.5 <span style="opacity:0.7">(${joinWithAnd(movesAffectedByMegaLauncher)})<span>`},
 }
 
 ability.metalhead = {
     rarity: 3,
-    info: function() {return `"Head"-related moves have their base power multiplied by x1.5 <span style="opacity:0.7">(${joinWithAnd(movesAffectedByMetalhead)})<span>`},
+    info: function() {return `Golpes ligados a "Head" têm o poder base multiplicado por x1.5 <span style="opacity:0.7">(${joinWithAnd(movesAffectedByMetalhead)})<span>`},
 }
 
 ability.imposter = {
-    info: function() {return `Copies the positive stat increases of the enemy`},
+    info: function() {return `Copia os aumentos de status do inimigo`},
     rarity: 3,
 }
 
 ability.toxicBoost = {
-    info: function() {return `Increases the Damage dealt by x1.2 when afflicted with ${tagPoisoned}, and nullifies the damage overtime caused by it`},
+    info: function() {return `Causa x1.2 de dano quando está com ${tagPoisoned}, sem sofrer o dano contínuo`},
     rarity: 3,
 }
 
 ability.flareBoost = {
-    info: function() {return `Increases the Damage dealt by x1.2 when afflicted with ${tagBurn}, and nullifies the damage overtime caused by it`},
+    info: function() {return `Causa x1.2 de dano quando está com ${tagBurn}, sem sofrer o dano contínuo`},
     rarity: 3,
 }
 
 ability.fullMetalBody = {
-    info: function() {return `Prevents all stat decreases`},
+    info: function() {return `Impede qualquer redução de status`},
     rarity: 3,
 }
 
 ability.supremeOverlord = {
-    info: function() {return `Increases the Damage dealt by x1.15 for every team member defeated`},
+    info: function() {return `Causa x1.15 de dano para cada membro do time derrotado`},
     rarity: 3,
 }
 
 ability.gorillaTactics = {
-    info: function() {return `Increases the Attack by x1.5, but prevents them from switching`},
-    nerf: `When slotted as a non-hidden ability: Damage reduced to x1.35`,
+    info: function() {return `Attack x1.5, mas não pode trocar`},
+    nerf: `Como habilidade normal (não Hidden): o dano é x1.35`,
     rarity: 3,
 }
 
 ability.beastBoost = {
-    info: function() {return `Increases the highest stat of the user by 50% when defeating a Pokemon`},
+    info: function() {return `Aumenta o maior status em 50% ao derrotar um Pokémon`},
     rarity: 3,
 }
 
 ability.quarkDrive = {
-    info: function() {return `Increases the highest stat of the user by 50% on ${tagElectricTerrain}`},
+    info: function() {return `Aumenta o maior status em 50% em ${tagElectricTerrain}`},
     rarity: 3,
 }
 
 ability.protosynthesis = {
-    info: function() {return `Increases the highest stat of the user by 50% on ${tagSunny} weather`},
+    info: function() {return `Aumenta o maior status em 50% no clima ${tagSunny}`},
     rarity: 3,
 }
 
 ability.drizzle = {
-    info: function() {return `Changes the weather to ${tagRainy} when entering or switching into the battle`},
+    info: function() {return `Muda o clima para ${tagRainy} ao entrar na batalha`},
     rarity: 3,
 }
 
 ability.drought = {
-    info: function() {return `Changes the weather to ${tagSunny} when entering or switching into the battle`},
+    info: function() {return `Muda o clima para ${tagSunny} ao entrar na batalha`},
     rarity: 3,
 }
 
 ability.sandStream = {
-    info: function() {return `Changes the weather to ${tagSandstorm} when entering or switching into the battle`},
+    info: function() {return `Muda o clima para ${tagSandstorm} ao entrar na batalha`},
     rarity: 3,
 }
 
 ability.snowWarning = {
-    info: function() {return `Changes the weather to ${tagHail} when entering or switching into the battle`},
+    info: function() {return `Muda o clima para ${tagHail} ao entrar na batalha`},
     rarity: 3,
 }
 
 ability.somberField = {
-    info: function() {return `Changes the weather to ${tagFoggy} when entering or switching into the battle`},
+    info: function() {return `Muda o clima para ${tagFoggy} ao entrar na batalha`},
     rarity: 3,
 }
 
 ability.electricSurge = {
-    info: function() {return `Changes the weather to ${tagElectricTerrain} when entering or switching into the battle`},
+    info: function() {return `Muda o clima para ${tagElectricTerrain} ao entrar na batalha`},
     rarity: 3,
 }
 
 ability.grassySurge = {
-    info: function() {return `Changes the weather to ${tagGrassyTerrain} when entering or switching into the battle`},
+    info: function() {return `Muda o clima para ${tagGrassyTerrain} ao entrar na batalha`},
     rarity: 3,
 }
 
 ability.mistySurge = {
-    info: function() {return `Changes the weather to ${tagMistyTerrain} when entering or switching into the battle`},
+    info: function() {return `Muda o clima para ${tagMistyTerrain} ao entrar na batalha`},
     rarity: 3,
 }
 
 ability.sereneGrace = {
-    info: function() {return `Secondary effect of moves are executed twice`},
+    info: function() {return `Efeitos secundários dos golpes acontecem duas vezes`},
     rarity: 3,
 }
 
 ability.hugePower = {
-    info: function() {return `Physical damage dealt is multiplied by x2`},
+    info: function() {return `O dano físico causado é multiplicado por x2`},
     rarity: 3,
 }
 
 ability.contrary = {
-    info: function() {return `Inverts stat changes. Positive changes become negative, and negative become positive`},
+    info: function() {return `Inverte as mudanças de status: aumentos viram reduções e vice-versa`},
     rarity: 3,
 }
 
 ability.protean = {
-    info: function() {return `Changes the type of the user to match the type of the used move`},
+    info: function() {return `O tipo do usuário muda para o tipo do golpe usado`},
     rarity: 3,
 }
 
 ability.simple = {
-    info: function() {return `Stat changes on the user are boosted by a stage`},
+    info: function() {return `Mudanças de status no usuário ganham um nível a mais`},
     rarity: 3,
 }
 
 ability.parentalBond = {
-    info: function() {return `Moves are executed a second time, at half power`},
+    info: function() {return `Os golpes são usados uma segunda vez, com metade do poder`},
     rarity: 3,
 }
 
 ability.moody = {
-    info: function() {return `Every turn, raises two stats by 100% for one turn`},
+    info: function() {return `A cada turno, aumenta dois status em 100% por um turno`},
     rarity: 3,
 }
 
 ability.darkAura = {
-    info: function() {return `Multiplies by x1.1 the power of Dark-type moves of all team members`},
+    info: function() {return `Golpes Dark de todo o time ficam x1.1 mais fortes`},
     rarity: 3,
 }
 
 
 ability.soulAsterism = {
-    info: function() {return `Multiplies by x1.1 the damage of Ghost-type moves of all team members`},
+    info: function() {return `Golpes Ghost de todo o time causam x1.1 de dano`},
     rarity: 3,
 }
 
 
 ability.normalize = {
-    info: function() {return `All moves become Normal-type moves, and their power is multiplied by x1.3`},
+    info: function() {return `Todos os golpes viram Normal e têm o poder multiplicado por x1.3`},
     rarity: 3,
 }
 
 
 ability.ferrilate = {
-    info: function() {return `Normal-type moves become Steel-type moves, and their power is multiplied by x1.3`},
+    info: function() {return `Golpes Normal viram Steel e têm o poder multiplicado por x1.3`},
     rarity: 3,
 }
 
 ability.glaciate = {
     rename: `refrigerate`,
-    info: function() {return `Normal-type moves become Ice-type moves, and their power is multiplied by x1.3`},
+    info: function() {return `Golpes Normal viram Ice e têm o poder multiplicado por x1.3`},
     rarity: 3,
 }
 
 ability.terralate = {
-    info: function() {return `Normal-type moves become Ground-type moves, and their power is multiplied by x1.3`},
+    info: function() {return `Golpes Normal viram Ground e têm o poder multiplicado por x1.3`},
     rarity: 3,
 }
 
 ability.toxilate = {
-    info: function() {return `Normal-type moves become Poison-type moves, and their power is multiplied by x1.3`},
+    info: function() {return `Golpes Normal viram Poison e têm o poder multiplicado por x1.3`},
     rarity: 3,
 }
 
 ability.hydrolate = {
-    info: function() {return `Normal-type moves become Water-type moves, and their power is multiplied by x1.3`},
+    info: function() {return `Golpes Normal viram Water e têm o poder multiplicado por x1.3`},
     rarity: 3,
 }
 
 ability.pyrolate = {
-    info: function() {return `Normal-type moves become Fire-type moves, and their power is multiplied by x1.3`},
+    info: function() {return `Golpes Normal viram Fire e têm o poder multiplicado por x1.3`},
     rarity: 3,
 }
 
 ability.chrysilate = {
-    info: function() {return `Normal-type moves become Bug-type moves, and their power is multiplied by x1.3`},
+    info: function() {return `Golpes Normal viram Bug e têm o poder multiplicado por x1.3`},
     rarity: 3,
 }
 
 ability.galvanize = {
-    info: function() {return `Normal-type moves become Electric-type moves, and their power is multiplied by x1.3`},
+    info: function() {return `Golpes Normal viram Electric e têm o poder multiplicado por x1.3`},
     rarity: 3,
 }
 
 ability.gloomilate = {
-    info: function() {return `Normal-type moves become Dark-type moves, and their power is multiplied by x1.3`},
+    info: function() {return `Golpes Normal viram Dark e têm o poder multiplicado por x1.3`},
     rarity: 3,
 }
 
 ability.espilate = {
-    info: function() {return `Normal-type moves become Psychic-type moves, and their power is multiplied by x1.3`},
+    info: function() {return `Golpes Normal viram Psychic e têm o poder multiplicado por x1.3`},
     rarity: 3,
 }
 
 ability.aerilate = {
-    info: function() {return `Normal-type moves become Flying-type moves, and their power is multiplied by x1.3`},
+    info: function() {return `Golpes Normal viram Flying e têm o poder multiplicado por x1.3`},
     rarity: 3,
 }
 
 ability.pixilate = {
-    info: function() {return `Normal-type moves become Fairy-type moves, and their power is multiplied by x1.3`},
+    info: function() {return `Golpes Normal viram Fairy e têm o poder multiplicado por x1.3`},
     rarity: 3,
 }
 
 ability.verdify = {
-    info: function() {return `Normal-type moves become Grass-type moves, and their power is multiplied by x1.3`},
+    info: function() {return `Golpes Normal viram Grass e têm o poder multiplicado por x1.3`},
     rarity: 3,
 }
 
 ability.dragonMaw = {
-    info: function() {return `Normal-type moves become Dragon-type moves, and their power is multiplied by x1.3`},
+    info: function() {return `Golpes Normal viram Dragon e têm o poder multiplicado por x1.3`},
     rarity: 3,
 }
 
@@ -1270,7 +1270,7 @@ move.quickAttack = {
     type: "normal",
     power: 40,
     timer: defaultPlayerMoveTimer/1.2,
-    info: function() {return `Attacks x1.2 faster than usual`} ,
+    info: function() {return `Ataca x1.2 mais rápido que o normal`} ,
 }
 
 move.tackle = {
@@ -1287,7 +1287,7 @@ move.doubleSlap = {
     rarity: 1,
     type: "normal",
     power: 20,
-    info: function() {return `Hits 2-5 times`},
+    info: function() {return `Acerta de 2 a 5 vezes`},
     multihit: [2,5],
 }
 
@@ -1306,7 +1306,7 @@ move.leer = {
     rarity: 1,
     type: "normal",
     power: 0,
-    info: function() {return `Decreases enemy Defense by 50%`},
+    info: function() {return `Reduz o Defense do inimigo em 50%`},
     hitEffect: function(target) { moveBuff(target,'defdown1') },
     restricted: true,
 }
@@ -1317,7 +1317,7 @@ move.growl = {
     rarity: 1,
     type: "normal",
     power: 0,
-    info: function() {return `Decreases enemy Attack by 50%`},
+    info: function() {return `Reduz o Attack do inimigo em 50%`},
     hitEffect: function(target) { moveBuff(target,'atkdown1') },
     affectedBy: [ability.cacophony.id]
 }
@@ -1328,7 +1328,7 @@ move.swagger = {
     rarity: 2,
     type: "normal",
     power: 0,
-    info: function() {return `Inflicts ${tagConfused}, but increases enemy Attack by 100%`},
+    info: function() {return `Causa ${tagConfused}, mas aumenta o Attack do inimigo em 100%`},
     hitEffect: function(target) { moveBuff(target,'confused'); moveBuff(target,'atkup2') },
 }
 
@@ -1338,7 +1338,7 @@ move.doubleHit = {
     rarity: 2,
     type: "normal",
     power: 35,
-    info: function() {return `Hits 2 times`},
+    info: function() {return `Acerta 2 vezes`},
     multihit: [2,2],
 }
 
@@ -1348,7 +1348,7 @@ move.playNice = {
     rarity: 2,
     type: "normal",
     power: 0,
-    info: function() {return `Decreases enemy Attack by 50%`},
+    info: function() {return `Reduz o Attack do inimigo em 50%`},
     hitEffect: function(target) { moveBuff(target,'atkdown1') },
 }
 
@@ -1359,7 +1359,7 @@ move.swift = {
     type: "normal",
     power: 60,
     timer: defaultPlayerMoveTimer/1.2,
-    info: function() {return `Attacks x1.2 faster than usual`} ,
+    info: function() {return `Ataca x1.2 mais rápido que o normal`} ,
 }
 
 move.dizzyPunch = {
@@ -1368,7 +1368,7 @@ move.dizzyPunch = {
     rarity: 2,
     type: "normal",
     power: 70,
-    info: function() {return `10% chance to inflict ${tagConfused}`},
+    info: function() {return `10% de chance de causar ${tagConfused}`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'confused') },
     affectedBy: [ability.ironFist.id]
 }
@@ -1387,7 +1387,7 @@ move.screech = {
     rarity: 3,
     type: "normal",
     power: 0,
-    info: function() {return `Decreases enemy Defense by 100%`},
+    info: function() {return `Reduz o Defense do inimigo em 100%`},
     hitEffect: function(target) { moveBuff(target,'defdown2') },
     affectedBy: [ability.cacophony.id],
     restricted: true,
@@ -1399,7 +1399,7 @@ move.smellingSalts = {
     rarity: 3,
     type: "normal",
     power: 70,
-    info: function() {return `Power doubles if the target is Paralyzed`},
+    info: function() {return `O poder dobra se o alvo estiver paralisado`},
     powerMod : function() { if (wildBuffs.paralysis>0) { return 2} else return 1 },
 }
 
@@ -1409,7 +1409,7 @@ move.facade = {
     rarity: 3,
     type: "normal",
     power: 70,
-    info: function() {return `Power doubles if the user is Paralyzed, Burned or Poisoned`},
+    info: function() {return `O poder dobra se o usuário estiver paralisado, queimado ou envenenado`},
     powerMod : function() { if (team[exploreActiveMember].buffs?.burn > 0 || team[exploreActiveMember].buffs?.poisoned > 0 || team[exploreActiveMember].buffs?.paralysis > 0) { return 2} else return 1 },
 }
 
@@ -1429,7 +1429,7 @@ move.extremeSpeed = {
     type: "normal",
     power: 75,
     timer: defaultPlayerMoveTimer/1.2,
-    info: function() {return `Attacks x1.2 faster than usual`} ,
+    info: function() {return `Ataca x1.2 mais rápido que o normal`} ,
 }
 
 move.strength = {
@@ -1455,7 +1455,7 @@ move.bodyPress = {
     rarity: 3,
     type: "fighting",
     power: 90,
-    info: function() {return `Power increases by x1.2-1.5 if Defense/Special Defense is risen`},
+    info: function() {return `O poder aumenta x1.2 a x1.5 se Defense/Special Defense estiver elevada`},
     powerMod : function() { if (team[exploreActiveMember].buffs?.defup2 > 0 || team[exploreActiveMember].buffs?.sdefup2 > 0) { return 1.5} else if (team[exploreActiveMember].buffs?.defup1 > 0 || team[exploreActiveMember].buffs?.sdefup1 > 0) {return 1.2} else return 1 },
 }
 
@@ -1466,7 +1466,7 @@ move.hyperBeam = {
     type: "normal",
     power: 150,
     timer: defaultPlayerMoveTimer*1.5,
-    info: function() {return `Attacks x1.5 slower than usual`} ,
+    info: function() {return `Ataca x1.5 mais devagar que o normal`} ,
 }
 
 move.gigaImpact = {  
@@ -1476,7 +1476,7 @@ move.gigaImpact = {
     type: "normal",
     power: 150,
     timer: defaultPlayerMoveTimer*1.5,
-    info: function() {return `Attacks x1.5 slower than usual`} ,
+    info: function() {return `Ataca x1.5 mais devagar que o normal`} ,
 }
 
 move.swordsDance = {  
@@ -1485,7 +1485,7 @@ move.swordsDance = {
     rarity: 3,
     type: "normal",
     power: 0,
-    info: function() {return `Increases Attack by 100%`},
+    info: function() {return `Aumenta o Attack em 100%`},
     hitEffect: function(target) { moveBuff(target,'atkup2',"self");},
     affectedBy: [ability.dancer.id],
     restricted: true,
@@ -1500,7 +1500,7 @@ move.ember = {
     rarity: 1,
     type: "fire",
     power: 40,
-    info: function() {return `10% chance to inflict ${tagBurn}`},
+    info: function() {return `10% de chance de causar ${tagBurn}`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'burn') },
 }
 
@@ -1510,7 +1510,7 @@ move.fireSpin = {
     rarity: 1,
     type: "fire",
     power: 20,
-    info: function() {return `Hits 2-5 times`},
+    info: function() {return `Acerta de 2 a 5 vezes`},
     multihit: [2,5],
 }
 
@@ -1520,7 +1520,7 @@ move.flameCharge = {
     rarity: 2,
     type: "fire",
     power: 50,
-    info: function() {return `50% chance to increase Speed by 50%`},
+    info: function() {return `50% de chance de aumentar o Speed em 50%`},
     hitEffect: function(target) { if (rng(0.50))  moveBuff(target,'speup1','self') },
 }
 
@@ -1538,7 +1538,7 @@ move.fireFang = {
     rarity: 2,
     type: "fire",
     power: 65,
-    info: function() {return `10% chance to inflict ${tagBurn}`},
+    info: function() {return `10% de chance de causar ${tagBurn}`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'burn') },
     affectedBy: [ability.strongJaw.id]
 }
@@ -1549,7 +1549,7 @@ move.firePunch = {
     rarity: 2,
     type: "fire",
     power: 75,
-    info: function() {return `10% chance to inflict ${tagBurn}`},
+    info: function() {return `10% de chance de causar ${tagBurn}`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'burn') },
     affectedBy: [ability.ironFist.id]
 }
@@ -1561,7 +1561,7 @@ move.sunnyDay = {
     rarity: 3,
     type: "fire",
     power: 0,
-    info: function() {return `Changes the weather to ${tagSunny}`} ,
+    info: function() {return `Muda o clima para ${tagSunny}`} ,
     hitEffect: function(target) { changeWeather("sunny") },
 }
 
@@ -1571,7 +1571,7 @@ move.flamethrower = {
     rarity: 3,
     type: "fire",
     power: 90,
-    info: function() {return `10% chance to inflict ${tagBurn}`},
+    info: function() {return `10% de chance de causar ${tagBurn}`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'burn') },
 }
 
@@ -1581,7 +1581,7 @@ move.heatWave = {
     rarity: 3,
     type: "fire",
     power: 60,
-    info: function() {return `50% chance to inflict ${tagBurn}`},
+    info: function() {return `50% de chance de causar ${tagBurn}`},
     hitEffect: function(target) { if (rng(0.50)) moveBuff(target,'burn') },
     affectedBy: [ability.windRider.id]
 }
@@ -1593,7 +1593,7 @@ move.fireBlast = {
     type: "fire",
     power: 120,
     timer: defaultPlayerMoveTimer*1.2,
-    info: function() {return `Attacks x1.2 slower than usual`},
+    info: function() {return `Ataca x1.2 mais devagar que o normal`},
     affectedBy: [ability.megaLauncher.id]
 }
 
@@ -1604,7 +1604,7 @@ move.flareBlitz = {
     type: "fire",
     power: 120,
     timer: defaultPlayerMoveTimer*1.2,
-    info: function() {return `Attacks x1.2 slower than usual`} ,
+    info: function() {return `Ataca x1.2 mais devagar que o normal`} ,
 }
 
 
@@ -1614,7 +1614,7 @@ move.overheat = {
     rarity: 3,
     type: "fire",
     power: demeritBp,
-    info: function() {return `Decreases Special Attack by 50%`},
+    info: function() {return `Reduz o Special Attack em 50%`},
     hitEffect: function(target) { moveBuff(target,'satkdown1','self') },
     unaffectedBy: [ability.sheerForce.id],
 }
@@ -1632,7 +1632,7 @@ move.nuzzle = {
     rarity: 1,
     type: "electric",
     power: 40,
-    info: function() {return `30% chance to inflict ${tagParalysis}`},
+    info: function() {return `30% de chance de causar ${tagParalysis}`},
     hitEffect: function(target) { if (rng(0.30)) moveBuff(target,'paralysis') },
 }
 
@@ -1642,7 +1642,7 @@ move.magneticFlux = {
     rarity: 1,
     type: "electric",
     power: 0,
-    info: function() {return `Increases Special Defense by 50%`},
+    info: function() {return `Aumenta o Special Defense em 50%`},
     hitEffect: function(target) { moveBuff(target,'sdefup1',"self") },
 }
 
@@ -1652,7 +1652,7 @@ move.thunderShock = {
     rarity: 1,
     type: "electric",
     power: 40,
-    info: function() {return `10% chance to inflict ${tagParalysis}`},
+    info: function() {return `10% de chance de causar ${tagParalysis}`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'paralysis') },
 }
 
@@ -1662,7 +1662,7 @@ move.thunderWave = {
     rarity: 2,
     type: "electric",
     power: 0,
-    info: function() {return `Inflicts ${tagParalysis}`},
+    info: function() {return `Causa ${tagParalysis}`},
     hitEffect: function(target) { moveBuff(target,'paralysis') },
 }
 
@@ -1672,7 +1672,7 @@ move.chargeBeam = {
     rarity: 2,
     type: "electric",
     power: 60,
-    info: function() {return `50% chance to increase Special Attack by 50%`},
+    info: function() {return `50% de chance de aumentar o Special Attack em 50%`},
     hitEffect: function(target) { if (rng(0.50)) moveBuff(target,'satkup1',"self") },
 }
 
@@ -1682,7 +1682,7 @@ move.electroWeb = {
     rarity: 2,
     type: "electric",
     power: 55,
-    info: function() {return `Decreases enemy Speed by 50%`},
+    info: function() {return `Reduz o Speed do inimigo em 50%`},
     hitEffect: function(target) { moveBuff(target,'spedown1') },
 }
 
@@ -1692,7 +1692,7 @@ move.thunderFang = {
     rarity: 2,
     type: "electric",
     power: 65,
-    info: function() {return `10% chance to inflict ${tagParalysis}`},
+    info: function() {return `10% de chance de causar ${tagParalysis}`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'paralysis') },
     affectedBy: [ability.strongJaw.id]
 }
@@ -1703,7 +1703,7 @@ move.thunderPunch = {
     rarity: 2,
     type: "electric",
     power: 75,
-    info: function() {return `10% chance to inflict ${tagParalysis}`},
+    info: function() {return `10% de chance de causar ${tagParalysis}`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'paralysis') },
     affectedBy: [ability.ironFist.id]
 }
@@ -1714,7 +1714,7 @@ move.thunderbolt = {
     rarity: 3,
     type: "electric",
     power: 90,
-    info: function() {return `10% chance to inflict ${tagParalysis}`},
+    info: function() {return `10% de chance de causar ${tagParalysis}`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'paralysis') },
 }
 
@@ -1724,7 +1724,7 @@ move.discharge = {
     rarity: 3,
     type: "electric",
     power: 70,
-    info: function() {return `30% chance to inflict ${tagParalysis}`},
+    info: function() {return `30% de chance de causar ${tagParalysis}`},
     hitEffect: function(target) { if (rng(0.30)) moveBuff(target,'paralysis') },
 }
 
@@ -1734,7 +1734,7 @@ move.electricTerrain = {
     rarity: 3,
     type: "electric",
     power: 0,
-    info: function() {return `Changes the weather to ${tagElectricTerrain}`} ,
+    info: function() {return `Muda o clima para ${tagElectricTerrain}`} ,
     hitEffect: function(target) { changeWeather("electricTerrain") },
 }
 
@@ -1745,7 +1745,7 @@ move.thunder = {
     type: "electric",
     power: 110,
     timer: defaultPlayerMoveTimer*1.2,
-    info: function() {return `Attacks x1.2 slower than usual`} ,
+    info: function() {return `Ataca x1.2 mais devagar que o normal`} ,
 }
 
 move.voltSwitch = {
@@ -1754,7 +1754,7 @@ move.voltSwitch = {
     rarity: 3,
     type: "electric",
     power: 70,
-    info: function() {return `Switches to the next party member`},
+    info: function() {return `Troca para o próximo do time`},
     hitEffect: function(target) { if (target=="wild" && saved.currentArea != "training") switchMemberNext() },
 }
 
@@ -1765,7 +1765,7 @@ move.wildCharge = {
     type: "electric",
     power: 120,
     timer: defaultPlayerMoveTimer*1.2,
-    info: function() {return `Attacks x1.2 slower than usual`} ,
+    info: function() {return `Ataca x1.2 mais devagar que o normal`} ,
 }
 
 move.supercellSlam = {  //new
@@ -1774,7 +1774,7 @@ move.supercellSlam = {  //new
     rarity: 3,
     type: "electric",
     power: demeritBp,
-    info: function() {return `Decreases Attack by 50%`},
+    info: function() {return `Reduz o Attack em 50%`},
     hitEffect: function(target) { moveBuff(target,'atkdown1','self') },
     unaffectedBy: [ability.sheerForce.id],
 }
@@ -1796,7 +1796,7 @@ move.magnitude = {
     rarity: 1,
     type: "ground",
     power: 10,
-    info: function() {return `Power randomly varies from x1 to x8`},
+    info: function() {return `O poder varia ao acaso de x1 a x8`},
     powerMod : function() { return random(1,8) },
 }
 
@@ -1806,7 +1806,7 @@ move.mudShot = {
     rarity: 2,
     type: "ground",
     power: 55,
-    info: function() {return `Decreases enemy Speed by 50%`},
+    info: function() {return `Reduz o Speed do inimigo em 50%`},
     hitEffect: function(target) { moveBuff(target,'spedown1') },
 }
 
@@ -1816,7 +1816,7 @@ move.bulldoze = {
     rarity: 2,
     type: "ground",
     power: 60,
-    info: function() {return `Decreases enemy Speed by 50%`},
+    info: function() {return `Reduz o Speed do inimigo em 50%`},
     hitEffect: function(target) { moveBuff(target,'spedown1') },
 }
 
@@ -1827,7 +1827,7 @@ move.sandstorm = {
     rarity: 2,
     type: "ground",
     power: 0,
-    info: function() {return `Changes the weather to ${tagSandstorm}`} ,
+    info: function() {return `Muda o clima para ${tagSandstorm}`} ,
     hitEffect: function(target) { changeWeather("sandstorm") },
     affectedBy: [ability.windRider.id]
 }
@@ -1838,7 +1838,7 @@ move.scorchingSands = {
     rarity: 2,
     type: "ground",
     power: 70,
-    info: function() {return `30% chance to inflict ${tagBurn}`},
+    info: function() {return `30% de chance de causar ${tagBurn}`},
     hitEffect: function(target) { if (rng(0.30)) moveBuff(target,'burn') },
 }
 
@@ -1848,7 +1848,7 @@ move.rototiller = {
     rarity: 3,
     type: "ground",
     power: 0,
-    info: function() {return `Increases Attack and Special Attack by 100%`},
+    info: function() {return `Aumenta o Attack e o Special Attack em 100%`},
     hitEffect: function(target) { moveBuff(target,'atkup2',"self"); moveBuff(target,'satkup2',"self") },
     restricted: true,
 }
@@ -1867,7 +1867,7 @@ move.dig = {
     rarity: 3,
     type: "ground",
     power: 80,
-    info: function() {return `Power increases by x1.2-1.5 if Defense/Special Defense is risen`},
+    info: function() {return `O poder aumenta x1.2 a x1.5 se Defense/Special Defense estiver elevada`},
     powerMod : function() { if (team[exploreActiveMember].buffs?.defup2 > 0 || team[exploreActiveMember].buffs?.sdefup2 > 0) { return 1.5} else if (team[exploreActiveMember].buffs?.defup1 > 0 || team[exploreActiveMember].buffs?.sdefup1 > 0) {return 1.2} else return 1 },
 }
 
@@ -1877,7 +1877,7 @@ move.earthPower = {
     rarity: 3,
     type: "ground",
     power: 90,
-    info: function() {return `10% chance to decrease enemy Special Defense by 50%`},
+    info: function() {return `10% de chance de reduzir o Special Defense do inimigo em 50%`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'sdefdown1') },
 }
 
@@ -1887,7 +1887,7 @@ move.stompingTantrum = {  //new
     rarity: 3,
     type: "ground",
     power: demeritBp,
-    info: function() {return `Decreases Attack by 50%`},
+    info: function() {return `Reduz o Attack em 50%`},
     hitEffect: function(target) { moveBuff(target,'atkdown1','self') },
     unaffectedBy: [ability.sheerForce.id],
 }
@@ -1902,7 +1902,7 @@ move.bulletPunch = {
     type: "steel",
     power: 40,
     timer: defaultPlayerMoveTimer/1.2,
-    info: function() {return `Attacks x1.2 faster than usual`},
+    info: function() {return `Ataca x1.2 mais rápido que o normal`},
     affectedBy: [ability.ironFist.id]
 }
 
@@ -1912,7 +1912,7 @@ move.metalClaw = {
     rarity: 1,
     type: "steel",
     power: 50,
-    info: function() {return `30% chance to increase Attack by 50%`},
+    info: function() {return `30% de chance de aumentar o Attack em 50%`},
     hitEffect: function(target) { if (rng(0.30)) moveBuff(target,'atkup1',"self") },
     affectedBy: [ability.toughClaws.id]
 }
@@ -1939,7 +1939,7 @@ move.steelWing = {
     rarity: 2,
     type: "steel",
     power: 70,
-    info: function() {return `50% chance to increase Defense by 50%`},
+    info: function() {return `50% de chance de aumentar o Defense em 50%`},
     hitEffect: function(target) { if (rng(0.50)) moveBuff(target,'defup1',"self") },
 }
 
@@ -1958,7 +1958,7 @@ move.sharkJaws = {
     rarity: 2,
     type: "steel",
     power: 70,
-    info: function() {return `10% chance to decrease enemy Defense by 50%`},
+    info: function() {return `10% de chance de reduzir o Defense do inimigo em 50%`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'defdown1') },
     affectedBy: [ability.strongJaw.id]
 }
@@ -1969,7 +1969,7 @@ move.ironSlug = {
     rarity: 2,
     type: "steel",
     power: 20,
-    info: function() {return `Hits 2-5 times`},
+    info: function() {return `Acerta de 2 a 5 vezes`},
     multihit: [2,5],
 }
 
@@ -1979,7 +1979,7 @@ move.flashCannon = {
     rarity: 3,
     type: "steel",
     power: 80,
-    info: function() {return `10% chance to decrease enemy Special Defense by 50%`},
+    info: function() {return `10% de chance de reduzir o Special Defense do inimigo em 50%`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'sdefdown1') },
     affectedBy: [ability.megaLauncher.id]
 }
@@ -1992,7 +1992,7 @@ move.ironTail = {
     type: "steel",
     power: 90,
     timer: defaultPlayerMoveTimer*1.2,
-    info: function() {return `Attacks x1.2 slower than usual. Power increases by x1.2-1.5 if Defense/Special Defense is risen`},
+    info: function() {return `Ataca x1.2 mais devagar que o normal. O poder aumenta x1.2 a x1.5 se Defense/Special Defense estiver elevada`},
     powerMod : function() { if (team[exploreActiveMember].buffs?.defup2 > 0 || team[exploreActiveMember].buffs?.sdefup2 > 0) { return 1.5} else if (team[exploreActiveMember].buffs?.defup1 > 0 || team[exploreActiveMember].buffs?.sdefup1 > 0) {return 1.2} else return 1 },
 }
 
@@ -2011,7 +2011,7 @@ move.metalSound = {
     rarity: 3,
     type: "steel",
     power: 0,
-    info: function() {return `Decreases enemy Special Defense by 100%`},
+    info: function() {return `Reduz o Special Defense do inimigo em 100%`},
     hitEffect: function(target) { moveBuff(target,'sdefdown2') },
     affectedBy: [ability.cacophony.id],
     restricted: true,
@@ -2023,7 +2023,7 @@ move.ironDefense = {
     rarity: 3,
     type: "steel",
     power: 0,
-    info: function() {return `Increases Defense by 100%`},
+    info: function() {return `Aumenta o Defense em 100%`},
     hitEffect: function(target) { moveBuff(target,'defup2',"self");},
 }
 
@@ -2057,7 +2057,7 @@ move.skyDrop = {
     rarity: 2,
     type: "flying",
     power: 50,
-    info: function() {return `Decreases enemy Speed by 50%`},
+    info: function() {return `Reduz o Speed do inimigo em 50%`},
     hitEffect: function(target) { moveBuff(target,'spedown1') },
 }
 
@@ -2067,7 +2067,7 @@ move.dualWingbeat = {
     rarity: 2,
     type: "flying",
     power: 30,
-    info: function() {return `Hits 2 times`},
+    info: function() {return `Acerta 2 vezes`},
     multihit: [2,2],
 }
 
@@ -2077,7 +2077,7 @@ move.acrobatics = {
     rarity: 2,
     type: "flying",
     power: 65,
-    info: function() {return `Power doubles if the user is not holding any item`},
+    info: function() {return `O poder dobra se o usuário não estiver segurando item`},
     powerMod : function() { if (team[exploreActiveMember].item === undefined ) { return 2} else return 1 },
 }
 
@@ -2089,7 +2089,7 @@ move.airShlash = {
     type: "flying",
     power: 75,
     affectedBy: [ability.sharpness.id],
-    info: function() {return `30% chance to decrease enemy Special Defense by 50%`},
+    info: function() {return `30% de chance de reduzir o Special Defense do inimigo em 50%`},
     hitEffect: function(target) { if (rng(0.30)) moveBuff(target,'sdefdown1') },
 }
 
@@ -2107,7 +2107,7 @@ move.tailwind = {
     rarity: 2,
     type: "flying",
     power: 0,
-    info: function() {return `Increases Speed by 50% to the entire team. Attacks x1.5 slower than usual`},
+    info: function() {return `Aumenta o Speed em 50% para o time inteiro. Ataca x1.5 mais devagar`},
     timer: defaultPlayerMoveTimer*1.5,
     hitEffect: function(target) { moveBuff(target,'speup1',"team"); },
     affectedBy: [ability.windRider.id]
@@ -2127,7 +2127,7 @@ move.featherDance = {
     rarity: 3,
     type: "flying",
     power: 0,
-    info: function() {return `Decreases enemy Attack by 100%`},
+    info: function() {return `Reduz o Attack do inimigo em 100%`},
     hitEffect: function(target) { moveBuff(target,'atkdown2') },
     affectedBy: [ability.dancer.id]
 }
@@ -2138,7 +2138,7 @@ move.bounce = {
     rarity: 3,
     type: "flying",
     power: 75,
-    info: function() {return `Power increases by x1.2-1.5 if Defense/Special Defense is risen`},
+    info: function() {return `O poder aumenta x1.2 a x1.5 se Defense/Special Defense estiver elevada`},
     powerMod : function() { if (team[exploreActiveMember].buffs?.defup2 > 0 || team[exploreActiveMember].buffs?.sdefup2 > 0) { return 1.5} else if (team[exploreActiveMember].buffs?.defup1 > 0 || team[exploreActiveMember].buffs?.sdefup1 > 0) {return 1.2} else return 1 },
 }
 
@@ -2148,7 +2148,7 @@ move.hurricane = {
     rarity: 3,
     type: "flying",
     power: 100,
-    info: function() {return `10% chance to inflict ${tagConfused}`},
+    info: function() {return `10% de chance de causar ${tagConfused}`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'confused') },
     affectedBy: [ability.windRider.id]
 }
@@ -2159,7 +2159,7 @@ move.razorTalons = {
     rarity: 3,
     type: "flying",
     power: 40,
-    info: function() {return `Hits 2 times`},
+    info: function() {return `Acerta 2 vezes`},
     multihit: [2,2],
     affectedBy: [ability.toughClaws.id]
 }
@@ -2173,7 +2173,7 @@ move.acid = {
     rarity: 1,
     type: "poison",
     power: 40,
-    info: function() {return `10% chance to decrease enemy Special Defense by 50%`},
+    info: function() {return `10% de chance de reduzir o Special Defense do inimigo em 50%`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'sdefdown1') },
 }
 
@@ -2183,7 +2183,7 @@ move.poisonSting = {
     rarity: 1,
     type: "poison",
     power: 15,
-    info: function() {return `30% chance to inflict ${tagPoisoned}`},
+    info: function() {return `30% de chance de causar ${tagPoisoned}`},
     hitEffect: function(target) { if (rng(0.30)) moveBuff(target,'poisoned') },
 }
 
@@ -2193,7 +2193,7 @@ move.smog = {
     rarity: 1,
     type: "poison",
     power: 30,
-    info: function() {return `30% chance to inflict ${tagPoisoned}`},
+    info: function() {return `30% de chance de causar ${tagPoisoned}`},
     hitEffect: function(target) { if (rng(0.30)) moveBuff(target,'poisoned') },
 }
 
@@ -2203,7 +2203,7 @@ move.poisonPowder = {
     rarity: 2,
     type: "poison",
     power: 0,
-    info: function() {return `Inflicts ${tagPoisoned}`},
+    info: function() {return `Causa ${tagPoisoned}`},
     hitEffect: function(target) { moveBuff(target,'poisoned') },
 }
 
@@ -2213,7 +2213,7 @@ move.toxic = {
     rarity: 2,
     type: "poison",
     power: 0,
-    info: function() {return `Inflicts ${tagPoisoned}`},
+    info: function() {return `Causa ${tagPoisoned}`},
     hitEffect: function(target) { moveBuff(target,'poisoned') },
 }
 
@@ -2223,7 +2223,7 @@ move.poisonFang = {
     rarity: 2,
     type: "poison",
     power: 60,
-    info: function() {return `10% chance to inflict ${tagPoisoned}`},
+    info: function() {return `10% de chance de causar ${tagPoisoned}`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'poisoned') },
     affectedBy: [ability.strongJaw.id]
 }
@@ -2234,7 +2234,7 @@ move.sludge = {
     rarity: 2,
     type: "poison",
     power: 65,
-    info: function() {return `30% chance to inflict ${tagPoisoned}`},
+    info: function() {return `30% de chance de causar ${tagPoisoned}`},
     hitEffect: function(target) { if (rng(0.30)) moveBuff(target,'poisoned') },
 }
 
@@ -2244,7 +2244,7 @@ move.crossPoison = {
     rarity: 2,
     type: "poison",
     power: 70,
-    info: function() {return `10% chance to inflict ${tagPoisoned}`},
+    info: function() {return `10% de chance de causar ${tagPoisoned}`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'poisoned') },
 }
 
@@ -2254,7 +2254,7 @@ move.poisonClaw = {
     rarity: 2,
     type: "poison",
     power: 75,
-    info: function() {return `10% chance to inflict ${tagPoisoned}`},
+    info: function() {return `10% de chance de causar ${tagPoisoned}`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'poisoned') },
     affectedBy: [ability.toughClaws.id]
 }
@@ -2265,7 +2265,7 @@ move.poisonJab = {
     rarity: 3,
     type: "poison",
     power: 80,
-    info: function() {return `10% chance to inflict ${tagPoisoned}`},
+    info: function() {return `10% de chance de causar ${tagPoisoned}`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'poisoned') },
     affectedBy: [ability.ironFist.id]
 }
@@ -2276,7 +2276,7 @@ move.sludgeBomb = {
     rarity: 3,
     type: "poison",
     power: 80,
-    info: function() {return `30% chance to inflict ${tagPoisoned}`},
+    info: function() {return `30% de chance de causar ${tagPoisoned}`},
     hitEffect: function(target) { if (rng(0.30)) moveBuff(target,'poisoned') },
 }
 
@@ -2286,7 +2286,7 @@ move.sludgeWave = {
     rarity: 3,
     type: "poison",
     power: 95,
-    info: function() {return `10% chance to inflict ${tagPoisoned}`},
+    info: function() {return `10% de chance de causar ${tagPoisoned}`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'poisoned') },
 }
 
@@ -2296,7 +2296,7 @@ move.coil = {
     rarity: 3,
     type: "poison",
     power: 0,
-    info: function() {return `Increases Attack and Defense by 50%`},
+    info: function() {return `Aumenta o Attack e o Defense em 50%`},
     hitEffect: function(target) { moveBuff(target,'atkup1',"self"); moveBuff(target,'defup1',"self") },
     restricted: true,
 }
@@ -2307,7 +2307,7 @@ move.acidArmor = {
     rarity: 3,
     type: "poison",
     power: 0,
-    info: function() {return `Increases Defense by 100%`},
+    info: function() {return `Aumenta o Defense em 100%`},
     hitEffect: function(target) { moveBuff(target,'defup2',"self") },
 }
 
@@ -2317,7 +2317,7 @@ move.acidSpray = {
     rarity: 3,
     type: "poison",
     power: 50,
-    info: function() {return `50% chance to decrease enemy Special Defense by 50%`},
+    info: function() {return `50% de chance de reduzir o Special Defense do inimigo em 50%`},
     hitEffect: function(target) { if (rng(0.50)) moveBuff(target,'sdefdown1') },
 }
 
@@ -2328,7 +2328,7 @@ move.noxiousTorque = {  //new
     rarity: 3,
     type: "poison",
     power: demeritBp,
-    info: function() {return `Decreases Attack by 50%`},
+    info: function() {return `Reduz o Attack em 50%`},
     hitEffect: function(target) { moveBuff(target,'atkdown1','self') },
     unaffectedBy: [ability.sheerForce.id],
 }
@@ -2344,7 +2344,7 @@ move.iceShard = {
     type: "ice",
     power: 40,
     timer: defaultPlayerMoveTimer/1.2,
-    info: function() {return `Attacks x1.2 faster than usual`},
+    info: function() {return `Ataca x1.2 mais rápido que o normal`},
     affectedBy: [ability.sharpness.id]
 }
 
@@ -2354,7 +2354,7 @@ move.powderSnow = {
     rarity: 1,
     type: "ice",
     power: 40,
-    info: function() {return `10% chance to inflict ${tagFreeze}`},
+    info: function() {return `10% de chance de causar ${tagFreeze}`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'freeze') },
 }
 
@@ -2364,7 +2364,7 @@ move.icicleSpear = {
     rarity: 2,
     type: "ice",
     power: 20,
-    info: function() {return `Hits 2-5 times`},
+    info: function() {return `Acerta de 2 a 5 vezes`},
     multihit: [2,5],
 }
 
@@ -2376,7 +2376,7 @@ move.hail = {
     rarity: 2,
     type: "ice",
     power: 0,
-    info: function() {return `Changes the weather to ${tagHail}`} ,
+    info: function() {return `Muda o clima para ${tagHail}`} ,
     hitEffect: function(target) { changeWeather("hail") },
 }
 
@@ -2386,7 +2386,7 @@ move.icyWind = {
     rarity: 2,
     type: "ice",
     power: 55,
-    info: function() {return `Decreases enemy Speed by 50%`},
+    info: function() {return `Reduz o Speed do inimigo em 50%`},
     hitEffect: function(target) { moveBuff(target,'spedown1') },
     affectedBy: [ability.windRider.id]
 }
@@ -2397,7 +2397,7 @@ move.avalanche = {
     rarity: 2,
     type: "ice",
     power: 60,
-    info: function() {return `Decreases enemy Speed by 50%`},
+    info: function() {return `Reduz o Speed do inimigo em 50%`},
     hitEffect: function(target) { moveBuff(target,'spedown1') },
 }
 
@@ -2407,7 +2407,7 @@ move.frostBreath = {
     rarity: 2,
     type: "ice",
     power: 60,
-    info: function() {return `30% chance to decrease enemy Special Attack by 50%`},
+    info: function() {return `30% de chance de reduzir o Special Attack do inimigo em 50%`},
     hitEffect: function(target) { if (rng(0.30)) moveBuff(target,'satkdown1') },
 }
 
@@ -2417,7 +2417,7 @@ move.auroraBeam = {
     rarity: 2,
     type: "ice",
     power: 65,
-    info: function() {return `50% chance to decrease enemy Attack by 50%`},
+    info: function() {return `50% de chance de reduzir o Attack do inimigo em 50%`},
     hitEffect: function(target) { if (rng(0.50)) moveBuff(target,'atkdown1') },
     affectedBy: [ability.megaLauncher.id]
 }
@@ -2428,7 +2428,7 @@ move.iceFang = {
     rarity: 2,
     type: "ice",
     power: 65,
-    info: function() {return `10% chance to inflict ${tagFreeze}`},
+    info: function() {return `10% de chance de causar ${tagFreeze}`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'freeze') },
     affectedBy: [ability.strongJaw.id]
 }
@@ -2439,7 +2439,7 @@ move.icePunch = {
     rarity: 2,
     type: "ice",
     power: 75,
-    info: function() {return `10% chance to inflict ${tagFreeze}`},
+    info: function() {return `10% de chance de causar ${tagFreeze}`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'freeze') },
     affectedBy: [ability.ironFist.id]
 }
@@ -2450,7 +2450,7 @@ move.iceBeam = {
     rarity: 3,
     type: "ice",
     power: 90,
-    info: function() {return `10% chance to inflict ${tagFreeze}`},
+    info: function() {return `10% de chance de causar ${tagFreeze}`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'freeze') },
 }
 
@@ -2478,7 +2478,7 @@ move.safeguard = {
     rarity: 3,
     type: "ice",
     power: 0,
-    info: function() {return `Changes the weather to ${tagSafeguard}`} ,
+    info: function() {return `Muda o clima para ${tagSafeguard}`} ,
     hitEffect: function(target) { changeWeather("safeguard") },
     notUsableByEnemy: true,
 }
@@ -2489,7 +2489,7 @@ move.freezyFrost = {  //new
     rarity: 3,
     type: "ice",
     power: demeritBp,
-    info: function() {return `Decreases Special Attack by 50%`},
+    info: function() {return `Reduz o Special Attack em 50%`},
     hitEffect: function(target) { moveBuff(target,'satkdown1','self') },
     unaffectedBy: [ability.sheerForce.id],
 }
@@ -2503,7 +2503,7 @@ move.twineedle = {
     rarity: 1,
     type: "bug",
     power: 25,
-    info: function() {return `Hits 2 times`},
+    info: function() {return `Acerta 2 vezes`},
     multihit: [2,2],
 }
 
@@ -2513,7 +2513,7 @@ move.furyCutter = {
     rarity: 1,
     type: "bug",
     power: 20,
-    info: function() {return `Multiplies base power by 1.2x everytime its used, up to 5 times. Depletes all stacks upon switching Pokemon`},
+    info: function() {return `O poder base é multiplicado por 1.2x a cada uso, até 5 vezes. Zera ao trocar de Pokémon`},
     buildup: 0,
     powerMod : function() { return 1 * Math.pow(1.2,this.buildup) },
     hitEffect: function(target) { if (this.buildup<5) this.buildup++;   },
@@ -2526,7 +2526,7 @@ move.infestation = {
     rarity: 2,
     type: "bug",
     power: 20,
-    info: function() {return `Hits 2-5 times`},
+    info: function() {return `Acerta de 2 a 5 vezes`},
     multihit: [2,5],
 }
 
@@ -2536,7 +2536,7 @@ move.pinMissile = {
     rarity: 2,
     type: "bug",
     power: 20,
-    info: function() {return `Hits 2-5 times`},
+    info: function() {return `Acerta de 2 a 5 vezes`},
     multihit: [2,5],
 }
 
@@ -2546,7 +2546,7 @@ move.stickyWeb = {
     rarity: 2,
     type: "bug",
     power: 0,
-    info: function() {return `Decreases enemy Speed by 50%`},
+    info: function() {return `Reduz o Speed do inimigo em 50%`},
     hitEffect: function(target) { moveBuff(target,'spedown1') },
 }
 
@@ -2556,7 +2556,7 @@ move.pounce = {
     rarity: 2,
     type: "bug",
     power: 50,
-    info: function() {return `Decreases enemy Speed by 50%`},
+    info: function() {return `Reduz o Speed do inimigo em 50%`},
     hitEffect: function(target) { moveBuff(target,'spedown1') },
 }
 
@@ -2566,7 +2566,7 @@ move.struggleBug = {
     rarity: 2,
     type: "bug",
     power: 50,
-    info: function() {return `Decreases enemy Special Attack by 50%. Power increases by x1.2-1.5 if Defense/Special Defense is risen`},
+    info: function() {return `Reduz o Special Attack do inimigo em 50%. O poder aumenta x1.2 a x1.5 se Defense/Special Defense estiver elevada`},
     hitEffect: function(target) { moveBuff(target,'satkdown1') },
     powerMod : function() { if (team[exploreActiveMember].buffs?.defup2 > 0 || team[exploreActiveMember].buffs?.sdefup2 > 0) { return 1.5} else if (team[exploreActiveMember].buffs?.defup1 > 0 || team[exploreActiveMember].buffs?.sdefup1 > 0) {return 1.2} else return 1 },
 }
@@ -2586,7 +2586,7 @@ move.bugBuzz = {
     rarity: 3,
     type: "bug",
     power: 90,
-    info: function() {return `10% chance to decrease enemy Special Defense by 50%`},
+    info: function() {return `10% de chance de reduzir o Special Defense do inimigo em 50%`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'sdefdown1') },
     affectedBy: [ability.cacophony.id]
 }
@@ -2597,7 +2597,7 @@ move.signalBeam = {
     rarity: 3,
     type: "bug",
     power: 70,
-    info: function() {return `30% chance to inflict ${tagConfused}`},
+    info: function() {return `30% de chance de causar ${tagConfused}`},
     hitEffect: function(target) { if (rng(0.30)) moveBuff(target,'confused') },
 }
 
@@ -2607,7 +2607,7 @@ move.silverWind = {
     rarity: 3,
     type: "bug",
     power: 55,
-    info: function() {return `50% chance to decrease enemy Special Defense by 50%`},
+    info: function() {return `50% de chance de reduzir o Special Defense do inimigo em 50%`},
     hitEffect: function(target) { if (rng(0.50)) moveBuff(target,'sdefdown1') },
     affectedBy: [ability.windRider.id]
 }
@@ -2628,7 +2628,7 @@ move.firstImpression = {
     type: "bug",
     power: 120,
     timer: defaultPlayerMoveTimer*1.2,
-    info: function() {return `Attacks x1.2 slower than usual`} ,
+    info: function() {return `Ataca x1.2 mais devagar que o normal`} ,
 }
 
 move.stringShot = {
@@ -2637,7 +2637,7 @@ move.stringShot = {
     rarity: 3,
     type: "bug",
     power: 0,
-    info: function() {return `Decreases enemy Speed by 75%`},
+    info: function() {return `Reduz o Speed do inimigo em 75%`},
     hitEffect: function(target) { moveBuff(target,'spedown2') },
 }
 
@@ -2647,7 +2647,7 @@ move.uTurn = {
     rarity: 3,
     type: "bug",
     power: 70,
-    info: function() {return `Switches to the next party member`},
+    info: function() {return `Troca para o próximo do time`},
     hitEffect: function(target) { if (target=="wild" && saved.currentArea != "training") switchMemberNext() },
 }
 
@@ -2657,7 +2657,7 @@ move.weirdRoom = {
     rarity: 3,
     type: "bug",
     power: 0,
-    info: function() {return `Changes the weather to ${tagWeirdRoom}`} ,
+    info: function() {return `Muda o clima para ${tagWeirdRoom}`} ,
     hitEffect: function(target) { changeWeather("weirdRoom") },
 }
 
@@ -2667,7 +2667,7 @@ move.savageStinger = {  //new
     rarity: 3,
     type: "bug",
     power: demeritBp,
-    info: function() {return `Decreases Attack by 50%`},
+    info: function() {return `Reduz o Attack em 50%`},
     hitEffect: function(target) { moveBuff(target,'atkdown1','self') },
     unaffectedBy: [ability.sheerForce.id],
 }
@@ -2679,7 +2679,7 @@ move.quiverDance = {
     type: "bug",
     power: 0,
     timer: defaultPlayerMoveTimer*1.4,
-    info: function() {return `Increases Special Attack and Speed by 50%. Attacks x1.4 slower than usual`},
+    info: function() {return `Aumenta o Special Attack e o Speed em 50%. Ataca x1.4 mais devagar`},
     hitEffect: function(target) { moveBuff(target,'speup1',"self"); moveBuff(target,'satkup1',"self") },
     affectedBy: [ability.dancer.id],
     restricted: true,
@@ -2702,7 +2702,7 @@ move.aquaJet = {
     type: "water",
     power: 40,
     timer: defaultPlayerMoveTimer/1.2,
-    info: function() {return `Attacks x1.2 faster than usual`} ,
+    info: function() {return `Ataca x1.2 mais rápido que o normal`} ,
 }
 
 move.whirlpool = {  
@@ -2711,7 +2711,7 @@ move.whirlpool = {
     rarity: 2,
     type: "water",
     power: 20,
-    info: function() {return `Hits 2-5 times`},
+    info: function() {return `Acerta de 2 a 5 vezes`},
     multihit: [2,5],
 }
 
@@ -2721,7 +2721,7 @@ move.waterPulse = {
     rarity: 2,
     type: "water",
     power: 60,
-    info: function() {return `30% chance to inflict ${tagConfused}`},
+    info: function() {return `30% de chance de causar ${tagConfused}`},
     hitEffect: function(target) { if (rng(0.30)) moveBuff(target,'confused') },
     affectedBy: [ability.megaLauncher.id]
 }
@@ -2732,7 +2732,7 @@ move.chillingWater = {
     rarity: 2,
     type: "water",
     power: 50,
-    info: function() {return `Decreases enemy Attack by 50%`},
+    info: function() {return `Reduz o Attack do inimigo em 50%`},
     hitEffect: function(target) { moveBuff(target,'atkdown1') },
 }
 
@@ -2743,7 +2743,7 @@ move.bubbleBeam = {
     rarity: 2,
     type: "water",
     power: 65,
-    info: function() {return `30% chance to decrease enemy Speed by 50%`},
+    info: function() {return `30% de chance de reduzir o Speed do inimigo em 50%`},
     hitEffect: function(target) { if (rng(0.30)) moveBuff(target,'spedown1') },
 }
 
@@ -2753,7 +2753,7 @@ move.foamShot = {
     rarity: 2,
     type: "water",
     power: 20,
-    info: function() {return `Hits 2-5 times`},
+    info: function() {return `Acerta de 2 a 5 vezes`},
     multihit: [2,5],
 }
 
@@ -2763,7 +2763,7 @@ move.rainDance = {
     rarity: 3,
     type: "water",
     power: 0,
-    info: function() {return `Changes the weather to ${tagRainy}`} ,
+    info: function() {return `Muda o clima para ${tagRainy}`} ,
     hitEffect: function(target) { changeWeather("rainy") },
     affectedBy: [ability.dancer.id]
 }
@@ -2782,7 +2782,7 @@ move.scald = {
     rarity: 3,
     type: "water",
     power: 75,
-    info: function() {return `30% chance to inflict ${tagBurn}`},
+    info: function() {return `30% de chance de causar ${tagBurn}`},
     hitEffect: function(target) { if (rng(0.30)) moveBuff(target,'burn') },
 }
 
@@ -2792,7 +2792,7 @@ move.liquidation = {
     rarity: 3,
     type: "water",
     power: 80,
-    info: function() {return `30% chance to increase Defense by 50%`},
+    info: function() {return `30% de chance de aumentar o Defense em 50%`},
     hitEffect: function(target) { if (rng(0.30)) moveBuff(target,'defup1',"self") },
 }
 
@@ -2818,7 +2818,7 @@ move.muddyWater = {
     rarity: 3,
     type: "water",
     power: 100,
-    info: function() {return `30% chance to decrease enemy Speed by 50%`},
+    info: function() {return `30% de chance de reduzir o Speed do inimigo em 50%`},
     hitEffect: function(target) { if (rng(0.30)) moveBuff(target,'spedown1') },
 }
 
@@ -2829,7 +2829,7 @@ move.hydroPump = {
     type: "water",
     power: 120,
     timer: defaultPlayerMoveTimer*1.2,
-    info: function() {return `Attacks x1.2 slower than usual`} ,
+    info: function() {return `Ataca x1.2 mais devagar que o normal`} ,
 }
 
 
@@ -2839,7 +2839,7 @@ move.waveCrash = {  //new
     rarity: 3,
     type: "water",
     power: demeritBp,
-    info: function() {return `Decreases Attack by 50%`},
+    info: function() {return `Reduz o Attack em 50%`},
     hitEffect: function(target) { moveBuff(target,'atkdown1','self') },
     unaffectedBy: [ability.sheerForce.id],
 }
@@ -2869,7 +2869,7 @@ move.magicalLeaf = {
     rarity: 2,
     type: "grass",
     power: 50,
-    info: function() {return `50% chance to decrease enemy Special Attack by 50%`},
+    info: function() {return `50% de chance de reduzir o Special Attack do inimigo em 50%`},
     hitEffect: function(target) { if (rng(0.50)) moveBuff(target,'satkdown1') },
 }
 
@@ -2879,7 +2879,7 @@ move.bulletSeed = {
     rarity: 2,
     type: "grass",
     power: 20,
-    info: function() {return `Hits 2-5 times`},
+    info: function() {return `Acerta de 2 a 5 vezes`},
     multihit: [2,5],
 }
 
@@ -2890,7 +2890,7 @@ move.razorLeaf = {
     type: "grass",
     power: 65,
     affectedBy: [ability.sharpness.id],
-    info: function() {return `30% chance to decrease enemy Defense by 50%`},
+    info: function() {return `30% de chance de reduzir o Defense do inimigo em 50%`},
     hitEffect: function(target) { if (rng(0.30)) moveBuff(target,'defdown1') },
 }
 
@@ -2900,7 +2900,7 @@ move.stunSpore = {
     rarity: 2,
     type: "grass",
     power: 0,
-    info: function() {return `Inflicts ${tagParalysis}`},
+    info: function() {return `Causa ${tagParalysis}`},
     hitEffect: function(target) { moveBuff(target,'paralysis') },
 }
 
@@ -2911,7 +2911,7 @@ move.ragePowder = {
     rarity: 2,
     type: "grass",
     power: 0,
-    info: function() {return `Inflicts ${tagConfused}, but increases enemy Special Attack by 100%`},
+    info: function() {return `Causa ${tagConfused}, mas aumenta o Special Attack do inimigo em 100%`},
     hitEffect: function(target) { moveBuff(target,'confused'); moveBuff(target,'satkup2') },
 }
 
@@ -2930,7 +2930,7 @@ move.energyBall = {
     rarity: 3,
     type: "grass",
     power: 90,
-    info: function() {return `10% chance to decrease enemy Special Defense by 50%`},
+    info: function() {return `10% de chance de reduzir o Special Defense do inimigo em 50%`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'sdefdown1') },
     affectedBy: [ability.megaLauncher.id]
 }
@@ -2942,7 +2942,7 @@ move.solarBeam = {
     type: "grass",
     power: 120,
     timer: defaultPlayerMoveTimer*1.2,
-    info: function() {return `Attacks x1.2 slower than usual`} ,
+    info: function() {return `Ataca x1.2 mais devagar que o normal`} ,
 }
 
 move.solarBlade = { 
@@ -2952,7 +2952,7 @@ move.solarBlade = {
     type: "grass",
     power: 125,
     timer: defaultPlayerMoveTimer*1.2,
-    info: function() {return `Attacks x1.2 slower than usual`},
+    info: function() {return `Ataca x1.2 mais devagar que o normal`},
 }
 
 move.seedBomb = {
@@ -2961,7 +2961,7 @@ move.seedBomb = {
     rarity: 3,
     type: "grass",
     power: 90,
-    info: function() {return `10% chance to decrease enemy Attack by 50%`},
+    info: function() {return `10% de chance de reduzir o Attack do inimigo em 50%`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'atkdown1') },
 }
 
@@ -2971,7 +2971,7 @@ move.cottonSpore = {
     rarity: 3,
     type: "grass",
     power: 0,
-    info: function() {return `Decreases enemy Speed by 75%`},
+    info: function() {return `Reduz o Speed do inimigo em 75%`},
     hitEffect: function(target) { moveBuff(target,'spedown2') },
 }
 
@@ -2981,7 +2981,7 @@ move.spore = {
     rarity: 3,
     type: "grass",
     power: 0,
-    info: function() {return `50% chance to inflict ${tagSleep}`},
+    info: function() {return `50% de chance de causar ${tagSleep}`},
     hitEffect: function(target) { if (rng(0.50)) moveBuff(target,'sleep') },
 }
 
@@ -2991,7 +2991,7 @@ move.grassyTerrain = {
     rarity: 3,
     type: "grass",
     power: 0,
-    info: function() {return `Changes the weather to ${tagGrassyTerrain}`} ,
+    info: function() {return `Muda o clima para ${tagGrassyTerrain}`} ,
     hitEffect: function(target) { changeWeather("grassyTerrain") },
 }
 
@@ -3001,7 +3001,7 @@ move.leafStorm = {
     rarity: 3,
     type: "grass",
     power: demeritBp,
-    info: function() {return `Decreases Special Attack by 50%`},
+    info: function() {return `Reduz o Special Attack em 50%`},
     hitEffect: function(target) { moveBuff(target,'satkdown1','self') },
     unaffectedBy: [ability.sheerForce.id],
     affectedBy: [ability.windRider.id]
@@ -3026,7 +3026,7 @@ move.vacuumWave = {
     type: "fighting",
     power: 40,
     timer: defaultPlayerMoveTimer/1.2,
-    info: function() {return `Attacks x1.2 faster than usual`} ,
+    info: function() {return `Ataca x1.2 mais rápido que o normal`} ,
 }
 
 move.machPunk = {
@@ -3037,7 +3037,7 @@ move.machPunk = {
     type: "fighting",
     power: 40,
     timer: defaultPlayerMoveTimer/1.2,
-    info: function() {return `Attacks x1.2 faster than usual`},
+    info: function() {return `Ataca x1.2 mais rápido que o normal`},
     affectedBy: [ability.ironFist.id]
 }
 
@@ -3047,7 +3047,7 @@ move.armThrust = {
     rarity: 2,
     type: "fighting",
     power: 20,
-    info: function() {return `Hits 2-5 times`},
+    info: function() {return `Acerta de 2 a 5 vezes`},
     multihit: [2,5],
 }
 
@@ -3057,7 +3057,7 @@ move.powerupPunch = {
     rarity: 2,
     type: "fighting",
     power: 50,
-    info: function() {return `50% chance to increase Attack by 50%`},
+    info: function() {return `50% de chance de aumentar o Attack em 50%`},
     hitEffect: function(target) { if (rng(0.50))  moveBuff(target,'atkup1','self') },
     affectedBy: [ability.ironFist.id]
 }
@@ -3069,7 +3069,7 @@ move.stormThrow = {
     rarity: 2,
     type: "fighting",
     power: 60,
-    info: function() {return `Power increases by x1.2-1.5 if Defense/Special Defense is risen`},
+    info: function() {return `O poder aumenta x1.2 a x1.5 se Defense/Special Defense estiver elevada`},
     powerMod : function() { if (team[exploreActiveMember].buffs?.defup2 > 0 || team[exploreActiveMember].buffs?.sdefup2 > 0) { return 1.5} else if (team[exploreActiveMember].buffs?.defup1 > 0 || team[exploreActiveMember].buffs?.sdefup1 > 0) {return 1.2} else return 1 },
 }
 
@@ -3079,7 +3079,7 @@ move.lowSweep = {
     rarity: 2,
     type: "fighting",
     power: 60,
-    info: function() {return `Decreases enemy Speed by 50%`},
+    info: function() {return `Reduz o Speed do inimigo em 50%`},
     hitEffect: function(target) { moveBuff(target,'spedown1') },
 }
 
@@ -3098,7 +3098,7 @@ move.brickBreak = {
     rarity: 3,
     type: "fighting",
     power: 70,
-    info: function() {return `30% chance to decrease enemy Defense by 50%`},
+    info: function() {return `30% de chance de reduzir o Defense do inimigo em 50%`},
     hitEffect: function(target) { if (rng(0.30)) moveBuff(target,'defdown1') },
 }
 
@@ -3108,7 +3108,7 @@ move.skyUppercut = {
     rarity: 3,
     type: "fighting",
     power: 85,
-    info: function() {return `Power doubles if the target is Flying-Type`},
+    info: function() {return `O poder dobra se o alvo for do tipo Flying`},
     powerMod : function() { if (pkmn[saved.currentPkmn].type.includes("flying")) { return 2} else return 1 },
 }
 
@@ -3118,7 +3118,7 @@ move.hammerArm = {
     rarity: 3,
     type: "fighting",
     power: demeritBp,
-    info: function() {return `Decreases Speed by 50%`},
+    info: function() {return `Reduz o Speed em 50%`},
     hitEffect: function(target) { moveBuff(target,'spedown1','self') },
     unaffectedBy: [ability.sheerForce.id],
 }
@@ -3138,7 +3138,7 @@ move.bulkUp = {
     rarity: 3,
     type: "fighting",
     power: 0,
-    info: function() {return `Increases Attack and Defense by 50%`},
+    info: function() {return `Aumenta o Attack e o Defense em 50%`},
     hitEffect: function(target) { moveBuff(target,'atkup1',"self"); moveBuff(target,'defup1',"self") },
     restricted: true,
 }
@@ -3157,7 +3157,7 @@ move.closeCombat = {
     rarity: 3,
     type: "fighting",
     power: 120,
-    info: function() {return `Decreases Defense and Special Defense by 50%`},
+    info: function() {return `Reduz o Defense e o Special Defense em 50%`},
     hitEffect: function(target) { moveBuff(target,'defdown1','self'); moveBuff(target,'sdefdown1','self') },
     unaffectedBy: [ability.sheerForce.id],
 }
@@ -3168,7 +3168,7 @@ move.superpower = {
     rarity: 3,
     type: "fighting",
     power: 150,
-    info: function() {return `Decreases Defense and Attack by 50%`},
+    info: function() {return `Reduz o Defense e o Attack em 50%`},
     hitEffect: function(target) { moveBuff(target,'defdown1','self'); moveBuff(target,'atkdown1','self') },
     unaffectedBy: [ability.sheerForce.id],
 }
@@ -3180,7 +3180,7 @@ move.focusBlast = {
     type: "fighting",
     power: 100*1.2,
     timer: defaultPlayerMoveTimer*1.2,
-    info: function() {return `Attacks x1.2 slower than usual`},
+    info: function() {return `Ataca x1.2 mais devagar que o normal`},
     affectedBy: [ability.megaLauncher.id]
 }
 
@@ -3191,7 +3191,7 @@ move.crossRoom = {
     rarity: 3,
     type: "fighting",
     power: 0,
-    info: function() {return `Changes the weather to ${tagCrossRoom}`} ,
+    info: function() {return `Muda o clima para ${tagCrossRoom}`} ,
     hitEffect: function(target) { changeWeather("crossRoom") },
 }
 
@@ -3205,7 +3205,7 @@ move.confusion = {
     type: "psychic",
     power: 35,
     timer: defaultPlayerMoveTimer/1.2,
-    info: function() {return `Attacks x1.2 faster than usual`} ,
+    info: function() {return `Ataca x1.2 mais rápido que o normal`} ,
 }
 
 move.psybeam = {
@@ -3214,7 +3214,7 @@ move.psybeam = {
     rarity: 2,
     type: "psychic",
     power: 60,
-    info: function() {return `30% chance to inflict ${tagConfused}`},
+    info: function() {return `30% de chance de causar ${tagConfused}`},
     hitEffect: function(target) { if (rng(0.30)) moveBuff(target,'confused') },
 }
 
@@ -3225,7 +3225,7 @@ move.futureSight = {
     type: "psychic",
     power: 120,
     timer: defaultPlayerMoveTimer*2,
-    info: function() {return `Attacks x2 slower than usual`} ,
+    info: function() {return `Ataca x2 mais devagar que o normal`} ,
 }
 
 move.psychoCut = {
@@ -3262,7 +3262,7 @@ move.twinBeam = {
     rarity: 3,
     type: "psychic",
     power: 40,
-    info: function() {return `Hits 2 times`},
+    info: function() {return `Acerta 2 vezes`},
     multihit: [2,2],
 }
 
@@ -3272,7 +3272,7 @@ move.psychic = {
     rarity: 3,
     type: "psychic",
     power: 90,
-    info: function() {return `10% chance to decrease enemy Special Defense by 50%`},
+    info: function() {return `10% de chance de reduzir o Special Defense do inimigo em 50%`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'sdefdown1') },
 }
 
@@ -3290,7 +3290,7 @@ move.amnesia = {
     rarity: 3,
     type: "psychic",
     power: 0,
-    info: function() {return `Increases Special Defense by 100%`},
+    info: function() {return `Aumenta o Special Defense em 100%`},
     hitEffect: function(target) { moveBuff(target,'sdefup2',"self")},
 }
 
@@ -3300,7 +3300,7 @@ move.barrier = {
     rarity: 3,
     type: "psychic",
     power: 0,
-    info: function() {return `Increases Defense by 100%`},
+    info: function() {return `Aumenta o Defense em 100%`},
     hitEffect: function(target) { moveBuff(target,'defup2',"self")},
 }
 
@@ -3310,7 +3310,7 @@ move.agility = {
     rarity: 3,
     type: "psychic",
     power: 0,
-    info: function() {return `Increases Speed by 75%`},
+    info: function() {return `Aumenta o Speed em 75%`},
     hitEffect: function(target) { moveBuff(target,'speup2',"self")},
     affectedBy: [ability.dancer.id],
     restricted: true,
@@ -3322,7 +3322,7 @@ move.calmMind = {
     rarity: 3,
     type: "psychic",
     power: 0,
-    info: function() {return `Increases Special Defense and Special Attack by 50%`},
+    info: function() {return `Aumenta o Special Defense e o Special Attack em 50%`},
     hitEffect: function(target) { moveBuff(target,'sdefup1',"self"); moveBuff(target,'satkup1',"self") },
     restricted: true,
 }
@@ -3335,7 +3335,7 @@ move.psychoBoost = {  //new
     rarity: 3,
     type: "psychic",
     power: demeritBp,
-    info: function() {return `Decreases Special Attack by 50%`},
+    info: function() {return `Reduz o Special Attack em 50%`},
     hitEffect: function(target) { moveBuff(target,'satkdown1','self') },
     unaffectedBy: [ability.sheerForce.id],
 }
@@ -3348,7 +3348,7 @@ move.reflect = {
     rarity: 3,
     type: "psychic",
     power: 0,
-    info: function() {return `Changes the weather to ${tagReflect}`} ,
+    info: function() {return `Muda o clima para ${tagReflect}`} ,
     hitEffect: function(target) { changeWeather("reflect") },
 }*/
 
@@ -3370,7 +3370,7 @@ move.accelerock = {
     type: "rock",
     power: 40,
     timer: defaultPlayerMoveTimer/1.2,
-    info: function() {return `Attacks x1.2 faster than usual`} ,
+    info: function() {return `Ataca x1.2 mais rápido que o normal`} ,
 }
 
 move.rockBlast = {  
@@ -3379,7 +3379,7 @@ move.rockBlast = {
     rarity: 2,
     type: "rock",
     power: 20,
-    info: function() {return `Hits 2-5 times`},
+    info: function() {return `Acerta de 2 a 5 vezes`},
     multihit: [2,5],
     affectedBy: [ability.megaLauncher.id]
 }
@@ -3390,7 +3390,7 @@ move.rollout = {
     rarity: 2,
     type: "rock",
     power: 55,
-    info: function() {return `Multiplies base power by 1.2x everytime its used, up to 5 times. Depletes all stacks upon switching Pokemon`},
+    info: function() {return `O poder base é multiplicado por 1.2x a cada uso, até 5 vezes. Zera ao trocar de Pokémon`},
     buildup: 0,
     powerMod : function() { return 1 * Math.pow(1.2,this.buildup) },
     hitEffect: function(target) { if (this.buildup<5) this.buildup++;   },
@@ -3402,7 +3402,7 @@ move.ancientPower = {
     rarity: 2,
     type: "rock",
     power: 60,
-    info: function() {return `10% chance to increase all Stats by 50%`},
+    info: function() {return `10% de chance de aumentar todos os status em 50%`},
     hitEffect: function(target) { if (rng(0.10)) {moveBuff(target,'satkup1',"self");moveBuff(target,'atkup1',"self");moveBuff(target,'defup1',"self");moveBuff(target,'sdefup1',"self");moveBuff(target,'speup1',"self");} },
 }
 
@@ -3412,7 +3412,7 @@ move.smackDown = {
     rarity: 2,
     type: "rock",
     power: 50,
-    info: function() {return `Power doubles if the target is Flying-Type`},
+    info: function() {return `O poder dobra se o alvo for do tipo Flying`},
     powerMod : function() { if (pkmn[saved.currentPkmn].type.includes("flying")) { return 2} else return 1 },
 }
 
@@ -3422,7 +3422,7 @@ move.gemstoneCrush = {
     rarity: 2,
     type: "rock",
     power: 20,
-    info: function() {return `Hits 2-5 times`},
+    info: function() {return `Acerta de 2 a 5 vezes`},
     multihit: [2,5],
 }
 
@@ -3432,7 +3432,7 @@ move.rockTomb = {
     rarity: 3,
     type: "rock",
     power: 60,
-    info: function() {return `Decreases enemy Speed by 50%`},
+    info: function() {return `Reduz o Speed do inimigo em 50%`},
     hitEffect: function(target) { moveBuff(target,'spedown1') },
 }
 
@@ -3444,7 +3444,7 @@ move.rockSlide = {
     rarity: 3,
     type: "rock",
     power: 75,
-    info: function() {return `Power increases by x1.2-1.5 if Defense/Special Defense is risen`},
+    info: function() {return `O poder aumenta x1.2 a x1.5 se Defense/Special Defense estiver elevada`},
     powerMod : function() { if (team[exploreActiveMember].buffs?.defup2 > 0 || team[exploreActiveMember].buffs?.sdefup2 > 0) { return 1.5} else if (team[exploreActiveMember].buffs?.defup1 > 0 || team[exploreActiveMember].buffs?.sdefup1 > 0) {return 1.2} else return 1 },
 }
 
@@ -3471,7 +3471,7 @@ move.meteorBeam = {
     type: "rock",
     power: 120,
     timer: defaultPlayerMoveTimer*1.2,
-    info: function() {return `Attacks x1.2 slower than usual`} ,
+    info: function() {return `Ataca x1.2 mais devagar que o normal`} ,
 }
 
 move.rockPolish = {
@@ -3480,7 +3480,7 @@ move.rockPolish = {
     rarity: 3,
     type: "rock",
     power: 0,
-    info: function() {return `Increases Speed by 75%`},
+    info: function() {return `Aumenta o Speed em 75%`},
     hitEffect: function(target) { moveBuff(target,'speup2',"self")},
     restricted: true,
 }
@@ -3491,7 +3491,7 @@ move.wrathOfTheLand = {  //new
     rarity: 3,
     type: "rock",
     power: demeritBp,
-    info: function() {return `Decreases Special Attack by 50%`},
+    info: function() {return `Reduz o Special Attack em 50%`},
     hitEffect: function(target) { moveBuff(target,'satkdown1','self') },
     unaffectedBy: [ability.sheerForce.id],
 }
@@ -3504,7 +3504,7 @@ move.lick = {
     rarity: 1,
     type: "ghost",
     power: 30,
-    info: function() {return `10% chance to inflict ${tagParalysis}`},
+    info: function() {return `10% de chance de causar ${tagParalysis}`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'paralysis') },
 }
 
@@ -3515,7 +3515,7 @@ move.shadowSneak = {
     type: "ghost",
     power: 40,
     timer: defaultPlayerMoveTimer/1.2,
-    info: function() {return `Attacks x1.2 faster than usual`} ,
+    info: function() {return `Ataca x1.2 mais rápido que o normal`} ,
 }
 
 move.confuseRay = {
@@ -3524,7 +3524,7 @@ move.confuseRay = {
     rarity: 2,
     type: "ghost",
     power: 0,
-    info: function() {return `Inflicts ${tagConfused}`},
+    info: function() {return `Causa ${tagConfused}`},
     hitEffect: function(target) { moveBuff(target,'confused') },
 }
 
@@ -3537,7 +3537,7 @@ move.willOWisp = {
     rarity: 2,
     type: "ghost",
     power: 0,
-    info: function() {return `Inflicts ${tagBurn}`},
+    info: function() {return `Causa ${tagBurn}`},
     hitEffect: function(target) { moveBuff(target,'burn') },
 }
 
@@ -3547,7 +3547,7 @@ move.fog = {
     rarity: 2,
     type: "ghost",
     power: 0,
-    info: function() {return `Changes the weather to ${tagFoggy}`} ,
+    info: function() {return `Muda o clima para ${tagFoggy}`} ,
     hitEffect: function(target) { changeWeather("foggy") },
 }
 
@@ -3557,7 +3557,7 @@ move.ominousWind = {
     rarity: 2,
     type: "ghost",
     power: 60,
-    info: function() {return `10% chance to increase all Stats by 50%`},
+    info: function() {return `10% de chance de aumentar todos os status em 50%`},
     hitEffect: function(target) { if (rng(0.10)) {moveBuff(target,'satkup1',"self");moveBuff(target,'atkup1',"self");moveBuff(target,'defup1',"self");moveBuff(target,'sdefup1',"self");moveBuff(target,'speup1',"self");} },
     affectedBy: [ability.windRider.id]
 }
@@ -3568,7 +3568,7 @@ move.hex = {
     rarity: 2,
     type: "ghost",
     power: 65,
-    info: function() {return `Power doubles if the target has a status effect`},
+    info: function() {return `O poder dobra se o alvo tiver uma condição de status`},
     powerMod : function() { if (wildBuffs.paralysis>0 || wildBuffs.burn>0 || wildBuffs.freeze>0  || wildBuffs.confused>0  || wildBuffs.poisoned>0  ) { return 2} else return 1 },
 }
 
@@ -3596,7 +3596,7 @@ move.shadowBall = {
     rarity: 3,
     type: "ghost",
     power: 80,
-    info: function() {return `10% chance to decrease enemy Special Defense by 50%`},
+    info: function() {return `10% de chance de reduzir o Special Defense do inimigo em 50%`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'sdefdown1') },
     affectedBy: [ability.megaLauncher.id]
 }
@@ -3608,7 +3608,7 @@ move.phantomForce = {
     type: "ghost",
     power: 120,
     timer: defaultPlayerMoveTimer*1.2,
-    info: function() {return `Attacks x1.2 slower than usual`} ,
+    info: function() {return `Ataca x1.2 mais devagar que o normal`} ,
 }
 
 //dragon
@@ -3626,7 +3626,7 @@ move.dragonTail = {
     rarity: 2,
     type: "dragon",
     power: 60,
-    info: function() {return `30% chance to increase Attack by 50%`},
+    info: function() {return `30% de chance de aumentar o Attack em 50%`},
     hitEffect: function(target) { if (rng(0.30)) moveBuff(target,'atkup1',"self") },
 }
 
@@ -3636,7 +3636,7 @@ move.dualChop = {
     rarity: 2,
     type: "dragon",
     power: 40,
-    info: function() {return `Hits 2 times`},
+    info: function() {return `Acerta 2 vezes`},
     multihit: [2,2],
 }
 
@@ -3646,7 +3646,7 @@ move.dragonBreath = {
     rarity: 2,
     type: "dragon",
     power: 65,
-    info: function() {return `10% chance to inflict ${tagParalysis}`},
+    info: function() {return `10% de chance de causar ${tagParalysis}`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'paralysis') },
 }
 
@@ -3665,7 +3665,7 @@ move.scaleShot = {
     rarity: 2,
     type: "dragon",
     power: 20,
-    info: function() {return `Hits 2-5 times`},
+    info: function() {return `Acerta de 2 a 5 vezes`},
     multihit: [2,5],
 }
 
@@ -3686,7 +3686,7 @@ move.dragonRush = {
     type: "dragon",
     power: 90,
     timer: defaultPlayerMoveTimer*1.2,
-    info: function() {return `Attacks x1.2 slower than usual. Power increases by x1.2-1.5 if Defense/Special Defense is risen`},
+    info: function() {return `Ataca x1.2 mais devagar que o normal. O poder aumenta x1.2 a x1.5 se Defense/Special Defense estiver elevada`},
     powerMod : function() { if (team[exploreActiveMember].buffs?.defup2 > 0 || team[exploreActiveMember].buffs?.sdefup2 > 0) { return 1.5} else if (team[exploreActiveMember].buffs?.defup1 > 0 || team[exploreActiveMember].buffs?.sdefup1 > 0) {return 1.2} else return 1 },
 }
 
@@ -3696,7 +3696,7 @@ move.outrage = {
     rarity: 3,
     type: "dragon",
     power: demeritBp,
-    info: function() {return `Inflicts ${tagConfused} on the user`},
+    info: function() {return `Causa ${tagConfused} no próprio usuário`},
     hitEffect: function(target) { moveBuff(target,'confused',"self") },
     unaffectedBy: [ability.sheerForce.id],
 }
@@ -3707,7 +3707,7 @@ move.dracoMeteor = {
     rarity: 3,
     type: "dragon",
     power: demeritBp,
-    info: function() {return `Decreases Special Attack by 50%`},
+    info: function() {return `Reduz o Special Attack em 50%`},
     hitEffect: function(target) { moveBuff(target,'satkdown1','self') },
     unaffectedBy: [ability.sheerForce.id],
 }
@@ -3719,7 +3719,7 @@ move.dragonDance = {
     type: "dragon",
     power: 0,
     timer: defaultPlayerMoveTimer*1.4,
-    info: function() {return `Increases Attack and Speed by 50%. Attacks x1.4 slower than usual`},
+    info: function() {return `Aumenta o Attack e o Speed em 50%. Ataca x1.4 mais devagar`},
     hitEffect: function(target) { moveBuff(target,'atkup1',"self"); moveBuff(target,'speup1',"self") },
     affectedBy: [ability.dancer.id],
     restricted: true,
@@ -3741,7 +3741,7 @@ move.snarl = {
     rarity: 2,
     type: "dark",
     power: 55,
-    info: function() {return `Decreases enemy Special Attack by 50%`},
+    info: function() {return `Reduz o Special Attack do inimigo em 50%`},
     hitEffect: function(target) { moveBuff(target,'satkdown1') },
     affectedBy: [ability.cacophony.id]
 }
@@ -3762,7 +3762,7 @@ move.feintAttack = {
     type: "dark",
     power: 40,
     timer: defaultPlayerMoveTimer/1.2,
-    info: function() {return `Attacks x1.2 faster than usual`},
+    info: function() {return `Ataca x1.2 mais rápido que o normal`},
 }
 
 move.knockOff = {
@@ -3771,7 +3771,7 @@ move.knockOff = {
     rarity: 2,
     type: "dark",
     power: 65,
-    info: function() {return `30% chance to decrease enemy Defense by 50%`},
+    info: function() {return `30% de chance de reduzir o Defense do inimigo em 50%`},
     hitEffect: function(target) { if (rng(0.30)) moveBuff(target,'defdown1') },
 }
 
@@ -3782,7 +3782,7 @@ move.crunch = {
     rarity: 2,
     type: "dark",
     power: 70,
-    info: function() {return `10% chance to decrease enemy Defense by 50%`},
+    info: function() {return `10% de chance de reduzir o Defense do inimigo em 50%`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'defdown1') },
     affectedBy: [ability.strongJaw.id]
 }
@@ -3804,7 +3804,7 @@ move.honeClaws = {
     type: "dark",
     power: 0,
     timer: defaultPlayerMoveTimer*1.4,
-    info: function() {return `Increases Attack and Speed by 50%. Attacks x1.4 slower than usual`},
+    info: function() {return `Aumenta o Attack e o Speed em 50%. Ataca x1.4 mais devagar`},
     hitEffect: function(target) { moveBuff(target,'atkup1',"self"); moveBuff(target,'speup1',"self") },
     restricted: true,
 }
@@ -3816,7 +3816,7 @@ move.nightDaze = {
     rarity: 3,
     type: "dark",
     power: 85,
-    info: function() {return `10% chance to decrease enemy Speed by 50%`},
+    info: function() {return `10% de chance de reduzir o Speed do inimigo em 50%`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'spedown1') }
 }
 
@@ -3835,7 +3835,7 @@ move.fakeTears = {
     rarity: 3,
     type: "dark",
     power: 0,
-    info: function() {return `Decreases enemy Special Defense by 100%`},
+    info: function() {return `Reduz o Special Defense do inimigo em 100%`},
     hitEffect: function(target) { moveBuff(target,'sdefdown2') },
     restricted: true,
 }
@@ -3846,7 +3846,7 @@ move.nastyPlot = {
     rarity: 3,
     type: "dark",
     power: 0,
-    info: function() {return `Increases Special Attack by 100%`},
+    info: function() {return `Aumenta o Special Attack em 100%`},
     hitEffect: function(target) { moveBuff(target,'satkup2',"self");},
     restricted: true,
 }
@@ -3857,7 +3857,7 @@ move.memento = {
     rarity: 3,
     type: "dark",
     power: 0,
-    info: function() {return `Faints the user and decreases enemy Attack and Special Attack by 100%`},
+    info: function() {return `O usuário desmaia e o Attack e o Special Attack do inimigo caem 100%`},
     hitEffect: function(target) { if (target=="wild") {
         moveBuff(target,'satkdown2');
         moveBuff(target,'atkdown2');
@@ -3873,7 +3873,7 @@ move.trickRoom = {
     rarity: 3,
     type: "dark",
     power: 0,
-    info: function() {return `Changes the weather to ${tagTrickRoom}`} ,
+    info: function() {return `Muda o clima para ${tagTrickRoom}`} ,
     hitEffect: function(target) { changeWeather("trickRoom") },
 }
 
@@ -3883,7 +3883,7 @@ move.embargo = { //new
     rarity: 3,
     type: "dark",
     power: 0,
-    info: function() {return `Prevents the enemy to use the move in the slot embargo was used. This is treated as a status effect`},
+    info: function() {return `Impede o inimigo de usar o golpe do espaço onde o Embargo foi usado. Conta como condição de status`},
     hitEffect: function(target) { moveBuff(target,'embargo') },
     notUsableByEnemy: true,
 }
@@ -3895,7 +3895,7 @@ move.brutalSwing = {  //new
     rarity: 3,
     type: "dark",
     power: demeritBp,
-    info: function() {return `Decreases Attack by 50%`},
+    info: function() {return `Reduz o Attack em 50%`},
     hitEffect: function(target) { moveBuff(target,'atkdown1','self') },
     unaffectedBy: [ability.sheerForce.id],
 }
@@ -3912,7 +3912,7 @@ move.disarmingVoice = {
     power: 40,
     affectedBy: [ability.cacophony.id],
     timer: defaultPlayerMoveTimer/1.2,
-    info: function() {return `Attacks x1.2 faster than usual`} ,
+    info: function() {return `Ataca x1.2 mais rápido que o normal`} ,
 }
 
 move.drainingKiss = {  
@@ -3921,7 +3921,7 @@ move.drainingKiss = {
     rarity: 2,
     type: "fairy",
     power: 50,
-    info: function() {return `50% chance to decrease enemy Defense by 50%`},
+    info: function() {return `50% de chance de reduzir o Defense do inimigo em 50%`},
     hitEffect: function(target) { if (rng(0.50)) moveBuff(target,'defdown1') }
 }
 
@@ -3931,7 +3931,7 @@ move.fairyWind = {
     rarity: 2,
     type: "fairy",
     power: 60,
-    info: function() {return `30% chance to decrease enemy Speed by 50%`},
+    info: function() {return `30% de chance de reduzir o Speed do inimigo em 50%`},
     hitEffect: function(target) { if (rng(0.30)) moveBuff(target,'spedown1') },
     affectedBy: [ability.windRider.id]
 }
@@ -3942,7 +3942,7 @@ move.echoedVoice = {
     rarity: 2,
     type: "fairy",
     power: 50,
-    info: function() {return `Multiplies base power by 1.2x everytime its used, up to 5 times. Depletes all stacks upon switching Pokemon`},
+    info: function() {return `O poder base é multiplicado por 1.2x a cada uso, até 5 vezes. Zera ao trocar de Pokémon`},
     buildup: 0,
     powerMod : function() { return 1 * Math.pow(1.2,this.buildup) },
     hitEffect: function(target) { if (this.buildup<5) this.buildup++;   },
@@ -3964,7 +3964,7 @@ move.mirrorShrapnel = {
     rarity: 2,
     type: "fairy",
     power: 20,
-    info: function() {return `Hits 2-5 times`},
+    info: function() {return `Acerta de 2 a 5 vezes`},
     multihit: [2,5],
 }
 
@@ -3974,7 +3974,7 @@ move.spiritBreak = {
     rarity: 3,
     type: "fairy",
     power: 75,
-    info: function() {return `50% chance to decrease enemy Attack by 50%`},
+    info: function() {return `50% de chance de reduzir o Attack do inimigo em 50%`},
     hitEffect: function(target) { if (rng(0.50)) moveBuff(target,'atkdown1') },
 }
 
@@ -4011,7 +4011,7 @@ move.moonblast = {
     rarity: 3,
     type: "fairy",
     power: 95,
-    info: function() {return `10% chance to decrease enemy Special Attack by 50%`},
+    info: function() {return `10% de chance de reduzir o Special Attack do inimigo em 50%`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'satkdown1') },
     affectedBy: [ability.megaLauncher.id]
 }
@@ -4023,7 +4023,7 @@ move.babydollEyes = {
     rarity: 1,
     type: "fairy",
     power: 0,
-    info: function() {return `Decreases enemy Attack by 50%`},
+    info: function() {return `Reduz o Attack do inimigo em 50%`},
     hitEffect: function(target) { moveBuff(target,'atkdown1') },
 }
 
@@ -4033,7 +4033,7 @@ move.charm = {
     rarity: 2,
     type: "fairy",
     power: 0,
-    info: function() {return `Decreases enemy Attack by 100%`},
+    info: function() {return `Reduz o Attack do inimigo em 100%`},
     hitEffect: function(target) { moveBuff(target,'atkdown2') },
 }
 
@@ -4043,7 +4043,7 @@ move.sweetKiss = {
     rarity: 1,
     type: "fairy",
     power: 0,
-    info: function() {return `Inflicts ${tagConfused}`},
+    info: function() {return `Causa ${tagConfused}`},
     hitEffect: function(target) { moveBuff(target,'confused') },
 }
 
@@ -4053,7 +4053,7 @@ move.mistyTerrain = {
     rarity: 3,
     type: "fairy",
     power: 0,
-    info: function() {return `Changes the weather to ${tagMistyTerrain}`} ,
+    info: function() {return `Muda o clima para ${tagMistyTerrain}`} ,
     hitEffect: function(target) { changeWeather("mistyTerrain") },
 }
 
@@ -4064,7 +4064,7 @@ move.lightScreen = {
     rarity: 3,
     type: "fairy",
     power: 0,
-    info: function() {return `Changes the weather to ${tagLightScreen}`} ,
+    info: function() {return `Muda o clima para ${tagLightScreen}`} ,
     hitEffect: function(target) { changeWeather("lightScreen") },
     notUsableByEnemy: true,
 }
@@ -4075,7 +4075,7 @@ move.magicalTorque = {  //new
     rarity: 3,
     type: "fairy",
     power: demeritBp,
-    info: function() {return `Decreases Attack by 50%`},
+    info: function() {return `Reduz o Attack em 50%`},
     hitEffect: function(target) { moveBuff(target,'atkdown1','self') },
     unaffectedBy: [ability.sheerForce.id],
 }
@@ -4090,7 +4090,7 @@ move.acupressure = {
     split: "special",
     type: "normal",
     power: 0,
-    info: function() {return `Raises by 100% two random stats`},
+    info: function() {return `Aumenta dois status ao acaso em 100%`},
     hitEffect: function(target) { 
         const picked = arrayPick(["atkup2","satkup2","defup2","sdefup2","speup2",],2)
         moveBuff(target,picked[0],"self");
@@ -4102,7 +4102,7 @@ move.batonPass = {
     split: "special",
     type: "normal",
     power: 0,
-    info: function() {return `User transfers all of its stat changes and status to a the entire team and faints. This move can only be present once per team`},
+    info: function() {return `Passa todas as mudanças de status e condições para o time inteiro e desmaia. Só um no time`},
     hitEffect: function(target) { 
     for (const member in team){
         for (const i in team[exploreActiveMember].buffs){
@@ -4126,7 +4126,7 @@ move.bellyDrum = {
     split: "special",
     type: "normal",
     power: 0,
-    info: function() {return `Increases Attack by 150% but decreases Defense and Special Defense by 50%`},
+    info: function() {return `Aumenta o Attack em 150% e reduz o Defense e o Special Defense em 50%`},
     hitEffect: function(target) { moveBuff(target,'defdown1',"self"); moveBuff(target,'sdefdown1',"self"); moveBuff(target,'atkup1',"self"); moveBuff(target,'atkup2',"self") },
     affectedBy: [ability.dancer.id],
     restricted: true,
@@ -4149,7 +4149,7 @@ move.cometPunch = {
     split: "physical",
     type: "normal",
     power: t4Base/3,
-    info: function() {return `Hits 2-5 times`},
+    info: function() {return `Acerta de 2 a 5 vezes`},
     multihit: [2,5],
     affectedBy: [ability.ironFist.id]
 }
@@ -4158,7 +4158,7 @@ move.payDay = {
     split: "special",
     type: "normal",
     power: 0,
-    info: function() {return `Once used,increases the weight of rare item drops by 1% for the current battle. Multiple uses wont stack. Works always for everyone regardless of the user`},
+    info: function() {return `Depois de usado, aumenta em 1% o peso dos itens raros nesta batalha. Não acumula`},
     hitEffect: function(target) { 
         saved.hasPayDayBeenUsed = true
     },
@@ -4168,7 +4168,7 @@ move.teatime = {
     split: "special",
     type: "normal",
     power: 0,
-    info: function() {return `Once used,increases the weight of rare Pokemon by 1% for the current battle. Multiple uses wont stack. Works always for everyone regardless of the user`},
+    info: function() {return `Depois de usado, aumenta em 1% o peso dos Pokémon raros nesta batalha. Não acumula`},
     hitEffect: function(target) { 
         saved.hasTeatimeBeenUsed = true
     },
@@ -4178,14 +4178,14 @@ move.metronome = {
     split: "special",
     type: "normal",
     power: 0,
-    info: function() {return `User performs any move at random`},
+    info: function() {return `Usa um golpe qualquer, ao acaso`},
 }
 
 move.mimic = {
     split: "special",
     type: "psychic",
     power: 0,
-    info: function() {return `Perform the first move of the oponent, at double the damage`},
+    info: function() {return `Usa o primeiro golpe do oponente com o dobro do dano`},
 }
 
 move.meFirst = {
@@ -4193,14 +4193,14 @@ move.meFirst = {
     type: "normal",
     power: 0,
     timer: defaultPlayerMoveTimer/3,
-    info: function() {return `Perform the first move of the oponent. Attacks x3 faster than usual`} ,
+    info: function() {return `Usa o primeiro golpe do oponente, x3 mais rápido`} ,
 }
 
 move.burnUp = {
     split: "special",
     type: "fire",
     power: t4Base-60,
-    info: function() {return `Inflicts ${tagBurn}`},
+    info: function() {return `Causa ${tagBurn}`},
     hitEffect: function(target) { moveBuff(target,'burn') },
 }
 
@@ -4208,7 +4208,7 @@ move.magmaStorm = {
     split: "special",
     type: "fire",
     power: t4Base-60,
-    info: function() {return `Changes the weather to ${tagSunny}`},
+    info: function() {return `Muda o clima para ${tagSunny}`},
     hitEffect: function(target) { changeWeather("sunny"); },
     affectedBy: [ability.windRider.id]
 }
@@ -4217,7 +4217,7 @@ move.inferno = {
     split: "special",
     type: "fire",
     power: t4Base+60,
-    info: function() {return `Decreases Defense and Special Defense by 100%`},
+    info: function() {return `Reduz o Defense e o Special Defense em 100%`},
     hitEffect: function(target) { moveBuff(target,'defdown2',"self"); moveBuff(target,'sdefdown2',"self"); },
     unaffectedBy: [ability.sheerForce.id],
 }
@@ -4226,7 +4226,7 @@ move.aquaStep = {
     split: "physical",
     type: "water",
     power: t4Base-60,
-    info: function() {return `Increases Speed by 50%`},
+    info: function() {return `Aumenta o Speed em 50%`},
     hitEffect: function(target) { moveBuff(target,'speup1','self') },
     affectedBy: [ability.dancer.id]
 }
@@ -4236,7 +4236,7 @@ move.hydroCannon = {
     type: "water",
     power: t4Base*1.5,
     timer: defaultPlayerMoveTimer*1.5,
-    info: function() {return `Attacks x1.5 slower than usual`},
+    info: function() {return `Ataca x1.5 mais devagar que o normal`},
     affectedBy: [ability.megaLauncher.id]
 }
 
@@ -4245,14 +4245,14 @@ move.gigatonHammer = {
     type: "steel",
     power: t4Base*1.5,
     timer: defaultPlayerMoveTimer*1.5,
-    info: function() {return `Attacks x1.5 slower than usual`}
+    info: function() {return `Ataca x1.5 mais devagar que o normal`}
 }
 
 move.razorShell = {
     split: "physical",
     type: "water",
     power: t4Base-20,
-    info: function() {return `50% chance to decrease enemy Defense by 50%`},
+    info: function() {return `50% de chance de reduzir o Defense do inimigo em 50%`},
     hitEffect: function(target) { if (rng(0.50)) moveBuff(target,'defdown1') },
     affectedBy: [ability.sharpness.id]
 }
@@ -4261,7 +4261,7 @@ move.tripleDive = {
     split: "physical",
     type: "water",
     power: (t4Base+30)/3,
-    info: function() {return `Hits 3 times`},
+    info: function() {return `Acerta 3 vezes`},
     multihit: [3,3],
 }
 
@@ -4270,14 +4270,14 @@ move.electroBall = {
     type: "electric",
     power: t4Base/2,
     timer: defaultPlayerMoveTimer/2,
-    info: function() {return `Attacks x2 faster than usual`} ,
+    info: function() {return `Ataca x2 mais rápido que o normal`} ,
 }
 
 move.charge = {
     split: "special",
     type: "electric",
     power: 0,
-    info: function() {return `Increases Special Attack by 100%, Defense by 50% and Special Defense by 50%`},
+    info: function() {return `Aumenta o Special Attack em 100% e aumenta o , o Defense em 50% e aumenta o Special Defense em 50%`},
     hitEffect: function(target) { moveBuff(target,'satkup2',"self"); moveBuff(target,'sdefup1',"self"), moveBuff(target,'defup1',"self") },
     restricted:true
 }
@@ -4286,7 +4286,7 @@ move.ionise = {
     split: "special",
     type: "electric",
     power: 0,
-    info: function() {return `Increases Special Attack by 100% and Special Defense by 100%`},
+    info: function() {return `Aumenta o Special Attack em 100% e aumenta o Special Defense em 100%`},
     hitEffect: function(target) { moveBuff(target,'satkup2',"self"); moveBuff(target,'sdefup2',"self") },
     restricted:true
 }
@@ -4295,7 +4295,7 @@ move.appleAcid = {
     split: "special",
     type: "grass",
     power: t4Base-50,
-    info: function() {return `Decreases enemy Defense by 50%`},
+    info: function() {return `Reduz o Defense do inimigo em 50%`},
     hitEffect: function(target) { moveBuff(target,'defdown1') },
 }
 
@@ -4311,14 +4311,14 @@ move.frenzyPlant = {
     type: "grass",
     power: t4Base*1.5,
     timer: defaultPlayerMoveTimer*1.5,
-    info: function() {return `Attacks x1.5 slower than usual`} ,
+    info: function() {return `Ataca x1.5 mais devagar que o normal`} ,
 }
 
 move.trailblaze = {
     split: "physical",
     type: "grass",
     power: t4Base-30,
-    info: function() {return `Increases Speed by 50%`},
+    info: function() {return `Aumenta o Speed em 50%`},
     hitEffect: function(target) { moveBuff(target,'speup1','self') },
 }
 
@@ -4326,7 +4326,7 @@ move.auraWheel = {
     split: "physical",
     type: "electric",
     power: t4Base-40,
-    info: function() {return `Increases Speed by 50%`},
+    info: function() {return `Aumenta o Speed em 50%`},
     hitEffect: function(target) { moveBuff(target,'speup1','self') },
 }
 
@@ -4334,14 +4334,14 @@ move.freezeDry = {
     split: "special",
     type: "ice",
     power: t4Base,
-    info: function() {return `Super-effective against Water-types`} ,
+    info: function() {return `Super efetivo contra o tipo Water`} ,
 }
 
 move.snowscape = { 
     split: "special",
     type: "ice",
     power: 0,
-    info: function() {return `Changes the weather to ${tagHail} and increases Special Attack by 50%`} ,
+    info: function() {return `Muda o clima para ${tagHail} e aumenta o Special Attack em 50%`} ,
     hitEffect: function(target) { changeWeather("hail"); moveBuff(target,'satkup1',"self") },
 }
 
@@ -4349,7 +4349,7 @@ move.venoshock = {
     split: "special",
     type: "poison",
     power: (t4Base+20)/2,
-    info: function() {return `Power doubles if the target is ${tagPoisoned}`},
+    info: function() {return `O poder dobra se o alvo estiver com ${tagPoisoned}`},
     powerMod : function() { if (wildBuffs.poisoned>0 ) { return 2} else return 1 },
 }
 
@@ -4357,7 +4357,7 @@ move.toxicThread = {
     split: "special",
     type: "poison",
     power: 0,
-    info: function() {return `Inflicts ${tagPoisoned} and decreases enemy Speed by 50%`},
+    info: function() {return `Causa ${tagPoisoned} e reduz o Speed do inimigo em 50%`},
     hitEffect: function(target) { moveBuff(target,'poisoned'); moveBuff(target,'spedown1') },
 }
 
@@ -4371,7 +4371,7 @@ move.blazeKick = {
     split: "physical",
     type: "fire",
     power: t4Base,
-    info: function() {return `10% chance to inflict ${tagBurn}`},
+    info: function() {return `10% de chance de causar ${tagBurn}`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'burn') },
 }
 
@@ -4380,7 +4380,7 @@ move.pyroBall = {
     type: "fire",
     power: t4Base/2,
     timer: defaultPlayerMoveTimer/2,
-    info: function() {return `Attacks x2 faster than usual`} ,
+    info: function() {return `Ataca x2 mais rápido que o normal`} ,
     affectedBy: [ability.megaLauncher.id]
 
 }
@@ -4390,14 +4390,14 @@ move.braveBird = {
     type: "flying",
     power: t4Base*1.2,
     timer: defaultPlayerMoveTimer*1.2,
-    info: function() {return `Attacks x1.2 slower than usual`} ,
+    info: function() {return `Ataca x1.2 mais devagar que o normal`} ,
 }
 
 move.spectralThief = {
     split: "physical",
     type: "ghost",
     power: t4Base-20,
-    info: function() {return `Steals the stat changes of the enemy`},
+    info: function() {return `Rouba as mudanças de status do inimigo`},
     hitEffect: function(target) { 
 
     for (const buff in wildBuffs){
@@ -4421,7 +4421,7 @@ move.moongeistBeam = {
     split: "special",
     type: "ghost",
     power: t4Base,
-    info: function() {return `Bypasses all defense buffs`},
+    info: function() {return `Ignora todos os aumentos de defesa`},
     defenseBypass : true,
 }
 
@@ -4429,7 +4429,7 @@ move.sunsteelStrike = {
     split: "physical",
     type: "steel",
     power: t4Base,
-    info: function() {return `Bypasses all defense buffs`},
+    info: function() {return `Ignora todos os aumentos de defesa`},
     defenseBypass : true,
 }
 
@@ -4451,7 +4451,7 @@ move.sacredFire = {
     split: "physical",
     type: "fire",
     power: t4Base,
-    info: function() {return `10% chance to inflict ${tagBurn}`},
+    info: function() {return `10% de chance de causar ${tagBurn}`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'burn') },
 }
 
@@ -4460,7 +4460,7 @@ move.crabhammer = {
     type: "water",
     power: (t4Base+10)*1.2,
     timer: defaultPlayerMoveTimer*1.2,
-    info: function() {return `Attacks x1.2 slower than usual`} ,
+    info: function() {return `Ataca x1.2 mais devagar que o normal`} ,
     affectedBy: [ability.toughClaws.id]
 }
 
@@ -4468,7 +4468,7 @@ move.iceHammer = {
     split: "physical",
     type: "ice",
     power: demeritBp+30,
-    info: function() {return `Decreases Speed by 50%`},
+    info: function() {return `Reduz o Speed em 50%`},
     hitEffect: function(target) { moveBuff(target,'spedown1','self') },
     unaffectedBy: [ability.sheerForce.id],
 }
@@ -4477,7 +4477,7 @@ move.dragonDarts = {
     split: "physical",
     type: "dragon",
     power: 50,
-    info: function() {return `Hits 2 times`},
+    info: function() {return `Acerta 2 vezes`},
     multihit: [2,2],
     affectedBy: [ability.megaLauncher.id]
 }
@@ -4512,7 +4512,7 @@ move.needleArm = {
     split: "physical",
     type: "grass",
     power: demeritBp+60,
-    info: function() {return `Decreases Attack by 100%`},
+    info: function() {return `Reduz o Attack em 100%`},
     hitEffect: function(target) { moveBuff(target,'atkdown2',`self`); },
     unaffectedBy: [ability.sheerForce.id],
 }
@@ -4534,7 +4534,7 @@ move.dragonEnergy = {
     type: "dragon",
     power: t4Base*1.5,
     timer: defaultPlayerMoveTimer*1.5,
-    info: function() {return `Attacks x1.5 slower than usual`} ,
+    info: function() {return `Ataca x1.5 mais devagar que o normal`} ,
 }
 
 move.thunderCage = {
@@ -4542,7 +4542,7 @@ move.thunderCage = {
     type: "electric",
     power: t4Base/2,
     timer: defaultPlayerMoveTimer/2,
-    info: function() {return `Attacks x2 faster than usual`} ,
+    info: function() {return `Ataca x2 mais rápido que o normal`} ,
 }
 
 
@@ -4550,7 +4550,7 @@ move.ruination = {
     split: "physical",
     type: "dark",
     power: t4Base,
-    info: function() {return `Attack becomes physical or special to match the highest stat of the user`},
+    info: function() {return `Vira físico ou especial conforme o maior status do usuário`},
     castEffect: function(target) {
     if (pkmn[ team[exploreActiveMember].pkmn.id ].bst.atk>pkmn[ team[exploreActiveMember].pkmn.id ].bst.satk){
         this.split = "physical"
@@ -4568,7 +4568,7 @@ move.sparklingAria = {
     split: "special",
     type: "water",
     power: t4Base,
-    info: function() {return `Removes ${tagBurn} for the entire party`},
+    info: function() {return `Remove ${tagBurn} de todo o time`},
     hitEffect: function(target) { 
         for (const slot in team) {
             team[slot].buffs.burn = 0
@@ -4581,7 +4581,7 @@ move.floralHealing = {
     split: "special",
     type: "fairy",
     power: 0,
-    info: function() {return `Removes all status effect for the entire party`},
+    info: function() {return `Remove todas as condições de status do time`},
     hitEffect: function(target) { 
         for (const slot in team) {
             team[slot].buffs.burn = 0
@@ -4598,7 +4598,7 @@ move.revelationDance = {
     split: "special",
     type: "normal",
     power: 100,
-    info: function() {return `Type changes based on the first type of the user`},
+    info: function() {return `O tipo muda conforme o primeiro tipo do usuário`},
     castEffect: function(target) {
         this.type = pkmn[ team[exploreActiveMember].pkmn.id ].type[0]
         
@@ -4610,7 +4610,7 @@ move.weatherBall = { //añade forecast ability guarro
     split: "special",
     type: "normal",
     power: (t4Base+30)/2,
-    info: function() {return `Power doubles under a weather condition, and type changes depending on it (${tagSunny} is Fire, ${tagRainy} is Water, ${tagSandstorm} is Ground, ${tagHail} is Ice, ${tagFoggy} is Ghost, ${tagElectricTerrain} is Electric, ${tagGrassyTerrain} is Grass, ${tagMistyTerrain} is Psychic )`},
+    info: function() {return `O poder dobra sob um clima, e o tipo muda conforme ele (${tagSunny} é Fire, ${tagRainy} é Water, ${tagSandstorm} é Ground, ${tagHail} é Ice, ${tagFoggy} é Ghost, ${tagElectricTerrain} é Electric, ${tagGrassyTerrain} é Grass, ${tagMistyTerrain} é Psychic )`},
     castEffect: function(target) {
         this.power = (t4Base+30)/2,
         this.type = "normal"
@@ -4634,7 +4634,7 @@ move.poisonTail = {
     split: "physical",
     type: "poison",
     power: t4Base+20,
-    info: function() {return `20% chance to inflict ${tagPoisoned}`},
+    info: function() {return `20% de chance de causar ${tagPoisoned}`},
     hitEffect: function(target) { if (rng(0.20)) moveBuff(target,'poisoned') },
 }
 
@@ -4644,7 +4644,7 @@ move.heatCrash = {
     split: "physical",
     type: "fire",
     power: demeritBp+30,
-    info: function() {return `Decreases Attack by 50%`},
+    info: function() {return `Reduz o Attack em 50%`},
     hitEffect: function(target) { moveBuff(target,'atkdown1',`self`); },
     unaffectedBy: [ability.sheerForce.id],
 }
@@ -4653,7 +4653,7 @@ move.chatter = {
     split: "special",
     type: "flying",
     power: t4Base+30,
-    info: function() {return `20% chance to inflict ${tagConfused}`},
+    info: function() {return `20% de chance de causar ${tagConfused}`},
     hitEffect: function(target) { if (rng(0.20)) moveBuff(target,'confused') },
     affectedBy: [ability.cacophony.id]
 }
@@ -4662,7 +4662,7 @@ move.voltTackle = {
     split: "physical",
     type: "electric",
     power: t4Base,
-    info: function() {return `10% chance to inflict ${tagParalysis}`},
+    info: function() {return `10% de chance de causar ${tagParalysis}`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'paralysis') },
 }
 
@@ -4677,7 +4677,7 @@ move.lovelyKiss = {
     split: "physical",
     type: "fairy",
     power: t4Base+30,
-    info: function() {return `10% chance to inflict ${tagConfused}`},
+    info: function() {return `10% de chance de causar ${tagConfused}`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'confused') },
 }
 
@@ -4692,7 +4692,7 @@ move.lightOfRuin = {
     type: "fairy",
     power: 300,
     timer: defaultPlayerMoveTimer*2,
-    info: function() {return `Attacks x2 slower than usual`} ,
+    info: function() {return `Ataca x2 mais devagar que o normal`} ,
 }
 
 move.spacialRend = {
@@ -4734,7 +4734,7 @@ move.noRetreat = {
     split: "special",
     type: "fighting",
     power: 0,
-    info: function() {return `Increase all Stats by 50%`},
+    info: function() {return `Aumenta todos os status em 50%`},
     hitEffect: function(target) { moveBuff(target,'satkup1',"self");moveBuff(target,'atkup1',"self");moveBuff(target,'defup1',"self");moveBuff(target,'sdefup1',"self");moveBuff(target,'speup1',"self"); },
     restricted: true,
 }
@@ -4743,7 +4743,7 @@ move.storedPower = {
     split: "special",
     type: "psychic",
     power: 60,
-    info: function() {return `Increases base power by 30 for every unique stat up of the user`},
+    info: function() {return `Ganha 30 de poder base para cada aumento de status diferente do usuário`},
     castEffect: function(target) {
         let power = 60
         if (team[exploreActiveMember].buffs?.satkup1 > 0) power += 30
@@ -4764,7 +4764,7 @@ move.chillyReception = {
     split: "special",
     type: "ice",
     power: 0,
-    info: function() {return `Changes the weather to ${tagHail} and switches to the next party member`} ,
+    info: function() {return `Muda o clima para ${tagHail} e troca para o próximo do time`} ,
     hitEffect: function(target) { changeWeather("hail"); if (target=="wild" && saved.currentArea != "training") switchMemberNext() },
 }
 
@@ -4772,7 +4772,7 @@ move.camouflage = {
     split: "special",
     type: "bug",
     power: 0,
-    info: function() {return `Temporarily changes the type of the user corresponding to the weather, and increases Speed by 75%`},
+    info: function() {return `Muda temporariamente o tipo do usuário conforme o clima e aumenta o Speed em 75%`},
     hitEffect: function(target) {
         moveBuff(target,'speup2',"self");
         if (saved.weatherTimer>0){
@@ -4799,7 +4799,7 @@ move.tailGlow = {
     split: "special",
     type: "bug",
     power: 0,
-    info: function() {return `Increases Special Attack by 150%. Attacks x1.5 slower than usual`},
+    info: function() {return `Aumenta o Special Attack em 150%. Ataca x1.5 mais devagar`},
     hitEffect: function(target) { moveBuff(target,'satkup1',"self"); moveBuff(target,'satkup2',"self") },
     affectedBy: [ability.dancer.id],
     restricted: true,
@@ -4810,7 +4810,7 @@ move.luminaCrash = {
     split: "special",
     type: "psychic",
     power: t4Base,
-    info: function() {return `Power increases by x1.2-1.5 if Speed is risen`},
+    info: function() {return `O poder aumenta x1.2 a x1.5 se o Speed estiver elevado`},
     powerMod : function() { if (team[exploreActiveMember].buffs?.speup2 > 0) { return 1.5} else if (team[exploreActiveMember].buffs?.speup1 > 0) {return 1.2} else return 1 },
 }
 
@@ -4820,14 +4820,14 @@ move.flyingPress = {
     type: "fighting",
     power: t4Base*1.2,
     timer: defaultPlayerMoveTimer*1.2,
-    info: function() {return `Attacks x1.2 slower than usual`} ,
+    info: function() {return `Ataca x1.2 mais devagar que o normal`} ,
 }
 
 move.mountainGale = { 
     split: "physical",
     type: "ice",
     power: demeritBp+50,
-    info: function() {return `Decreases Speed by 50%`},
+    info: function() {return `Reduz o Speed em 50%`},
     hitEffect: function(target) { moveBuff(target,'spedown1','self') },
     unaffectedBy: [ability.sheerForce.id],
 }
@@ -4837,7 +4837,7 @@ move.jetPunch = {
     type: "water",
     power: t4Base/1.5,
     timer: defaultPlayerMoveTimer/1.5,
-    info: function() {return `Attacks x1.5 faster than usual`},
+    info: function() {return `Ataca x1.5 mais rápido que o normal`},
     unaffectedBy: [ability.ironFist.id],
 }
 
@@ -4847,7 +4847,7 @@ move.roarOfTime = {
     type: "dragon",
     power: t4Base*1.2,
     timer: defaultPlayerMoveTimer*1.2,
-    info: function() {return `Attacks x1.2 slower than usual`},
+    info: function() {return `Ataca x1.2 mais devagar que o normal`},
     affectedBy: [ability.cacophony.id]
 }
 
@@ -4856,7 +4856,7 @@ move.doomDesire = {
     type: "steel",
     power: t4Base*1.5,
     timer: defaultPlayerMoveTimer*1.5,
-    info: function() {return `Attacks x1.5 slower than usual`} ,
+    info: function() {return `Ataca x1.5 mais devagar que o normal`} ,
 }
 
 move.beakBlast = {
@@ -4864,21 +4864,21 @@ move.beakBlast = {
     type: "normal",
     power: t4Base*1.5,
     timer: defaultPlayerMoveTimer*1.5,
-    info: function() {return `Attacks x1.5 slower than usual`} ,
+    info: function() {return `Ataca x1.5 mais devagar que o normal`} ,
 }
 
 move.shadowForce = { 
     split: "physical",
     type: "ghost",
     power: t4Base-20,
-    info: function() {return `Can hit regardless of the typing`},
+    info: function() {return `Acerta independentemente do tipo`},
 }
 
 move.blueFlare = {
     split: "special",
     type: "fire",
     power: t4Base-20,
-    info: function() {return `30% chance to inflict ${tagBurn}`},
+    info: function() {return `30% de chance de causar ${tagBurn}`},
     hitEffect: function(target) { if (rng(0.30)) moveBuff(target,'burn') },
 }
 
@@ -4886,7 +4886,7 @@ move.boltStrike = {
     split: "physical",
     type: "electric",
     power: t4Base-20,
-    info: function() {return `30% chance to inflict ${tagParalysis}`},
+    info: function() {return `30% de chance de causar ${tagParalysis}`},
     hitEffect: function(target) { if (rng(0.30)) moveBuff(target,'paralysis') },
 }
 
@@ -4894,7 +4894,7 @@ move.glaciate = {
     split: "special",
     type: "ice",
     power: t4Base-30,
-    info: function() {return `20% chance to inflict ${tagFreeze}`},
+    info: function() {return `20% de chance de causar ${tagFreeze}`},
     hitEffect: function(target) { if (rng(0.20)) moveBuff(target,'freeze') },
 }
 
@@ -4902,7 +4902,7 @@ move.howl = {
     split: "special",
     type: "normal",
     power: 0,
-    info: function() {return `Increases Attack by 100% to the entire team`},
+    info: function() {return `Aumenta o Attack em 100% para o time inteiro`},
     hitEffect: function(target) { moveBuff(target,'atkup2',"team")},
     affectedBy: [ability.cacophony.id],
     restricted : true,
@@ -4912,7 +4912,7 @@ move.lunarDance = {
     split: "special",
     type: "psychic",
     power: 0,
-    info: function() {return `Increases Special Attack by 100% to the entire team`},
+    info: function() {return `Aumenta o Special Attack em 100% para o time inteiro`},
     hitEffect: function(target) { moveBuff(target,'satkup2',"team")},
     affectedBy: [ability.dancer.id],
     restricted : true,
@@ -4922,7 +4922,7 @@ move.aromaticMist = {
     split: "special",
     type: "fairy",
     power: 0,
-    info: function() {return `Increases Special Defense by 100% to the entire team`},
+    info: function() {return `Aumenta o Special Defense em 100% para o time inteiro`},
     hitEffect: function(target) { moveBuff(target,'sdefup2',"team")},
 }
 
@@ -4930,7 +4930,7 @@ move.fairyLock = {
     split: "special",
     type: "fairy",
     power: 0,
-    info: function() {return `Temporarily adds Fairy to the type of the enemy. Super-effective damage bonus dealt from temporal types is halved, and applying a second temporary type replaces the first one`},
+    info: function() {return `Adiciona temporariamente o tipo Fairy ao inimigo. O bônus de super efetivo contra tipos temporários é reduzido pela metade, e um segundo tipo temporário substitui o primeiro`},
     hitEffect: function(target) { if (pkmn[saved.currentPkmn].type.includes("fairy")) return; pkmn[saved.currentPkmn].temporalType = [`fairy`] },
 }
 
@@ -4938,7 +4938,7 @@ move.electrify = {
     split: "special",
     type: "electric",
     power: 0,
-    info: function() {return `Temporarily adds Electric to the type of the enemy. Super-effective damage bonus dealt from temporal types is halved, and applying a second temporary type replaces the first one`},
+    info: function() {return `Adiciona temporariamente o tipo Electric ao inimigo. O bônus de super efetivo contra tipos temporários é reduzido pela metade, e um segundo tipo temporário substitui o primeiro`},
     hitEffect: function(target) { if (pkmn[saved.currentPkmn].type.includes("electric")) return; pkmn[saved.currentPkmn].temporalType = [`electric`] },
 }
 
@@ -4946,7 +4946,7 @@ move.forestCurse = {
     split: "special",
     type: "grass",
     power: 0,
-    info: function() {return `Temporarily adds Grass to the type of the enemy. Super-effective damage bonus dealt from temporal types is halved, and applying a second temporary type replaces the first one`},
+    info: function() {return `Adiciona temporariamente o tipo Grass ao inimigo. O bônus de super efetivo contra tipos temporários é reduzido pela metade, e um segundo tipo temporário substitui o primeiro`},
     hitEffect: function(target) { if (pkmn[saved.currentPkmn].type.includes("grass")) return; pkmn[saved.currentPkmn].temporalType = [`grass`] },
 }
 
@@ -4954,7 +4954,7 @@ move.trickOrTreat = {
     split: "special",
     type: "ghost",
     power: 0,
-    info: function() {return `Temporarily adds Ghost to the type of the enemy. Super-effective damage bonus dealt from temporal types is halved, and applying a second temporary type replaces the first one`},
+    info: function() {return `Adiciona temporariamente o tipo Ghost ao inimigo. O bônus de super efetivo contra tipos temporários é reduzido pela metade, e um segundo tipo temporário substitui o primeiro`},
     hitEffect: function(target) { if (pkmn[saved.currentPkmn].type.includes("ghost")) return; pkmn[saved.currentPkmn].temporalType = [`ghost`] },
 }
 
@@ -4962,7 +4962,7 @@ move.soak = {
     split: "special",
     type: "water",
     power: 0,
-    info: function() {return `Temporarily adds Water to the type of the enemy. Super-effective damage bonus dealt from temporal types is halved, and applying a second temporary type replaces the first one`},
+    info: function() {return `Adiciona temporariamente o tipo Water ao inimigo. O bônus de super efetivo contra tipos temporários é reduzido pela metade, e um segundo tipo temporário substitui o primeiro`},
     hitEffect: function(target) { if (pkmn[saved.currentPkmn].type.includes("water")) return; pkmn[saved.currentPkmn].temporalType = [`water`] },
 }
 
@@ -4970,7 +4970,7 @@ move.magicPowder = {
     split: "special",
     type: "psychic",
     power: 0,
-    info: function() {return `Temporarily adds Psychic to the type of the enemy. Super-effective damage bonus dealt from temporal types is halved, and applying a second temporary type replaces the first one`},
+    info: function() {return `Adiciona temporariamente o tipo Psychic ao inimigo. O bônus de super efetivo contra tipos temporários é reduzido pela metade, e um segundo tipo temporário substitui o primeiro`},
     hitEffect: function(target) { if (pkmn[saved.currentPkmn].type.includes("psychic")) return; pkmn[saved.currentPkmn].temporalType = [`psychic`] },
 }
 
@@ -4978,7 +4978,7 @@ move.mudSport = {
     split: "special",
     type: "ground",
     power: 0,
-    info: function() {return `Temporarily adds Ground to the type of the enemy. Super-effective damage bonus dealt from temporal types is halved, and applying a second temporary type replaces the first one`},
+    info: function() {return `Adiciona temporariamente o tipo Ground ao inimigo. O bônus de super efetivo contra tipos temporários é reduzido pela metade, e um segundo tipo temporário substitui o primeiro`},
     hitEffect: function(target) { if (pkmn[saved.currentPkmn].type.includes("ground")) return; pkmn[saved.currentPkmn].temporalType = [`ground`] },
 }
 
@@ -4986,7 +4986,7 @@ move.boneRush = {
     split: "physical",
     type: "ground",
     power: t4Base/3,
-    info: function() {return `Hits 2-5 times`},
+    info: function() {return `Acerta de 2 a 5 vezes`},
     multihit: [2,5],
 }
 
@@ -4994,7 +4994,7 @@ move.clamp = {
     split: "physical",
     type: "water",
     power: t4Base/3,
-    info: function() {return `Hits 2-5 times`},
+    info: function() {return `Acerta de 2 a 5 vezes`},
     multihit: [2,5],
 }
 
@@ -5002,7 +5002,7 @@ move.waterShuriken = {
     split: "special",
     type: "water",
     power: t4Base/3,
-    info: function() {return `Hits 2-5 times`},
+    info: function() {return `Acerta de 2 a 5 vezes`},
     multihit: [2,5],
 }
 
@@ -5010,7 +5010,7 @@ move.barbBarrage = {
     split: "physical",
     type: "poison",
     power: 40,
-    info: function() {return `Hits 2-5 times`},
+    info: function() {return `Acerta de 2 a 5 vezes`},
     multihit: [2,5],
 }
 
@@ -5018,7 +5018,7 @@ move.barrage = {
     split: "physical",
     type: "grass",
     power: (t4Base+30)/3,
-    info: function() {return `Hits 2-5 times`},
+    info: function() {return `Acerta de 2 a 5 vezes`},
     multihit: [2,5],
 }
 
@@ -5026,7 +5026,7 @@ move.mysticalPower = {
     split: "special",
     type: "psychic",
     power: t4Base-20,
-    info: function() {return `50% chance to increase Special Attack by 50%`},
+    info: function() {return `50% de chance de aumentar o Special Attack em 50%`},
     hitEffect: function(target) { if (rng(0.50))  moveBuff(target,'satkup1','self') },
 }
 
@@ -5034,7 +5034,7 @@ move.psyshieldBash = {
     split: "physical",
     type: "psychic",
     power: t4Base-20,
-    info: function() {return `Increases Defense by 50%`},
+    info: function() {return `Aumenta o Defense em 50%`},
     hitEffect: function(target) { moveBuff(target,'defup1',"self") },
     affectedBy: [ability.metalhead.id]
 }
@@ -5043,7 +5043,7 @@ move.sketch = {
     split: "special",
     type: "normal",
     power: 0,
-    info: function() {return `Executes the first move slot`},
+    info: function() {return `Usa o golpe do primeiro espaço`},
 }
 
 
@@ -5052,14 +5052,14 @@ move.prismaticLaser = {
     type: "psychic",
     power: t4Base*1.2,
     timer: defaultPlayerMoveTimer*1.2,
-    info: function() {return `Attacks x1.2 slower than usual`} ,
+    info: function() {return `Ataca x1.2 mais devagar que o normal`} ,
 }
 
 move.lusterPurge = {
     split: "special",
     type: "psychic",
     power: t4Base-20,
-    info: function() {return `50% chance to decrease enemy Special Defense by 50%`},
+    info: function() {return `50% de chance de reduzir o Special Defense do inimigo em 50%`},
     hitEffect: function(target) { if (rng(0.50)) moveBuff(target,'sdefdown1') },
 }
 
@@ -5067,7 +5067,7 @@ move.mistBall = {
     split: "special",
     type: "psychic",
     power: t4Base-10,
-    info: function() {return `50% chance to decrease enemy Special Attack by 50%`},
+    info: function() {return `50% de chance de reduzir o Special Attack do inimigo em 50%`},
     hitEffect: function(target) { if (rng(0.50)) moveBuff(target,'satkdown1') },
 }
 
@@ -5075,7 +5075,7 @@ move.dynamicPunch = {
     split: "physical",
     type: "fighting",
     power: t4Base-40,
-    info: function() {return `Inflicts ${tagConfused}`},
+    info: function() {return `Causa ${tagConfused}`},
     hitEffect: function(target) { moveBuff(target,'confused') },
     affectedBy: [ability.ironFist.id]
 }
@@ -5084,7 +5084,7 @@ move.thunderousKick = {
     split: "physical",
     type: "fighting",
     power: t4Base-40,
-    info: function() {return `Decreases enemy Defense by 50%`},
+    info: function() {return `Reduz o Defense do inimigo em 50%`},
     hitEffect: function(target) { moveBuff(target,'defdown1') },
 }
 
@@ -5092,7 +5092,7 @@ move.fieryWrath = {
     split: "special",
     type: "dark",
     power: t4Base-40,
-    info: function() {return `Decreases enemy Special Defense by 50%`},
+    info: function() {return `Reduz o Special Defense do inimigo em 50%`},
     hitEffect: function(target) { moveBuff(target,'sdefdown1') },
 }
 
@@ -5100,7 +5100,7 @@ move.freezingGlare = {
     split: "special",
     type: "psychic",
     power: t4Base-40,
-    info: function() {return `Decreases enemy Speed by 50%`},
+    info: function() {return `Reduz o Speed do inimigo em 50%`},
     hitEffect: function(target) { moveBuff(target,'spedown1') },
 }
 
@@ -5109,14 +5109,14 @@ move.meteorAssault = {
     type: "fighting",
     power: (t4Base+20)*1.2,
     timer: defaultPlayerMoveTimer*1.2,
-    info: function() {return `Attacks x1.2 slower than usual`},
+    info: function() {return `Ataca x1.2 mais devagar que o normal`},
 }
 
 move.cottonGuard = {
     split: "special",
     type: "grass",
     power: 0,
-    info: function() {return `Increases Defense by 100% and Special Defense by 50%`},
+    info: function() {return `Aumenta o Defense em 100% e aumenta o Special Defense em 50%`},
     hitEffect: function(target) { moveBuff(target,'defup2',"self"); moveBuff(target,'sdefup1',"self")},
 }
 
@@ -5125,7 +5125,7 @@ move.kingsShield = {
     split: "special",
     type: "steel",
     power: 0,
-    info: function() {return `Increases Special Defense by 100% and Defense by 50%`},
+    info: function() {return `Aumenta o Special Defense em 100% e aumenta o Defense em 50%`},
     hitEffect: function(target) { moveBuff(target,'defup1',"self"); moveBuff(target,'sdefup2',"self")},
 }
 
@@ -5133,7 +5133,7 @@ move.drumBeating = {
     split: "physical",
     type: "grass",
     power: t4Base-30,
-    info: function() {return `Decreases enemy Speed by 50%`},
+    info: function() {return `Reduz o Speed do inimigo em 50%`},
     hitEffect: function(target) { moveBuff(target,'spedown1') },
     affectedBy: [ability.dancer.id]
 }
@@ -5142,7 +5142,7 @@ move.tropKick = {
     split: "physical",
     type: "grass",
     power: t4Base,
-    info: function() {return `Decreases enemy Attack by 50%`},
+    info: function() {return `Reduz o Attack do inimigo em 50%`},
     hitEffect: function(target) { moveBuff(target,'atkdown1') },
 }
 
@@ -5151,7 +5151,7 @@ move.fireLash = {
     split: "physical",
     type: "fire",
     power: t4Base-40,
-    info: function() {return `Inflicts ${tagPoisoned}`},
+    info: function() {return `Causa ${tagPoisoned}`},
     hitEffect: function(target) { moveBuff(target,'poisoned') },
 }
 
@@ -5159,7 +5159,7 @@ move.clangingScales = {
     split: "special",
     type: "dragon",
     power: t4Base-20,
-    info: function() {return `Decreases enemy Defense by 50%`},
+    info: function() {return `Reduz o Defense do inimigo em 50%`},
     hitEffect: function(target) { moveBuff(target,'defdown1') },
     affectedBy: [ability.cacophony.id]
 }
@@ -5168,7 +5168,7 @@ move.shiftGear = {
     split: "special",
     type: "steel", 
     power: 0,
-    info: function() {return `Increases Attack by 50% and Speed by 50%`},
+    info: function() {return `Aumenta o Attack em 50% e aumenta o Speed em 50%`},
     hitEffect: function(target) { moveBuff(target,'atkup1',"self"); moveBuff(target,'speup1',"self") },
     restricted: true,
 }
@@ -5177,7 +5177,7 @@ move.kinesis = {
     split: "special",
     type: "psychic",
     power: 0,
-    info: function() {return `Increases Special Attack by 100% and Special Defense by 50%`},
+    info: function() {return `Aumenta o Special Attack em 100% e aumenta o Special Defense em 50%`},
     hitEffect: function(target) { moveBuff(target,'satkup2',"self"); moveBuff(target,'sdefup1',"self") },
     restricted: true,
 }
@@ -5186,7 +5186,7 @@ move.gearUp = {
     split: "special",
     type: "steel",
     power: 0,
-    info: function() {return `Increases Attack and Speed by 50% to the entire team`},
+    info: function() {return `Aumenta o Attack e o Speed em 50% para o time inteiro`},
     hitEffect: function(target) { moveBuff(target,'atkup1',"team"); moveBuff(target,'speup1',"team");},
     restricted: true,
 }
@@ -5195,7 +5195,7 @@ move.relicSong = {
     split: "special",
     type: "normal",
     power: t4Base-30,
-    info: function() {return `20% chance to inflict ${tagSleep}`},
+    info: function() {return `20% de chance de causar ${tagSleep}`},
     hitEffect: function(target) { if (rng(0.20)) moveBuff(target,'sleep') },
     affectedBy: [ability.cacophony.id]
 }
@@ -5204,7 +5204,7 @@ move.zapCannon = {
     split: "special",
     type: "electric",
     power: t4Base-50,
-    info: function() {return `Inflicts ${tagParalysis}`},
+    info: function() {return `Causa ${tagParalysis}`},
     hitEffect: function(target) { moveBuff(target,'paralysis'); },
     affectedBy: [ability.megaLauncher.id]
 }
@@ -5213,7 +5213,7 @@ move.triAttack = {
     split: "special",
     type: "normal",
     power: t4Base+10,
-    info: function() {return `10% chance to inflict ${tagBurn},${tagParalysis} or ${tagFreeze}`},
+    info: function() {return `10% de chance de causar ${tagBurn},${tagParalysis} ou ${tagFreeze}`},
     hitEffect: function(target) { if (rng(0.10)){ if (rng(0.33)) {moveBuff(target,'burn')} else if (rng(0.50)) { moveBuff(target,'paralysis')} else moveBuff(target,'freeze') }},
 }
 
@@ -5227,7 +5227,7 @@ move.rageFist = {
     split: "physical",
     type: "ghost",
     power: t4Base/2,
-    info: function() {return `Multiplies base power by 1.2x everytime its used, up to 5 times. Depletes all stacks upon switching Pokemon`},
+    info: function() {return `O poder base é multiplicado por 1.2x a cada uso, até 5 vezes. Zera ao trocar de Pokémon`},
     buildup: 0,
     powerMod : function() { return 1 * Math.pow(1.2,this.buildup) },
     hitEffect: function(target) { if (this.buildup<5) this.buildup++;    },
@@ -5238,7 +5238,7 @@ move.iceBall = {
     split: "physical",
     type: "ice",
     power: (t4Base+30)/3,
-    info: function() {return `Multiplies base power by 1.2x everytime its used, up to 5 times. Depletes all stacks upon switching Pokemon`},
+    info: function() {return `O poder base é multiplicado por 1.2x a cada uso, até 5 vezes. Zera ao trocar de Pokémon`},
     buildup: 0,
     powerMod : function() { return 1 * Math.pow(1.2,this.buildup) },
     hitEffect: function(target) { if (this.buildup<5) this.buildup++; },
@@ -5248,7 +5248,7 @@ move.tripleAxel = {
     split: "physical",
     type: "ice",
     power: t4Base/2,
-    info: function() {return `Multiplies base power by 1.3x everytime its used, up to 3 times. Depletes all stacks upon switching Pokemon`},
+    info: function() {return `O poder base é multiplicado por 1.3x a cada uso, até 3 vezes. Zera ao trocar de Pokémon`},
     buildup: 0,
     powerMod : function() { return 1 * Math.pow(1.3,this.buildup) },
     hitEffect: function(target) { if (this.buildup<3) this.buildup++;   },
@@ -5260,7 +5260,7 @@ move.attackOrder = {
     split: "physical",
     type: "bug",
     power: (t4Base+30)/3,
-    info: function() {return `Multiplies base power by 1.15x everytime its used, up to 10 times. Depletes all stacks upon switching Pokemon`},
+    info: function() {return `O poder base é multiplicado por 1.15x a cada uso, até 10 vezes. Zera ao trocar de Pokémon`},
     buildup: 0,
     powerMod : function() { return 1 * Math.pow(1.15,this.buildup) },
     hitEffect: function(target) { if (this.buildup<10) this.buildup++;  },
@@ -5270,7 +5270,7 @@ move.populationBomb = {
     split: "physical",
     type: "normal",
     power: (t4Base+30)/3,
-    info: function() {return `Multiplies base power by 1.15x everytime its used, up to 10 times. Depletes all stacks upon switching Pokemon`},
+    info: function() {return `O poder base é multiplicado por 1.15x a cada uso, até 10 vezes. Zera ao trocar de Pokémon`},
     buildup: 0,
     powerMod : function() { return 1 * Math.pow(1.15,this.buildup) },
     hitEffect: function(target) { if (this.buildup<10) this.buildup++;  },
@@ -5280,7 +5280,7 @@ move.nobleRoar = {
     split: "special",
     type: "normal",
     power: 0,
-    info: function() {return `Decreases enemy Attack by 100% and Special Attack by 100%`},
+    info: function() {return `Reduz o Attack do inimigo em 100% e reduz o Special Attack em 100%`},
     hitEffect: function(target) { moveBuff(target,'atkdown2'); moveBuff(target,'satkdown2') },
 }
 
@@ -5299,7 +5299,7 @@ move.fieryDance = {
     split: "special",
     type: "fire",
     power: t4Base-20,
-    info: function() {return `30% chance to increase Special Attack by 50%`},
+    info: function() {return `30% de chance de aumentar o Special Attack em 50%`},
     hitEffect: function(target) { if (rng(0.30)) moveBuff(target,'satkup1',"self") },
     affectedBy: [ability.dancer.id]
 }
@@ -5308,7 +5308,7 @@ move.torchSong = {
     split: "special",
     type: "fire",
     power: t4Base-40,
-    info: function() {return `Increases Special Attack by 50%`},
+    info: function() {return `Aumenta o Special Attack em 50%`},
     hitEffect: function(target) { moveBuff(target,'satkup1',"self") },
     affectedBy: [ability.cacophony.id]
 }
@@ -5317,7 +5317,7 @@ move.seedFlare = {
     split: "special",
     type: "grass",
     power: t4Base-40,
-    info: function() {return `Decreases enemy Special Defense by 50%`},
+    info: function() {return `Reduz o Special Defense do inimigo em 50%`},
     hitEffect: function(target) { moveBuff(target,'sdefdown1') },
 }
 
@@ -5326,7 +5326,7 @@ move.vCreate = {
     split: "physical",
     type: "fire",
     power: demeritBp+120,
-    info: function() {return `Decreases Defense, Special Defense and Speed by 50%`},
+    info: function() {return `Reduz o Defense, o Special Defense e o Speed em 50%`},
     hitEffect: function(target) { moveBuff(target,'defdown1',`self`); moveBuff(target,'sdefdown1',`self`); moveBuff(target,'spedown1',`self`); },
     unaffectedBy: [ability.sheerForce.id],
 }
@@ -5335,7 +5335,7 @@ move.dragonAscent = {
     split: "physical",
     type: "flying",
     power: demeritBp+60,
-    info: function() {return `Decreases Defense, Special Defense 50%`},
+    info: function() {return `Reduz o Defense e o Special Defense em 50%`},
     hitEffect: function(target) { moveBuff(target,'defdown1',`self`); moveBuff(target,'sdefdown1',`self`); },
     unaffectedBy: [ability.sheerForce.id],
 }
@@ -5344,7 +5344,7 @@ move.mysticalFire = {
     split: "special",
     type: "fire",
     power: demeritBp+60,
-    info: function() {return `Decreases Special Attack by 100%`},
+    info: function() {return `Reduz o Special Attack em 100%`},
     hitEffect: function(target) { moveBuff(target,'satkdown2',`self`); },
     unaffectedBy: [ability.sheerForce.id],
 }
@@ -5353,7 +5353,7 @@ move.headlongRush = {
     split: "physical",
     type: "ground",
     power: demeritBp+30,
-    info: function() {return `Decreases Defense by 50%`},
+    info: function() {return `Reduz o Defense em 50%`},
     hitEffect: function(target) { moveBuff(target,'defdown1',`self`) },
     unaffectedBy: [ability.sheerForce.id],
     affectedBy: [ability.metalhead.id]
@@ -5363,7 +5363,7 @@ move.sandsearStorm = {
     split: "special",
     type: "ground",
     power: t4Base,
-    info: function() {return `10% chance to inflict ${tagBurn}`},
+    info: function() {return `10% de chance de causar ${tagBurn}`},
     hitEffect: function(target) { if (rng(0.10)) moveBuff(target,'burn') },
     affectedBy: [ability.windRider.id]
 }
@@ -5379,7 +5379,7 @@ move.conversion = {
     split: "special",
     type: "normal",
     power: 0,
-    info: function() {return `Temporarily changes the type of the user to the type of the first move slot, and increases Speed by 75%`},
+    info: function() {return `Muda temporariamente o tipo do usuário para o do primeiro golpe e aumenta o Speed em 75%`},
     hitEffect: function(target) { moveBuff(target,'speup2',"self"); pkmn[ team[exploreActiveMember].pkmn.id ].type = [ move[ pkmn[ team[exploreActiveMember].pkmn.id] .moves.slot1  ].type  ] },
     restricted: true,
 }
@@ -5388,7 +5388,7 @@ move.flameBurst = {
     split: "special",
     type: "fire",
     power: t4Base+30,
-    info: function() {return `Inflicts ${tagBurn} to the entire team`},
+    info: function() {return `Causa ${tagBurn} no time inteiro`},
     hitEffect: function(target) { moveBuff(target,'burn',"team") },
 }
 
@@ -5396,7 +5396,7 @@ move.morningSun = {
     split: "special",
     type: "normal",
     power: 0,
-    info: function() {return `Changes the weather to ${tagSunny} and increases Special Attack by 50%`} ,
+    info: function() {return `Muda o clima para ${tagSunny} e aumenta o Special Attack em 50%`} ,
     hitEffect: function(target) { changeWeather("sunny"); moveBuff(target,'satkup1',"self") },
 }
 

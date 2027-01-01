@@ -64,7 +64,7 @@ function updateGameVersion() {
     item.goldenBottleCap.got += parseInt((bottlecapGot/3).toFixed(0))
     document.getElementById("tooltipTitle").innerHTML = `New items!`
     document.getElementById("tooltipTop").style.display = "none"    
-    document.getElementById("tooltipMid").innerHTML = `Due to the vs rewards update you have been rewarded for your defeated trainers:`
+    document.getElementById("tooltipMid").innerHTML = `Com a atualização das recompensas VS, você foi premiado pelos treinadores já vencidos:`
     document.getElementById("tooltipBottom").innerHTML = `x${bottlecapGot} Bottle Caps | x${(bottlecapGot/3).toFixed(0)} Golden Bottle Caps`
     openTooltip()
   }
@@ -166,7 +166,7 @@ function updateGameVersion() {
   if (item.goldenBottleCap.got>0){
     document.getElementById("tooltipTitle").innerHTML = `Version Notice`
     document.getElementById("tooltipTop").style.display = "none"    
-    document.getElementById("tooltipMid").innerHTML = `Your golden bottlecaps have been exchanged into bottlecaps due to frontier changes`
+    document.getElementById("tooltipMid").innerHTML = `Suas Golden Bottle Caps foram trocadas por Bottle Caps por causa das mudanças na Frontier`
     document.getElementById("tooltipBottom").style.display = "none"    
     openTooltip()
   }
@@ -709,11 +709,11 @@ function openTutorial(){
     return
   }
 
-  if (saved.tutorialStep == "intro") document.getElementById("tutorial-text").innerHTML = `Howdy! I have been assigned to show the ropes<br>Let's start by getting new pokemon shall we? Select "Travel" on the top left menu`
-  if (saved.tutorialStep == "travel") document.getElementById("tutorial-text").innerHTML = `You can right click/long tap almost everything on the screen for more info! You can also do this within the info itself too. Try going into the first Wild Area to start catching Pokemon`
-  if (saved.tutorialStep == "moves") document.getElementById("tutorial-text").innerHTML = `Right click/long tap a pokemon in your team to set their moves, you can also do this while in battle. Press the + symbol next to the Pokemon to assign items<br>Once you are ready, press Save and Go! at the top of the screen`
-  if (saved.tutorialStep == "battle") document.getElementById("tutorial-text").innerHTML = `Your team will automatically attack in a set pattern, even while you tab out or close the browser! You can right click/long press on moves or pokemon to see their stats as well. Once you have more Pokemon in your team, you will be able to switch them around in a fight`
-  if (saved.tutorialStep == "battleEnd") {document.getElementById("tutorial-text").innerHTML = `You can check a more in-depth explanation about stats and battle mechanics in the Guide menu. For now, I will take a break... Enjoy your stay!`}
+  if (saved.tutorialStep == "intro") document.getElementById("tutorial-text").innerHTML = `Olá! Vou te ensinar o básico.<br>Vamos conseguir Pokémon novos? Toque em "Viajar" no menu`
+  if (saved.tutorialStep == "travel") document.getElementById("tutorial-text").innerHTML = `Toque e segure quase qualquer coisa na tela para ver detalhes (inclusive dentro dos detalhes). Entre na primeira Área Selvagem para começar a obter Pokémon`
+  if (saved.tutorialStep == "moves") document.getElementById("tutorial-text").innerHTML = `Toque e segure um Pokémon do time para escolher os golpes (também dá durante a batalha). Use o + ao lado dele para dar um item<br>Quando estiver pronto, toque em "Salvar e partir!"`
+  if (saved.tutorialStep == "battle") document.getElementById("tutorial-text").innerHTML = `Seu time ataca sozinho em sequência, mesmo com o jogo minimizado ou fechado! Toque e segure golpes ou Pokémon para ver os detalhes. Quando tiver mais Pokémon, monte o time como quiser`
+  if (saved.tutorialStep == "battleEnd") {document.getElementById("tutorial-text").innerHTML = `No menu Guia há uma explicação mais completa sobre status e batalhas. Por enquanto, vou descansar... Bom jogo!`}
   document.getElementById("tutorial").style.display = "flex"
   
 }
@@ -722,86 +722,78 @@ function openTutorial(){
 const guide = {}
 
 guide.inspecting = {
-  name: `Inspecting`,
-  description: function() { return `Right click/long press on most elements can give further information. You can further right click/long press on information within information.<br><br>Some elements that can be inspected include areas, trainers, moves, status effects, wild pokemon, team pokemon and items`}
+  name: `Como ver detalhes`,
+  description: function() { return `Toque e segure (ou clique com o botão direito) na maioria das coisas para ver detalhes, inclusive dentro dos próprios detalhes.<br><br>Vale para áreas, treinadores, golpes, condições, Pokémon selvagens, Pokémon do time, itens e muito mais` }
 }
 
 guide.stats = {
-  name: `Battle: Stats`,
-  description: function() { return `Each species of Pokémon share the same base stats that determine the actual stats of a Pokémon at a given level<br><br>Stats determine how much damage they deal and receive (see Battle: Moves). The speed stat determines how fast a Pokemon executes a move<br><br>Individual Values, or IV's, multiply base stats, and can be increased by getting multiple copies of Pokemon<br><br>Depending on their base stats, a Division will be asigned to them. You might use this Division letter to quickly assess which Pokemon can perform better on the short term`}
+  name: `Batalha: Status`,
+  description: function() { return `Cada espécie tem status base, que junto com o nível definem os status reais do Pokémon<br><br>Os status definem quanto dano ele causa e aguenta e a velocidade com que ataca. Quanto mais estrelas, melhor<br><br>Os IVs somam um bônus próprio de cada Pokémon` }
 }
 
 guide.abilities = {
-  name: `Battle: Abilities`,
-  description: function() { return `Abilities are traits that a Pokemon can have. While they are randomised, some abilities can only appear on specific typings. Abilities are sorted in three categories; common, uncommon and rare<br><br>Hidden abilities are innate species-dependant traits that need to be unlocked with an Ability Capsule. Once unlocked, their effect will permanently be active alongside their other ability. Same Hidden Ability and Ability wont stack with eachother`}
+  name: `Batalha: Habilidades`,
+  description: function() { return `Habilidades são características do Pokémon. Elas são sorteadas, mas algumas só aparecem em certos tipos. Há três categorias: comum, incomum e rara<br><br>Hidden Abilities são da espécie, precisam ser liberadas e funcionam junto com a habilidade normal` }
 }
 
 guide.experience = {
-  name: `Battle: Experience`,
-  description: function() { return `Pokemon gain experience by defeating foes, and share a portion of it among the team. This will also be the case even if the team Pokemon are defeated<br><br>Experience gain is proportional to the level difference. A level difference of +-5 levels will net the same amount, while more than 5 levels of difference will greatly increase the amount received.<br><br>A Pokemon 10 levels higher will not yield any experience`}
+  name: `Batalha: Experiência`,
+  description: function() { return `Os Pokémon ganham experiência ao derrotar inimigos e dividem parte dela com o time, mesmo os que foram derrotados<br><br>A experiência depende da diferença de nível entre o seu Pokémon e o inimigo` }
 }
 
 guide.moves = {
-  name: `Battle: Moves`,
-  description: function() { return `Moves are learnt every 7 levels. Moves can be switched by right click/long press on a team pokemon<br><br>Damaging moves are divided into physical and special moves<br>The category of the move determines whether the move's damage depends on the user's Attack or Special Attack stat and the target's Defense or Special Defense<br><br>Some Pokemon might have Signature Moves. Signature Moves are species-dependant moves that a Pokemon learn at level 100. Signature Moves can't be inherited through genetics, unless the host has the corresponding Egg Move<br><br>Some moves might be restricted. Only one restricted move might be equipped at a time on the active Pokemon`}
+  name: `Batalha: Golpes`,
+  description: function() { return `Golpes são aprendidos a cada 7 níveis e podem ser trocados tocando e segurando o Pokémon do time<br><br>Golpes de dano são físicos ou especiais, o que define se usam o Ataque ou o At. Especial` }
 }
 
 guide.stab = {
-  name: `Battle: STAB`,
-  description: function() { return `If a Pokemon uses a damaging move that has the same type as one of that Pokemon's types, the move's damage is increased by x1.5<br>This is known as same-type attack bonus, or STAB<br><br>Furthermore, Pokemon with a single typing will receive +0.2 extra STAB damage` }
+  name: `Batalha: STAB`,
+  description: function() { return `Um golpe de dano do mesmo tipo do Pokémon causa 1.5x mais dano (STAB)<br><br>Pokémon de um tipo só recebem um bônus extra de STAB` }
 }
 
 guide.crossStab = {
-  name: `Battle: Cross-Power`,
-  description: function() { return `If a Pokemon uses a damaging move that is preceded (immediately or not) by a damaging move of a different type of the executed move, it will receive a 1.3x damage multiplier. This is indicated with a cross pattern on the move bar of the affected move` }
+  name: `Batalha: Cross-Power`,
+  description: function() { return `Um golpe de dano usado depois (não precisa ser logo em seguida) de um golpe de dano de outro tipo causa 1.3x mais dano. A barra do golpe mostra uma cruz quando isso acontece` }
 }
 
 guide.battleFatigue = {
-  name: `Battle: Battle Fatigue`,
-  description: function() { return `Pokemon lose a very small fraction of their maximum health when attacking. This damage can be mitigated by a sum of the HP, Defense and Special Defense of the Pokemon, meaning bulkier Pokemon can battle for longer` }
+  name: `Batalha: Cansaço`,
+  description: function() { return `Os Pokémon perdem um pouquinho do HP máximo ao atacar. HP, Defesa e Def. Especial altos reduzem essa perda, então Pokémon resistentes lutam por mais tempo` }
 }
 
 guide.statusEffects = {
-  name: `Battle: Status Effects`,
-  description: function() { return `Certain moves inflict Status Effects such as ${tagConfused}, ${tagBurn}, ${tagPoisoned}, ${tagFreeze}, ${tagParalysis} or ${tagSleep}.<br><br>You can further check their effects by right click/long press<br><br>Status Effects, like temporal stat changes, will count down with turns. You can only apply one Status Effect at a time. They last for 3 turns by default (Except Paralysis)` }
+  name: `Batalha: Condições`,
+  description: function() { return `Alguns golpes causam condições como ${tagConfused}, ${tagBurn}, ${tagPoisoned}, ${tagFreeze}, ${tagParalysis} ou ${tagSleep}.<br><br>Toque e segure para ver o efeito de cada uma` }
 }
 
 guide.buffsDebuffs = {
-  name: `Battle: Buffs and Debuffs`,
-  description: function() { return `Like status effects, increases or decreases of stats last for 3 turns by default (Except Speed decreases, which last 2)<br><br>Buffs and debuffs of the same magnitude will not stack with each other (IE x2 50% Attack Up), but different ones will (50% + 100% Attack Up)` }
+  name: `Batalha: Buffs e Debuffs`,
+  description: function() { return `Aumentos e reduções de atributo duram 3 turnos (redução de Velocidade dura 2)<br><br>Efeitos do mesmo tamanho não se acumulam; de tamanhos diferentes (50% + 100%) acumulam` }
 }
 
 guide.weather = {
-  name: `Battle: Weather`,
-  description: function() { return `Certain moves can change the weather to altered ones such as ${tagSunny}, ${tagRainy}, ${tagSandstorm}, ${tagHail}, ${tagFoggy}, ${tagElectricTerrain}, ${tagGrassyTerrain}, ${tagMistyTerrain}, ${tagTrickRoom}, ${tagWeirdRoom}, ${tagCrossRoom}, ${tagLightScreen} or ${tagSafeguard}<br><br>You can further check their effects by right click/long press<br><br>Altered weathers will last for 15 turns, and only can be changed after 30` }
+  name: `Batalha: Clima`,
+  description: function() { return `Alguns golpes mudam o clima para ${tagSunny}, ${tagRainy}, ${tagSandstorm}, ${tagHail}, ${tagFoggy}, ${tagElectricTerrain}, ${tagGrassyTerrain}, ${tagMistyTerrain}, ${tagTrickRoom}, ${tagWeirdRoom}, ${tagCrossRoom}, ${tagLightScreen} ou ${tagSafeguard}. Toque e segure para ver cada efeito` }
 }
 
 guide.shiny = {
-  name: `Shiny Pokemon`,
-  description: function() { return `At a rate of 1/4096, Pokemon can be shiny. These odds can be boosted through different means<br><br>Shiny Pokemon deal 15% more damage. The visual distinction can be toggled from their move menu. This wont affect the damage bonus they get<br><br>Shiny Pokemon do not carry over their evolutions. Instead, genetics must be used.<br><br>If the stars align, a shiny pokemon can receive a star sign, an even rarer pigmentation. This does not have any practical benefit, and can't be inherited or mutated trough genetics`}
+  name: `Pokémon Shiny`,
+  description: function() { return `A chance normal de um Pokémon ser shiny é de 1/4096, e dá para aumentá-la de várias formas<br><br>Shinies causam 35% mais dano. A aparência pode ser desligada no menu de golpes, sem perder o bônus<br><br>A evolução não passa o shiny adiante: para isso, use a genética<br><br>Com muita sorte, um shiny ganha um signo, uma coloração ainda mais rara (só visual)` }
 }
 
 guide.genetics = {
-  name: `Genetics: Quick Guide`,
-  description: function() { return `
-    Genetics allows you to modify a Pokemon beyond what is considered normal for the species, here is a quick overview of what you can achieve with operations:
-    <br><br>Shiny Mutation: You can inherit the shiny mutation, with a 100% chance, to members of the same family. You can also attempt to spread a new shiny mutation by using a shiny sample
-    <br><br>IV Boosting: Simply by doing any operation, regardless of the compatibility, the IV's of the host will attempt to increase. Useful for Pokemon with little to no IV's
-    <br><br>IV Inheriting: An advanced alternative to the previous. You can inherit IV's from a species to another depending on factors such as compatibility or genetic-aiding items used
-    <br><br>Move Relearn: When completing an operation, all but the four selected moves of the host will be reset, meaning you can attempt to get stronger moves with each operation
-    <br><br>Move Inheriting: An advanced alternative to the previous, you can inherit moves from the sample that would otherwise not be available to you through learning
-    <br><br>Ability Inheriting: Using a Destiny Knot, you can swap abilities with the sample, getting access to otherwise-impossible combinations
-    `}
+  name: `Genética: Guia rápido`,
+  description: function() { return `A genética modifica um Pokémon além do normal da espécie. O que dá para fazer:<br><br>Mutação Shiny: passa o shiny, com 100% de chance, para membros da mesma família. Também dá para tentar criar um shiny novo usando uma amostra shiny<br><br>Melhorar IVs: qualquer operação tenta aumentar os IVs do hospedeiro<br><br>Herdar IVs: da amostra, conforme a compatibilidade e os itens usados<br><br>Reaprender golpes: ao terminar, só os quatro golpes selecionados ficam, e você pode conseguir golpes mais fortes<br><br>Herdar golpes: pegue da amostra golpes que não aprenderia normalmente<br><br>Herdar habilidade: com um Destiny Knot, troque de habilidade com a amostra` }
 }
 
 guide.compatibility = {
-  name: `Genetics: Compatibility`,
-  description: function() { return `Compatibility determines how similar the sample is to the host. This influences various parameters such as the chances of inherit, or shiny mutations (only if the sample is shiny)<br><br>Sharing one type with the sample will yield one level of compatibility, whereas sharing two types will increase it by two levels.<br><br>Additionally, if the sample is of the same evolutive line as the host, it will recieve maximum compatibility`}
+  name: `Genética: Compatibilidade`,
+  description: function() { return `A compatibilidade mede o quanto a amostra se parece com o hospedeiro, e influencia as chances de herança e de mutação shiny (se a amostra for shiny)<br><br>Um tipo em comum dá um nível de compatibilidade; dois tipos, dois níveis.<br><br>Amostra da mesma família evolutiva dá compatibilidade máxima` }
 }
 
 guide.powerCost = {
-  name: `Genetics: Power Cost`,
-  description: function() { return `Power cost determines how taxing it is to modify the host. This influences the time to complete the operation<br><br>This is determined by the division of the host. A higher division will exponentially increase the time required to modify the Pokemon`}
+  name: `Genética: Custo de energia`,
+  description: function() { return `O custo de energia mede o quanto é pesado modificar o hospedeiro, e define o tempo da operação<br><br>Depende da divisão do hospedeiro: divisões mais altas demoram muito mais` }
 }
 
 function setGuide(){
