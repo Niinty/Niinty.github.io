@@ -147,18 +147,18 @@ document.getElementById("special-warning").style.display = "none"
 if (pkmn[saved.geneticHost]?.hidden) document.getElementById("special-warning").style.display = "flex"
 
 
-let shinyChance = 1/100
+let shinyChance = 1/2048
 if (saved.geneticHost== undefined || saved.geneticSample == undefined) shinyChance = 0
 else {
-if (samplePkmn.shiny && compability == 2) shinyChance = 1/25
-if (samplePkmn.shiny && compability == 3) shinyChance = 1/5
+if (samplePkmn.shiny && compability == 2) shinyChance = 1/512
+if (samplePkmn.shiny && compability == 3) shinyChance = 1/256
 if (samplePkmn.shiny && compability == 4) shinyChance = 1/1
 if (pkmn[saved.geneticHost].hidden) shinyChance = 0
 if (pkmn[saved.geneticHost].shiny) shinyChance = 0
 }
 
 
-document.getElementById("genetics-data-shiny").innerHTML = `${(  shinyChance*100  ).toFixed(0)}%`
+document.getElementById("genetics-data-shiny").innerHTML = `${(  shinyChance*100  ).toFixed(shinyChance > 0 && shinyChance < 1 ? 2 : 0)}%`
 
 
 let moveChance = 0.05

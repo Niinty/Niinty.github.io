@@ -58,12 +58,12 @@ const ABAS = {
     shiny() {
         const ids = Object.keys(pkmn).filter(i => pkmn[i].shiny && pkmn[i].caught > 0)
         const cacada = saved.cacada && areas[saved.cacada.area]
-            ? `<p class="hub-nota">Caçada atual: ${format(saved.cacada.area)} · ${saved.cacada.n} vitórias · chance x${multiplicadorCacada(saved.cacada.area).toFixed(1)}</p>`
+            ? `<p class="hub-nota">Corrente atual: ${format(saved.cacada.area)} · ${saved.cacada.n} vitórias</p>`
             : ""
         const grade = ids.length
             ? `<div class="album">${ids.map(i => `<div data-pkmn-editor="${i}"><img class="sprite-trim" src="img/pkmn/shiny/${i}.png" alt=""><small>${format(i)}</small></div>`).join("")}</div>`
             : `<p class="hub-nota">Nenhum Shiny ainda.</p>`
-        return `<p class="hub-nota"><strong>${ids.length}</strong> Shiny na coleção. Lutar várias vezes seguidas na mesma área aumenta a chance, até 6x.</p>${cacada}${grade}`
+        return `<p class="hub-nota"><strong>${ids.length}</strong> Shiny na coleção. A chance é de 1/4096. Vencer 100 vezes seguidas na mesma área dá um segundo sorteio, e 300 vezes um terceiro. Sair ou ser derrotado quebra a corrente.</p>${cacada}${grade}`
     },
     extras() {
         return EXTRAS.map(x => {

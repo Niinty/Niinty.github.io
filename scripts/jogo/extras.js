@@ -166,7 +166,7 @@ function wonderTrade() {
         }
         
         systemOffer = arrayPick(systemPool) || "magikarp";
-        chosenShiny = rng(0.05);
+        chosenShiny = rng(1/512);
 
         saved.wonderTradeOffered = true;
         saved.wonderTradePlayerPkmn = playerOffer;

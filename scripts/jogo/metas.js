@@ -122,13 +122,14 @@ function torreSubiu(andar) {
     }
 }
 
-// ---- Caçada: quanto mais vitórias seguidas na mesma área, maior a chance de Shiny ----
-const CACADA_POR_VITORIA = 1 / 200   // +0,5% da chance base por vitória
-const CACADA_MAXIMO = 6              // até 6x
+// ---- Corrente (como o chain dos jogos oficiais) ----
+// Vitórias seguidas na mesma área, sem sair nem ser derrotado, dão sorteios extras de Shiny
+// para os Pokémon recebidos ao fim dela. Base 1/4096; no máximo 3 sorteios (cerca de 1/1365).
+const CORRENTE_NIVEIS = [[300, 3], [100, 2]]
 
 function multiplicadorCacada(area = saved.currentArea) {
     if (saved.cacada?.area !== area) return 1
-    return Math.min(CACADA_MAXIMO, 1 + saved.cacada.n * CACADA_POR_VITORIA)
+    return CORRENTE_NIVEIS.find(([vitorias]) => saved.cacada.n >= vitorias)?.[1] || 1
 }
 
 function selvagemDerrotado() {
@@ -152,5 +153,6 @@ function mostrarCacada() {
     const area = areas[saved.currentArea]
     const vale = area && !area.trainer && saved.currentArea !== areas.training.id && saved.currentArea !== areas.frontierSpiralingTower.id
     el.style.display = vale ? "block" : "none"
-    if (vale) el.textContent = `✦ Caçada x${multiplicadorCacada().toFixed(1)}`
+    const m = multiplicadorCacada()
+    if (vale) el.textContent = `✦ Corrente ${saved.cacada?.area === saved.currentArea ? saved.cacada.n : 0}${m > 1 ? ` · ${m} sorteios` : ""}`
 }

@@ -65,6 +65,7 @@ leaveCombat = function () {
     const derrota = saved.currentArea !== undefined ? motivoDaDerrota() : null
     if (derrota) saved.autoRefight = false
     _leaveCombatBase()
+    saved.cacada = undefined // sair ou perder quebra a corrente
     mostrarDerrota(derrota)
 }
 

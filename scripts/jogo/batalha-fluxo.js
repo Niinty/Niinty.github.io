@@ -900,7 +900,7 @@ function leaveCombat(){
         
     // Define a chance: olha para o post-it do Pokémon. Se tiver fromGym, usa 5%. Se não, usa o padrão.
     // O jogo olha se o Pokémon tem o nosso carimbo
-    const chanceFinalShiny = pkmn[i].isGymReward ? (0.05) : shinyPkmnChanceEncounter * multiplicadorCacada();
+    const chanceFinalShiny = pkmn[i].isGymReward ? (1/512) : shinyPkmnChanceEncounter * multiplicadorCacada();
 
     // Roda a roleta
     if (rng(chanceFinalShiny) || pkmn[i].shiny === true){ 
