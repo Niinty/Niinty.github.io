@@ -7393,3 +7393,6 @@ transform: translateY(-1rem);
 
 /* ícone recortado dos enfeites na loja, na mochila e na lista */
 img.icone-enfeite { width: 2rem !important; height: 2rem !important; object-fit: contain; image-rendering: pixelated; margin: 0 !important; scale: 1 !important; }
+/* os avisos de atributo do selvagem ficam acima do contador de Chain */
+#wild-buff-list { bottom: 1.2rem; }
+#cacada-indicador { bottom: 0.1rem; }

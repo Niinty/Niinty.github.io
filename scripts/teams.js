@@ -318,7 +318,7 @@ function injectPreviewTeam(){
         document.getElementById("tooltipTop").style.display = "none"
         document.getElementById("tooltipBottom").style.display = "none"
         document.getElementById("tooltipTitle").innerHTML = `Banned Pokemon`
-        document.getElementById("tooltipMid").innerHTML = `One or more Pokemon in the current team do not met the division restrictions of the current league`
+        document.getElementById("tooltipMid").innerHTML = `One or more Pokemon in the current team do not meet the division restrictions of the current league`
         openTooltip()
         return
     }

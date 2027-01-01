@@ -2277,7 +2277,7 @@ function _buildLegendCard(legend) {
     return '<div class="explore-ticket legends-ticket legend-card ' + (active ? 'legend-card--active' : 'legend-card--locked') + '"' +
             ' data-legend-id="' + legend.id + '" style="--legend-color:' + returnTypeColor(type) + '">' +
         '<div class="explore-ticket-left">' +
-            '<span class="legends-name">' + name + ' <small>Nv. ' + legend.battleLevel + ' · HP ×' + legend.hpMultiplier + '</small></span>' +
+            '<span class="legends-name">' + name + ' <small>Lv. ' + legend.battleLevel + ' · HP ×' + legend.hpMultiplier + '</small></span>' +
             '<div class="legends-drops">' + _buildDropsPreview(legend) + '</div>' +
             '<div class="legends-row">' +
                 '<button class="legends-button' + (blocked ? ' legends-button--off' : '') + '" data-legend-id="' + legend.id + '" onclick="_handleLegendCardBtn(this)">' + _legendButtonLabel(legend) + '</button>' +
