@@ -92,6 +92,9 @@ function saveGame() {
 function loadGame() {
   const raw = localStorage.getItem("gameData");
   if (!raw) {
+    // jogo novo: sem save ainda, mas Ginásios e Lendários precisam ser registrados
+    if (typeof registerGymLeaders === "function") registerGymLeaders()
+    if (typeof registerLegends === "function") registerLegends()
     return;
   } 
 

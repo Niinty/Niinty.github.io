@@ -2165,7 +2165,7 @@ function _legendRemainingMs(legendId) {
 
 /** Formata ms em "XXh XXm XXs" */
 function _formatLegendTimer(ms) {
-    if (ms <= 0) return "Expired";
+    if (ms <= 0) return "Expirado";
     var totalSec = Math.floor(ms / 1000);
     var h  = Math.floor(totalSec / 3600);
     var m  = Math.floor((totalSec % 3600) / 60);
@@ -2183,248 +2183,120 @@ function _getLegendConfig(legendId) {
 }
 
 // ---------------------------------------------------------------------------
-// 7. UI — MODAL DO MODO LEGENDS
+// 7. UI — TELA DO MODO LENDÁRIOS
+// Usa o mesmo padrão das Wild Areas: banner no topo e cartões (explore-ticket).
 // ---------------------------------------------------------------------------
 
 var _legendsTimerInterval = null;
 
 function openLegendsMenu() {
     _legendsCurrentRegion = null;
-    _openLegendsModal(_buildLegendsRegionHTML());
+    _openLegendsScreen("Lendários", _buildRegionTickets());
 }
 
 function openLegendsRegion(regionId) {
     _legendsCurrentRegion = regionId;
-    _openLegendsModal(_buildLegendsHTML(regionId));
+    var region = LEGENDS_REGIONS.find(function(r) { return r.id === regionId; });
+    var cards = LEGENDS_LIST.filter(function(l) { return l.region === regionId; }).map(_buildLegendCard).join("");
+    _openLegendsScreen(region ? region.name : regionId, cards);
     _legendsTimerInterval = setInterval(_updateLegendsTimers, 1000);
     _bindLegendCardEvents();
 }
 
-function _openLegendsModal(html) {
-    // Para timer anterior se existir
-    if (_legendsTimerInterval) {
-        clearInterval(_legendsTimerInterval);
-        _legendsTimerInterval = null;
-    }
+function _openLegendsScreen(title, listHTML) {
+    closeLegendsMenu();
+    if (document.getElementById("menu-button").classList.contains("menu-button-open")) openMenu();
 
-    var existing = document.getElementById("legends-modal");
-    if (existing) existing.remove();
-
-    var modal = document.createElement("div");
-    modal.id  = "legends-modal";
-    modal.className = "legends-modal-overlay";
-    modal.innerHTML = html;
-    document.body.appendChild(modal);
-
-    modal.addEventListener("click", function(e) {
-        if (e.target === modal) closeLegendsMenu();
-    });
+    var count = _getApricornCount();
+    var screen = document.createElement("div");
+    screen.id = "legends-menu";
+    screen.className = "season-background";
+    screen.innerHTML =
+        '<div id="legends-menu-header">' +
+            '<span class="legends-title">' +
+                (_legendsCurrentRegion ? '<b class="legends-back" onclick="openLegendsMenu()">&#8249;</b>' : '') +
+                title +
+            '</span>' +
+            '<div class="rotation-timer"><strong><img src="img/items/' + LEGENDS_APRICORN_ID + '.png">Black Apricorns</strong>' +
+            '<div id="legends-apricorn-display">' + count + '</div></div>' +
+        '</div>' +
+        '<div id="legends-listing">' + listHTML + '</div>';
+    document.body.appendChild(screen);
 }
 
 function closeLegendsMenu() {
-    var modal = document.getElementById("legends-modal");
-    if (modal) modal.remove();
+    var screen = document.getElementById("legends-menu");
+    if (screen) screen.remove();
     if (_legendsTimerInterval) {
         clearInterval(_legendsTimerInterval);
         _legendsTimerInterval = null;
     }
 }
 
-function _buildLegendsRegionHTML() {
-    var apricornCount = _getApricornCount();
+// Escolher outra opção no menu principal fecha esta tela
+document.getElementById("menu-items")?.addEventListener("click", closeLegendsMenu, true);
 
-    var regionsHTML = LEGENDS_REGIONS.map(function(region) {
-        // Conta lendários disponíveis e ativos nesta região
-        var legendsInRegion = LEGENDS_LIST.filter(function(l) { return l.region === region.id; });
-        var activeCount     = legendsInRegion.filter(function(l) { return _isLegendActive(l.id); }).length;
-        var total           = legendsInRegion.length;
-        var comingSoon      = region.comingSoon || total === 0;
+function _legendSprite(id) { return "img/pkmn/sprite/" + id + ".png"; }
 
-        var badgeHTML = activeCount > 0
-            ? '<span class="legends-region-badge">' + activeCount + ' active</span>'
-            : '';
+function _buildRegionTickets() {
+    return LEGENDS_REGIONS.map(function(region) {
+        var list = LEGENDS_LIST.filter(function(l) { return l.region === region.id; });
+        var active = list.filter(function(l) { return _isLegendActive(l.id); }).length;
+        var soon = region.comingSoon || list.length === 0;
 
-        return [
-            '<div class="legends-region-card' + (comingSoon ? ' legends-region-card--soon' : '') + '" ',
-                comingSoon ? '' : 'onclick="openLegendsRegion(\'' + region.id + '\')"',
-                'style="--region-color:' + region.color + '">',
-                '<span class="legends-region-icon">' + region.icon + '</span>',
-                '<div class="legends-region-info">',
-                    '<span class="legends-region-name">' + region.name + '</span>',
-                    comingSoon
-                        ? '<span class="legends-region-count legends-region-soon-text">Coming Soon</span>'
-                        : '<span class="legends-region-count">' + total + ' Legendary Pokémon</span>',
-                '</div>',
-                badgeHTML,
-                comingSoon ? '' : '<span class="legends-region-arrow">›</span>',
-            '</div>',
-        ].join('');
+        return '<div class="explore-ticket legends-ticket' + (soon ? ' legends-ticket--soon' : '') + '"' +
+                (soon ? '' : ' onclick="openLegendsRegion(\'' + region.id + '\')"') +
+                ' style="--legend-color:' + region.color + '">' +
+            '<span class="hitbox"></span>' +
+            '<div class="explore-ticket-left">' +
+                '<span class="legends-name">' + region.name + '</span>' +
+                '<strong>' + (soon ? 'Em breve' : list.length + ' lendários' + (active ? ' · ' + active + ' liberado(s)' : '')) + '</strong>' +
+            '</div>' +
+            '<div class="explore-ticket-right legends-ticket-right">' +
+                (soon ? '' : '<div class="explore-ticket-bg"></div><img class="explore-ticket-sprite sprite-trim" src="' + _legendSprite(list[0].id) + '">') +
+            '</div>' +
+        '</div>';
     }).join('');
-
-    return [
-        '<div class="legends-panel">',
-            '<div class="legends-header">',
-                '<div class="legends-title-wrap">',
-                    '<span class="legends-icon">⚔</span>',
-                    '<span class="legends-title">Legends</span>',
-                '</div>',
-                '<button class="legends-close-btn" onclick="closeLegendsMenu()">✕</button>',
-            '</div>',
-            '<div class="legends-subtitle">Choose a region to challenge its Legendary Pokémon</div>',
-            '<div class="legends-apricorn-count">',
-            '<img src="img/items/' + LEGENDS_APRICORN_ID + '.png" onerror="this.style.display=\'none\'" class="legends-apricorn-icon">',
-                //'<img src="img/items/' + LEGENDS_APRICORN_ID + '.png" onerror="this.style.display='none," class="legends-apricorn-icon">',
-                '<span id="legends-apricorn-display">',
-                    apricornCount + ' Black Apricorn' + (apricornCount !== 1 ? 's' : ''),
-                '</span>',
-            '</div>',
-            '<div class="legends-region-grid">',
-                regionsHTML,
-            '</div>',
-        '</div>',
-    ].join('');
 }
 
-function _buildLegendsHTML(regionId) {
-    var regionConfig = LEGENDS_REGIONS.find(function(r) { return r.id === regionId; });
-    var regionName   = regionConfig ? regionConfig.name : regionId;
-    var filtered     = LEGENDS_LIST.filter(function(l) { return l.region === regionId; });
-    var cardsHTML    = filtered.map(function(legend) {
-        return _buildLegendCard(legend);
-    }).join("");
-
-    if (!cardsHTML) {
-        cardsHTML = '<div style="text-align:center;padding:20px;opacity:0.6">No Legendary Pokémon in this region yet.</div>';
-    }
-
-    return [
-        '<div class="legends-panel">',
-            '<div class="legends-header">',
-                '<div class="legends-title-wrap">',
-                    '<button class="legends-back-btn" onclick="openLegendsMenu()">&#8249;</button>',
-                    '<span class="legends-icon">&#9876;</span>',
-                    '<span class="legends-title">' + regionName + '</span>',
-                '</div>',
-                '<button class="legends-close-btn" onclick="closeLegendsMenu()">&#x2715;</button>',
-            '</div>',
-            '<div class="legends-subtitle">Spend Black Apricorns to challenge Legendary Pokemon</div>',
-            '<div class="legends-apricorn-count">',
-                '<img src="img/items/' + LEGENDS_APRICORN_ID + '.png" onerror="this.style.display=\'none\'" class="legends-apricorn-icon">',
-                //'<img src="img/items/' + LEGENDS_APRICORN_ID + '.png" onerror="this.style.display='none'" class="legends-apricorn-icon">',
-                //`<img src="img/items/${LEGENDS_APRICORN_ID}.png" onerror="this.style.display='none'" class="legends-apricorn-icon">`,
-                '<span id="legends-apricorn-display">',
-                    _getApricornCount() + ' Black Apricorn' + (_getApricornCount() !== 1 ? 's' : ''),
-                '</span>',
-            '</div>',
-            '<div class="legends-grid">',
-                cardsHTML,
-            '</div>',
-        '</div>',
-    ].join("");
+function _legendButtonLabel(legend) {
+    if (!_isLegendActive(legend.id)) return "Liberar: " + legend.unlockCost + " Apricorn" + (legend.unlockCost > 1 ? "s" : "");
+    if (saved.currentArea === LEGENDS_AREA_PREFIX + legend.id) return "Voltar à batalha";
+    if (saved.currentArea !== undefined) return "Termine a batalha atual";
+    return "Batalhar";
 }
 
 function _buildLegendCard(legend) {
-    var isActive   = _isLegendActive(legend.id);
-    var remaining  = _legendRemainingMs(legend.id);
-    var pkmnName   = (pkmn[legend.id] && pkmn[legend.id].rename) ? pkmn[legend.id].rename : format(legend.id);
-    var pkmnType   = (pkmn[legend.id] && pkmn[legend.id].type) ? pkmn[legend.id].type[0] : "psychic";
-    var typeColor  = (typeof returnTypeColor === "function") ? returnTypeColor(pkmnType) : "#a040a0";
+    var active = _isLegendActive(legend.id);
+    var name = format(legend.id);
+    var type = pkmn[legend.id]?.type?.[0] || "psychic";
+    var blocked = (!active && _getApricornCount() < legend.unlockCost) ||
+                  (active && saved.currentArea !== undefined && saved.currentArea !== LEGENDS_AREA_PREFIX + legend.id);
+    var bg = legend.background || "cave";
 
-    var statusClass   = isActive ? "legend-card--active" : "legend-card--locked";
-    var timerId       = "legend-timer-" + legend.id;
-
-    // Sprite path (segue padrão do jogo)
-    var spriteSrc = "/img/pkmn/sprite/" + legend.id + ".png";
-
-    // Texto do botão e estado
-        var btnLabel, btnDisabled, btnClass;
-    if (isActive) {
-        var isFighting = saved.currentArea === (LEGENDS_AREA_PREFIX + legend.id);
-        var inOtherBattle = saved.currentArea !== undefined && !isFighting;
-
-        if (isFighting) {
-            btnLabel    = "↩ Return to Battle";
-            btnDisabled = "";
-            btnClass    = "legend-btn legend-btn--battle";
-        } else if (inOtherBattle) {
-            btnLabel    = "⚔ Termine a batalha em andamento primeiro!";
-            btnDisabled = "disabled";
-            btnClass    = "legend-btn legend-btn--disabled";
-        } else {
-            btnLabel    = "▶ Battle!";
-            btnDisabled = "";
-            btnClass    = "legend-btn legend-btn--battle";
-        }
-    } else {
-        var hasEnough = _getApricornCount() >= legend.unlockCost;
-        btnLabel    = "🍎 Unlock (" + legend.unlockCost + " Black Apricorn)";
-        btnDisabled = hasEnough ? "" : "disabled";
-        btnClass    = "legend-btn legend-btn--unlock" + (hasEnough ? "" : " legend-btn--disabled");
-    }
-
-    return [
-        '<div class="legend-card ' + statusClass + '" ',
-            'data-legend-id="' + legend.id + '" ',
-            'style="--legend-type-color:' + typeColor + '">',
-
-            // Sprite (escurecido se não ativo)
-            '<div class="legend-card__sprite-wrap">',
-                '<img class="legend-card__sprite" src="' + spriteSrc + '" ',
-                    'onerror="this.src=\'img/pkmn/sprite/missingno.png\'" ',
-                    'alt="' + pkmnName + '">',
-                isActive ? '' : '<div class="legend-card__lock-overlay"><span class="legend-card__lock-icon">🔒</span></div>',
-            '</div>',
-
-            // Info
-            '<div class="legend-card__info">',
-                '<div class="legend-card__name">' + pkmnName + '</div>',
-                '<div class="legend-card__type" style="background:' + typeColor + '88;color:' + typeColor + '">' + _capitalize(pkmnType) + '</div>',
-                '<div class="legend-card__stats">',
-                    '<span>Lvl ' + legend.battleLevel + '</span>',
-                    '<span>HP ×' + legend.hpMultiplier + '</span>',
-                    '<span>DMG ×' + legend.damageMultiplier + '</span>',
-                '</div>',
-
-                // Timer (só aparece quando ativo)
-                '<div class="legend-card__timer" id="' + timerId + '" style="' + (isActive ? '' : 'display:none') + '">',
-                    '⏱ ' + _formatLegendTimer(remaining),
-                '</div>',
-
-                // Drops preview
-                '<div class="legend-card__drops">',
-                    _buildDropsPreview(legend),
-                '</div>',
-
-                // Botão
-                '<button class="' + btnClass + '" ' + btnDisabled + ' ',
-                    'data-legend-id="' + legend.id + '" ',
-                    'onclick="_handleLegendCardBtn(this)">',
-                    btnLabel,
-                '</button>',
-            '</div>',
-        '</div>',
-    ].join("");
+    return '<div class="explore-ticket legends-ticket legend-card ' + (active ? 'legend-card--active' : 'legend-card--locked') + '"' +
+            ' data-legend-id="' + legend.id + '" style="--legend-color:' + returnTypeColor(type) + '">' +
+        '<div class="explore-ticket-left">' +
+            '<span class="legends-name">' + name + ' <small>Nv ' + legend.battleLevel + ' · HP ×' + legend.hpMultiplier + ' · Dano ×' + legend.damageMultiplier + '</small></span>' +
+            '<div class="legends-drops">' + _buildDropsPreview(legend) + '</div>' +
+            '<div class="legends-row">' +
+                '<button class="legends-button' + (blocked ? ' legends-button--off' : '') + '" data-legend-id="' + legend.id + '" onclick="_handleLegendCardBtn(this)">' + _legendButtonLabel(legend) + '</button>' +
+                '<span class="legends-timer" id="legend-timer-' + legend.id + '">' + (active ? _formatLegendTimer(_legendRemainingMs(legend.id)) : '') + '</span>' +
+            '</div>' +
+        '</div>' +
+        '<div class="explore-ticket-right legends-ticket-right">' +
+            '<div class="explore-ticket-bg" style="background-image:url(img/bg/' + bg + '.png) !important"></div>' +
+            '<img class="explore-ticket-sprite sprite-trim' + (active ? '' : ' legends-silhouette') + '" src="' + _legendSprite(legend.id) + '">' +
+        '</div>' +
+    '</div>';
 }
 
 function _buildDropsPreview(legend) {
-    var parts = ['<span class="legend-drops-label">Drops: </span>'];
-    legend.drops.forEach(function(drop) {
-        var name = item[drop.itemId] && item[drop.itemId].rename ? item[drop.itemId].rename : format(drop.itemId);
-        parts.push(
-            '<span class="legend-drop-chip">',
-                '<img src="img/items/' + drop.itemId + '.png" onerror="this.style.display=\'none\'" class="legend-drop-icon">',
-                name,
-                (drop.chance < 1 ? ' (' + Math.round(drop.chance * 100) + '%)' : ''),
-            '</span>'
-        );
+    var parts = legend.drops.map(function(drop) {
+        return '<span><img src="img/items/' + drop.itemId + '.png">' + (drop.chance < 1 ? +(drop.chance * 100).toFixed(drop.chance < 0.01 ? 2 : 0) + '%' : '×' + drop.amount) + '</span>';
     });
-    // Captura
-    parts.push(
-        '<span class="legend-drop-chip legend-drop-chip--catch">',
-            '⭐ Catch (' + Math.round(_getLegendConfig(legend.id).catchRate * 100) + '%)',
-        '</span>'
-    );
-    return parts.join("");
+    parts.push('<span>Captura ' + Math.round(legend.catchRate * 100) + '%</span>');
+    return parts.join('');
 }
 
 // ---------------------------------------------------------------------------
@@ -2470,7 +2342,7 @@ function _showLegendUnlockConfirm(legendId) {
     var have     = _getApricornCount();
 
     if (have < legend.unlockCost) {
-        _showLegendToast("Not enough Black Apricorns! (Need " + legend.unlockCost + ", have " + have + ")", "error");
+        _showLegendToast("Black Apricorns insuficientes (precisa de " + legend.unlockCost + ", você tem " + have + ")", "error");
         return;
     }
 
@@ -2478,26 +2350,26 @@ function _showLegendUnlockConfirm(legendId) {
     closeLegendsMenu();
 
     document.getElementById("tooltipTop").style.display = "none";
-    document.getElementById("tooltipTitle").innerHTML = "⚔ Legends";
+    document.getElementById("tooltipTitle").innerHTML = "Lendários";
     document.getElementById("tooltipMid").innerHTML = `
         <div style="display:flex; flex-direction:column; align-items:center; gap:10px; padding:10px 0">
             <img src="img/pkmn/sprite/${legendId}.png" style="width:64px; image-rendering:pixelated">
             <div style="font-size:1rem; font-weight:700">${pkmnName}</div>
             <div style="font-size:0.85rem; opacity:0.8; text-align:center">
-                Spend <strong>${legend.unlockCost} Black Apricorn(s)</strong> to unlock ${pkmnName} for <strong>72 hours</strong>?
+                Gastar <strong>${legend.unlockCost} Black Apricorn(s)</strong> para liberar ${pkmnName} por <strong>72 horas</strong>?
             </div>
-            <div style="font-size:0.8rem; opacity:0.6">You have: ${have} Black Apricorn(s)</div>
+            <div style="font-size:0.8rem; opacity:0.6">Você tem: ${have} Black Apricorn(s)</div>
         </div>
     `;
     document.getElementById("tooltipBottom").innerHTML = `
         <div style="display:flex; width:100%; gap:8px; padding:4px">
             <div onclick="_confirmLegendUnlock('${legendId}')" 
                  class="custom-challenge-button" style="background:#60BE58; flex:1; cursor:pointer">
-                Confirm
+                Confirmar
             </div>
             <div onclick="closeTooltip(); openLegendsMenu();" 
                  class="custom-challenge-button" style="background:#D3425F; flex:1; cursor:pointer">
-                Cancel
+                Cancelar
             </div>
         </div>
     `;
@@ -2511,9 +2383,9 @@ function _confirmLegendUnlock(legendId) {
     if (success) {
         closeLegendsMenu();
         openLegendsMenu();
-        _showLegendToast(pkmnName + " unlocked! 72 hours remaining.", "success");
+        _showLegendToast(pkmnName + " liberado por 72 horas!", "success");
     } else {
-        _showLegendToast("Could not unlock. Check your Black Apricorns.", "error");
+        _showLegendToast("Não foi possível liberar. Confira suas Black Apricorns.", "error");
     }
 }
 
@@ -2522,13 +2394,13 @@ function _startLegendBattle(legendId) {
     var areaId = LEGENDS_AREA_PREFIX + legendId;
 
     if (!areas[areaId]) {
-        _showLegendToast("Battle area not found. Try reloading.", "error");
+        _showLegendToast("Área de batalha não encontrada. Recarregue o jogo.", "error");
         return;
     }
 
     // Bloqueia se já estiver em batalha (Wild, VS, Frontier, etc.)
     if (saved.currentArea !== undefined) {
-        _showLegendToast("Finish your current battle before challenging a Legend!", "error");
+        _showLegendToast("Termine a batalha atual antes de desafiar um lendário!", "error");
         return;
     }
 
@@ -2601,34 +2473,17 @@ function _openLegendInspect(legendId) {
 // ---------------------------------------------------------------------------
 
 function _updateLegendsTimers() {
+    var expired = false;
     LEGENDS_LIST.forEach(function(legend) {
-        var timerId = "legend-timer-" + legend.id;
-        var timerEl = document.getElementById(timerId);
-        if (!timerEl) return;
-
+        var el = document.getElementById("legend-timer-" + legend.id);
+        if (!el) return;
         var remaining = _legendRemainingMs(legend.id);
-        var isActive  = remaining > 0;
-
-        if (isActive) {
-            timerEl.style.display = "";
-            timerEl.textContent   = "⏱ " + _formatLegendTimer(remaining);
-        } else {
-            timerEl.style.display = "none";
-            // Se o timer expirou, reconstrói o card para reflectir o estado locked
-            var card = document.querySelector('.legend-card[data-legend-id="' + legend.id + '"]');
-            if (card && card.classList.contains("legend-card--active")) {
-                closeLegendsMenu();
-                openLegendsMenu();
-            }
-        }
+        if (remaining > 0) el.textContent = _formatLegendTimer(remaining);
+        else if (el.textContent !== "") expired = true;
     });
-
-    // Atualiza contagem de apricorns
-    var apricornDisplay = document.getElementById("legends-apricorn-display");
-    if (apricornDisplay) {
-        var count = _getApricornCount();
-        apricornDisplay.textContent = count + " Black Apricorn" + (count !== 1 ? "s" : "");
-    }
+    if (expired) return openLegendsRegion(_legendsCurrentRegion);
+    var apricorns = document.getElementById("legends-apricorn-display");
+    if (apricorns) apricorns.textContent = _getApricornCount();
 }
 
 // ---------------------------------------------------------------------------
