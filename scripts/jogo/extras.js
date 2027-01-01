@@ -153,12 +153,14 @@ function wonderTrade() {
         return;
     }
 
-    // o que chega é sempre um Pokémon que o jogador ainda não tem (enquanto existir algum)
-    if (!systemOffer || !pkmn[systemOffer] || pkmn[systemOffer].caught > 0) {
-        const podeVir = i => i !== playerOffer && !pkmn[i].hidden && pkmn[i].tagObtainedIn !== "unobtainable"
-            && !MYTHICAL_IDS.includes(i) && !/^mega[A-Z]|^ultra[A-Z]|Gmax$|Primal$|Stellar$/.test(i);
-        const todos = Object.keys(pkmn).filter(podeVir);
-        const novos = todos.filter(i => !(pkmn[i].caught > 0));
+    // o que chega é sempre um Pokémon que o jogador ainda não tem (enquanto existir algum). Lendários e míticos nunca vêm.
+    const podeVir = i => i !== playerOffer && !!pkmn[i] && !pkmn[i].hidden && pkmn[i].tagObtainedIn !== "unobtainable"
+        && !MYTHICAL_IDS.includes(i) && !LEGENDARY_IDS.includes(i) && !/^mega[A-Z]|^ultra[A-Z]|Gmax$|Primal$|Stellar$/.test(i);
+    const todos = Object.keys(pkmn).filter(podeVir);
+    const novos = todos.filter(i => !(pkmn[i].caught > 0));
+
+    // uma oferta salva que já não vale (inclusive de antes desta regra) é sorteada de novo
+    if (!systemOffer || !podeVir(systemOffer) || (pkmn[systemOffer].caught > 0 && novos.length)) {
         systemOffer = arrayPick(novos.length ? novos : todos) || "magikarp";
     }
 
