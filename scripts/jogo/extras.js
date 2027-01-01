@@ -1225,6 +1225,9 @@ window.addEventListener('load', function() {
         // Evita bugar se o tempo for negativo por alguma loucura do relógio
         if (timeOffline > 0) {
             afkSeconds += timeOffline;
+            // genética e curry também andam com o jogo fechado
+            afkSecondsGenetics += timeOffline;
+            if (saved.curry?.time > 0) saved.curry.time = Math.max(0, saved.curry.time - timeOffline);
         }
     }
     saved.lastFrameRecorded = Date.now();
