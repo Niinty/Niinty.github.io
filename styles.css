@@ -7396,3 +7396,6 @@ img.icone-enfeite { width: 2rem !important; height: 2rem !important; object-fit:
 /* os avisos de atributo do selvagem ficam acima do contador de Chain */
 #wild-buff-list { bottom: 1.2rem; }
 #cacada-indicador { bottom: 0.1rem; }
+/* chips de tipo e raridade da ficha numa linha só */
+#pkmn-editor-type { gap: 0.25rem; }
+#pkmn-editor-type div { white-space: nowrap; font-size: 0.82rem; letter-spacing: 0; min-width: 0; }

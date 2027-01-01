@@ -146,7 +146,7 @@ ABAS.eventos = function () {
     } else html += `<p class="hub-nota">No event today.</p>`
     html += cartaoAparicao()
     html += `<p class="hub-nota">Upcoming events</p>` + CALENDARIO.filter(x => x !== e).map(x => ({ x, p: periodoDoEvento(x) })).sort((a, b) => a.p.inicio - b.p.inicio)
-        .map(({ x, p }) => `<div class="agenda"><strong>${x.nome}</strong><span>${dataCurta(p.inicio)} a ${dataCurta(p.fim)}</span></div>`).join("")
+        .map(({ x, p }) => `<div class="agenda"><strong>${x.nome}</strong><span>${dataCurta(p.inicio)} to ${dataCurta(p.fim)}</span></div>`).join("")
     return html
 }
 
