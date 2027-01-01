@@ -440,9 +440,9 @@ function tooltipData(category, ttdata){
 
     <div class="arena-card active-arena-card" id="arena-card-1" onclick="pickArenaCard(1)" data-arena-card="1">
     <div class="arena-card-title">
-    Level 100
+    Nível 100
     <span>
-    Reward: x2<img  src="img/items/goldenBottleCap.png">
+    Prêmio: x2<img  src="img/items/goldenBottleCap.png">
     </span>
     </div>
 
@@ -452,9 +452,9 @@ function tooltipData(category, ttdata){
     
     <div class="arena-card" id="arena-card-2" onclick="pickArenaCard(2)" data-arena-card="2">
     <div class="arena-card-title">
-    Level 125
+    Nível 125
     <span>
-    Reward: x3<img  src="img/items/goldenBottleCap.png">
+    Prêmio: x3<img  src="img/items/goldenBottleCap.png">
     </span>
     </div>
     <div id="arena-card-2-info" class="arena-card-info">
@@ -463,9 +463,9 @@ function tooltipData(category, ttdata){
 
     <div class="arena-card" id="arena-card-3" onclick="pickArenaCard(3)" data-arena-card="3">
     <div class="arena-card-title">
-    Level 150
+    Nível 150
     <span>
-    Reward: x4<img  src="img/items/goldenBottleCap.png">
+    Prêmio: x4<img  src="img/items/goldenBottleCap.png">
     </span>
     </div>
     <div id="arena-card-3-info" class="arena-card-info">

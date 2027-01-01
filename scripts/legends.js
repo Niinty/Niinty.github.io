@@ -2260,8 +2260,8 @@ function _buildRegionTickets() {
 }
 
 function _legendButtonLabel(legend) {
-    if (!_isLegendActive(legend.id)) return "Unlock: " + legend.unlockCost + " Apricorn" + (legend.unlockCost > 1 ? "s" : "");
-    if (saved.currentArea === LEGENDS_AREA_PREFIX + legend.id) return "Return to battle";
+    if (!_isLegendActive(legend.id)) return "Liberar: " + legend.unlockCost + " Apricorn" + (legend.unlockCost > 1 ? "s" : "");
+    if (saved.currentArea === LEGENDS_AREA_PREFIX + legend.id) return "Voltar à batalha";
     if (saved.currentArea !== undefined) return "Finish current battle";
     return "Battle";
 }
@@ -2360,7 +2360,7 @@ function _showLegendUnlockConfirm(legendId) {
             <img src="img/pkmn/sprite/${legendId}.png" style="width:64px; image-rendering:pixelated">
             <div style="font-size:1rem; font-weight:700">${pkmnName}</div>
             <div style="font-size:0.85rem; opacity:0.8; text-align:center">
-                Spend <strong>${legend.unlockCost} Black Apricorn(s)</strong> to unlock ${pkmnName} for <strong>72 hours</strong>?
+                Gastar <strong>${legend.unlockCost} Black Apricorn(s)</strong> para liberar ${pkmnName} por <strong>72 horas</strong>?
             </div>
             <div style="font-size:0.8rem; opacity:0.6">Você tem: ${have} Black Apricorn(s)</div>
         </div>
@@ -2369,11 +2369,11 @@ function _showLegendUnlockConfirm(legendId) {
         <div style="display:flex; width:100%; gap:8px; padding:4px">
             <div onclick="_confirmLegendUnlock('${legendId}')" 
                  class="custom-challenge-button" style="background:#60BE58; flex:1; cursor:pointer">
-                Confirm
+                Confirmar
             </div>
             <div onclick="closeTooltip()" 
                  class="custom-challenge-button" style="background:#D3425F; flex:1; cursor:pointer">
-                Cancel
+                Cancelar
             </div>
         </div>
     `;
@@ -2404,7 +2404,7 @@ function _startLegendBattle(legendId) {
 
     // Bloqueia se já estiver em batalha (Wild, VS, Frontier, etc.)
     if (saved.currentArea !== undefined) {
-        _showLegendToast("Finish your current battle before challenging a Legend!", "error");
+        _showLegendToast("Termine a batalha atual antes de desafiar um lendário!", "error");
         return;
     }
 

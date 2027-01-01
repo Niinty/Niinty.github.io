@@ -771,7 +771,7 @@ function seasonalSwitch(){
 
     //document.getElementById("tooltipTop").innerHTML = `<img src="img/pkmn/shiny/${mysteryGift.icon}.png">`
     document.getElementById("tooltipTitle").innerHTML = `Escolha um evento`
-    document.getElementById("tooltipMid").innerHTML = `Select the seasonal event to start. It will last for the 10 following days, and will get replaced by currently-ongoing ones. However, the seasonal shop of that event wont open`
+    document.getElementById("tooltipMid").innerHTML = `Escolha o evento sazonal para iniciar. Ele dura 10 dias e é substituído pelo evento em andamento, se houver. A loja sazonal desse evento não abre`
     document.getElementById("tooltipBottom").innerHTML = `<div id="seasonal-pick-listing"></div>`
     openTooltip()
 
@@ -1128,7 +1128,7 @@ function updateMegaDimension(tier){
 
     document.getElementById("dimension-listing").innerHTML += `<div class="dimension-return" onclick="updateMegaDimension()">
     <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48"><defs><mask id="SVGt9zVddCE"><path fill="#555555" fill-rule="evenodd" stroke="#fff" stroke-linejoin="round" stroke-width="4" d="M44 40.836q-7.34-8.96-13.036-10.168t-10.846-.365V41L4 23.545L20.118 7v10.167q9.523.075 16.192 6.833q6.668 6.758 7.69 16.836Z" clip-rule="evenodd"/></mask></defs><path fill="currentColor" d="M0 0h48v48H0z" mask="url(#SVGt9zVddCE)"/></svg>
-    Go Back
+    Voltar
     </div>`
 
 
