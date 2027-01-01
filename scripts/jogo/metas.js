@@ -24,12 +24,12 @@ function aviso(texto) {
 // ---- Missões do dia ----
 const MISSOES = [
     { id: "derrotar", tipo: "derrotar", meta: 150, texto: "Defeat 150 wild Pokémon", premio: { bottleCap: 3 } },
-    { id: "derrotarMais", tipo: "derrotar", meta: 600, texto: "Defeat 600 wild Pokémon", premio: { goldenBottleCap: 4 } },
+    { id: "derrotarMais", tipo: "derrotar", meta: 600, texto: "Defeat 600 wild Pokémon", premio: { bottleCap: 8 } },
     { id: "obter", tipo: "obter", meta: 10, texto: "Obtain 10 Pokémon (repeats count)", premio: { bottleCap: 4 } },
-    { id: "treinador", tipo: "treinador", meta: 3, texto: "Win 3 trainer battles", premio: { goldenBottleCap: 3 } },
+    { id: "treinador", tipo: "treinador", meta: 3, texto: "Win 3 trainer battles", premio: { bottleCap: 6 } },
     { id: "insignia", tipo: "ginasio", meta: 1, texto: "Beat 1 gym leader", premio: { autoRefightTicket: 2 } },
-    { id: "treino", tipo: "treino", meta: 1, texto: "Complete 1 training", premio: { goldenBottleCap: 3 }, se: () => areas.vsGymLeaderMisty.defeated },
-    { id: "genetica", tipo: "genetica", meta: 1, texto: "Complete 1 genetics operation", premio: { goldenBottleCap: 5 }, se: () => areas.vsEliteFourLance.defeated },
+    { id: "treino", tipo: "treino", meta: 1, texto: "Complete 1 training", premio: { bottleCap: 6 }, se: () => areas.vsGymLeaderMisty.defeated },
+    { id: "genetica", tipo: "genetica", meta: 1, texto: "Complete 1 genetics operation", premio: { bottleCap: 10 }, se: () => areas.vsEliteFourLance.defeated },
     { id: "torre", tipo: "torre", meta: 10, texto: "Climb 10 Tower floors", premio: { blackApricorn: 1 }, se: () => areas.vsTeamLeaderGiovanni.defeated },
 ]
 
@@ -83,13 +83,13 @@ function listaDeMarcos() {
     const total = obtidos(ids)
     const marcos = [10, 25, 50, 100, 200, 300, 500, 750, 1000].map(n => ({
         id: "total" + n, texto: `Own ${n} Pokémon in the Pokédex`, feito: total, meta: n,
-        premio: n < 100 ? { bottleCap: Math.ceil(n / 5) } : n < 500 ? { goldenBottleCap: n / 20 } : { goldenBottleCap: 30, blackApricorn: 5 },
+        premio: n < 100 ? { bottleCap: Math.ceil(n / 5) } : n < 500 ? { bottleCap: n / 10 } : { bottleCap: 60, blackApricorn: 5 },
     }))
     REGIOES_DEX.forEach(([nome, primeiro], r) => {
         const inicio = ids.indexOf(primeiro)
         const fim = r + 1 < REGIOES_DEX.length ? ids.indexOf(REGIOES_DEX[r + 1][1]) : ids.length
         const daRegiao = obtidos(ids.slice(inicio, fim))
-        for (const [n, premio] of [[30, { goldenBottleCap: 5 }], [80, { blackApricorn: 3, goldenBottleCap: 10 }]]) {
+        for (const [n, premio] of [[30, { bottleCap: 10 }], [80, { blackApricorn: 3, bottleCap: 20 }]]) {
             marcos.push({ id: `${nome}${n}`, texto: `${nome}: catch ${n} Pokémon`, feito: daRegiao, meta: n, premio })
         }
     })

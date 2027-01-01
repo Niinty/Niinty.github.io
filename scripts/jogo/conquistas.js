@@ -32,24 +32,24 @@ function listaDeConquistas() {
         ...GYM_REGIONS.filter(r => GYMS_LEADERS.some(g => g.region === r.id)).map(r => {
             const doLugar = GYMS_LEADERS.filter(g => g.region === r.id)
             const feitas = doLugar.filter(g => areas[g.areaId].defeated || areas[g.areaId].gymDefeatCount > 0).length
-            return c("regiao_" + r.id, `Hero of ${r.name}`, `All badges from ${r.name}`, feitas, doLugar.length, { goldenBottleCap: 10 }, "regiao_" + r.id)
+            return c("regiao_" + r.id, `Hero of ${r.name}`, `All badges from ${r.name}`, feitas, doLugar.length, { bottleCap: 20 }, "regiao_" + r.id)
         }),
-        c("mestre", "Badge master", "Earn every badge", insignias(), GYMS_LEADERS.length, { blackApricorn: 10, goldenBottleCap: 30 }, "mestre"),
-        c("campeao", "Champion", "Beat Professor Oak in VS", areas.vsPokemonProfessorOak.defeated ? 1 : 0, 1, { goldenBottleCap: 30, festivalTicket: 2 }, "campeao"),
-        c("shiny1", "What is that sparkle?", "Own 1 Shiny", shinys(), 1, { goldenBottleCap: 5 }),
-        c("shiny10", "Sparkle hunter", "Own 10 Shiny", shinys(), 10, { goldenBottleCap: 20, blackApricorn: 3 }, "brilho"),
-        c("shiny50", "Constellation", "Own 50 Shiny", shinys(), 50, { goldenBottleCap: 50, blackApricorn: 10 }),
+        c("mestre", "Badge master", "Earn every badge", insignias(), GYMS_LEADERS.length, { blackApricorn: 10, bottleCap: 60 }, "mestre"),
+        c("campeao", "Champion", "Beat Professor Oak in VS", areas.vsPokemonProfessorOak.defeated ? 1 : 0, 1, { bottleCap: 60, festivalTicket: 2 }, "campeao"),
+        c("shiny1", "What is that sparkle?", "Own 1 Shiny", shinys(), 1, { bottleCap: 10 }),
+        c("shiny10", "Sparkle hunter", "Own 10 Shiny", shinys(), 10, { bottleCap: 40, blackApricorn: 3 }, "brilho"),
+        c("shiny50", "Constellation", "Own 50 Shiny", shinys(), 50, { bottleCap: 100, blackApricorn: 10 }),
         c("lenda1", "First legend", "Get 1 legend from the Legends list", lendariosObtidos(), 1, { blackApricorn: 2 }, "lenda"),
-        c("lenda15", "Myth collector", "Get 15 legends", lendariosObtidos(), 15, { blackApricorn: 5, goldenBottleCap: 10 }),
-        c("lendaTodos", "Living legend", "Get every legend", lendariosObtidos(), LEGENDS_LIST.length, { goldenBottleCap: 100, festivalTicket: 5 }, "lenda"),
-        c("torre50", "Halfway there", "Reach Tower floor 50", saved.torreRecorde || 0, 50, { goldenBottleCap: 10 }),
-        c("torre100", "Top of the world", "Reach Tower floor 100", saved.torreRecorde || 0, 100, { goldenBottleCap: 25, blackApricorn: 5 }, "torre"),
-        c("genetica10", "Scientist", "Complete 10 genetics operations", total("genetica"), 10, { goldenBottleCap: 10 }, "genetica"),
-        c("treino20", "Personal trainer", "Complete 20 trainings", total("treino"), 20, { goldenBottleCap: 10 }),
+        c("lenda15", "Myth collector", "Get 15 legends", lendariosObtidos(), 15, { blackApricorn: 5, bottleCap: 20 }),
+        c("lendaTodos", "Living legend", "Get every legend", lendariosObtidos(), LEGENDS_LIST.length, { bottleCap: 200, festivalTicket: 5 }, "lenda"),
+        c("torre50", "Halfway there", "Reach Tower floor 50", saved.torreRecorde || 0, 50, { bottleCap: 20 }),
+        c("torre100", "Top of the world", "Reach Tower floor 100", saved.torreRecorde || 0, 100, { bottleCap: 50, blackApricorn: 5 }, "torre"),
+        c("genetica10", "Scientist", "Complete 10 genetics operations", total("genetica"), 10, { bottleCap: 20 }, "genetica"),
+        c("treino20", "Personal trainer", "Complete 20 trainings", total("treino"), 20, { bottleCap: 20 }),
         c("batalha1k", "Warming up", "Defeat 1,000 wild Pokémon", total("derrotar"), 1000, { bottleCap: 15 }),
-        c("batalha25k", "Veteran", "Defeat 25,000 wild Pokémon", total("derrotar"), 25000, { goldenBottleCap: 20 }, "veterano"),
+        c("batalha25k", "Veteran", "Defeat 25,000 wild Pokémon", total("derrotar"), 25000, { bottleCap: 40 }, "veterano"),
         c("festa1", "Party goer", "Complete the challenge of 1 event", desafiosFeitos(), 1, { timeCandy: 3 }),
-        c("festa7", "All year round", "Complete the challenge of all 7 events", desafiosFeitos(), CALENDARIO.length, { festivalTicket: 5, goldenBottleCap: 40 }),
+        c("festa7", "All year round", "Complete the challenge of all 7 events", desafiosFeitos(), CALENDARIO.length, { festivalTicket: 5, bottleCap: 80 }),
     ]
 }
 
@@ -85,8 +85,8 @@ const ehDiaEspecial = e => { const d = e.especial(new Date().getFullYear()), h =
 
 const PRESENTES = {
     dia: { oldGateau: 5, bottleCap: 3 },
-    especial: { oldGateau: 20, goldenBottleCap: 10, blackApricorn: 2, timeCandyXL: 2 },
-    desafio: { oldGateau: 40, goldenBottleCap: 15, abilityPatch: 2 },
+    especial: { oldGateau: 20, bottleCap: 20, blackApricorn: 2, timeCandyXL: 2 },
+    desafio: { oldGateau: 40, bottleCap: 30, abilityPatch: 2 },
 }
 
 function pegarPresente(qual) {

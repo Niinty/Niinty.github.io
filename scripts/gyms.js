@@ -1604,7 +1604,7 @@ function darPremio(premio) {
     }
 }
 
-const PREMIO_REGIAO = { blackApricorn: 5, goldenBottleCap: 15, bottleCap: 25 }
+const PREMIO_REGIAO = { blackApricorn: 5, bottleCap: 55 }
 
 function onGymLeaderDefeated(area) {
     const gym = GYMS_LEADERS.find(g => areas[g.areaId] === area)
@@ -1625,7 +1625,7 @@ function onGymLeaderDefeated(area) {
     area.defeated = true
 
     if (gym && primeira) {
-        darPremio({ bottleCap: 3, goldenBottleCap: 2 })
+        darPremio({ bottleCap: 7 })
         saved.premiosRegiao ??= {}
         if (regiaoCompleta(gym.region) && !saved.premiosRegiao[gym.region]) {
             saved.premiosRegiao[gym.region] = true

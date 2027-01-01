@@ -642,12 +642,12 @@ item.foggySeed = {
 
 item.bottleCap = {
     type: "key",
-    info: function() {return `Obtained from surplus items (20+ for equippable items) or traded for other currencies`},
+    info: function() {return `Obtained from trainers, gyms, legends, missions and achievements, from surplus items (20+ for equippable items) or traded for other currencies`},
 }
 
 item.goldenBottleCap = {
     type: "key",
-    info: function() {return `Obtained at the Battle Frontier`},
+    info: function() {return `Endgame currency: obtained at the Battle Frontier. Some event shops also sell it`},
 }
 
 

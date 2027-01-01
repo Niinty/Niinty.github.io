@@ -32,23 +32,23 @@ const PREMIOS_VS = {
     vsYounsterBilly: { bottleCap: 2 }, vsAromaLadyCatherine: { bottleCap: 2 }, vsBugCatcherMilo: { bottleCap: 3, autoRefightTicket: 1 },
     vsBlackBeltRyan: { bottleCap: 3 }, vsSchoolKidAaron: { bottleCap: 4, autoRefightTicket: 1 }, vsRocketGrunt1: { bottleCap: 4 },
     vsSwimmerDan: { bottleCap: 5 }, vsVeteranToshiro: { bottleCap: 5, autoRefightTicket: 2 }, vsClownDuck: { bottleCap: 6 },
-    vsGymLeaderPhoebe: { fashionCase: 3, goldenBottleCap: 1 }, vsTwinTrainersBellisse: { bottleCap: 6 }, vsAceTrainerRicardo: { bottleCap: 8 },
-    vsAceTrainerLily: { goldenBottleCap: 2 }, vsEliteTrainerCynthia: { goldenBottleCap: 3, timeCandy: 2 },
-    vsEliteFourLorelei: { goldenBottleCap: 3 }, vsEliteFourFlint: { goldenBottleCap: 3 }, vsEliteFourPoppy: { goldenBottleCap: 4 },
-    vsEliteFourLance: { goldenBottleCap: 5, energyRoot: 2 },
-    vsTeamLeaderColress: { abilityPatch: 1, goldenBottleCap: 4 }, vsTeamLeaderArchie: { abilityPatch: 1, goldenBottleCap: 4 },
-    vsTeamLeaderMaxie: { abilityPatch: 1, goldenBottleCap: 4 },
-    vsTeamLeaderGiovanni: { abilityCapsule: 3, goldenBottleCap: 5, blackApricorn: 2 },
-    vsTeamLeaderCyrus: { destinyKnot: 1, goldenBottleCap: 5 }, vsTeamLeaderGhetsis: { energyRoot: 3, goldenBottleCap: 5 },
-    vsMasterTrainerSteven: { timeCandy: 3, goldenBottleCap: 6 }, vsMasterTrainerGeeta: { autoRefightTicket: 5, goldenBottleCap: 8, blackApricorn: 2 },
-    vsMasterTrainerNemona: { autoRefightTicket: 3, goldenBottleCap: 8, blackApricorn: 1 },
-    vsMasterTrainerAlder: { autoRefightTicket: 3, goldenBottleCap: 8, blackApricorn: 1 },
-    vsMasterTrainerWallace: { autoRefightTicket: 3, goldenBottleCap: 8, blackApricorn: 1 },
-    vsUltraEntityLusamine: { autoRefightTicket: 5, goldenBottleCap: 10, blackApricorn: 3 },
-    vsPokemonProfessorOak: { goldenBottleCap: 30, blackApricorn: 10, festivalTicket: 2 },
+    vsGymLeaderPhoebe: { fashionCase: 3, bottleCap: 2 }, vsTwinTrainersBellisse: { bottleCap: 6 }, vsAceTrainerRicardo: { bottleCap: 8 },
+    vsAceTrainerLily: { bottleCap: 4 }, vsEliteTrainerCynthia: { bottleCap: 6, timeCandy: 2 },
+    vsEliteFourLorelei: { bottleCap: 6 }, vsEliteFourFlint: { bottleCap: 6 }, vsEliteFourPoppy: { bottleCap: 8 },
+    vsEliteFourLance: { bottleCap: 10, energyRoot: 2 },
+    vsTeamLeaderColress: { abilityPatch: 1, bottleCap: 8 }, vsTeamLeaderArchie: { abilityPatch: 1, bottleCap: 8 },
+    vsTeamLeaderMaxie: { abilityPatch: 1, bottleCap: 8 },
+    vsTeamLeaderGiovanni: { abilityCapsule: 3, bottleCap: 10, blackApricorn: 2 },
+    vsTeamLeaderCyrus: { destinyKnot: 1, bottleCap: 10 }, vsTeamLeaderGhetsis: { energyRoot: 3, bottleCap: 10 },
+    vsMasterTrainerSteven: { timeCandy: 3, bottleCap: 12 }, vsMasterTrainerGeeta: { autoRefightTicket: 5, bottleCap: 16, blackApricorn: 2 },
+    vsMasterTrainerNemona: { autoRefightTicket: 3, bottleCap: 16, blackApricorn: 1 },
+    vsMasterTrainerAlder: { autoRefightTicket: 3, bottleCap: 16, blackApricorn: 1 },
+    vsMasterTrainerWallace: { autoRefightTicket: 3, bottleCap: 16, blackApricorn: 1 },
+    vsUltraEntityLusamine: { autoRefightTicket: 5, bottleCap: 20, blackApricorn: 3 },
+    vsPokemonProfessorOak: { bottleCap: 60, blackApricorn: 10, festivalTicket: 2 },
 }
 for (const id of ["Lillie", "Dawn", "Silver", "Brendan", "AZ", "Ash", "Blue"])
-    PREMIOS_VS["vsLegendTrainer" + id] = { goldenBottleCap: 10, blackApricorn: 2, timeCandyXL: 1 }
+    PREMIOS_VS["vsLegendTrainer" + id] = { bottleCap: 20, blackApricorn: 2, timeCandyXL: 1 }
 
 const CONSUMIVEIS = ["bottleCap", "goldenBottleCap", "autoRefightTicket", "abilityPatch", "abilityCapsule", "destinyKnot", "energyRoot", "timeCandy", "fashionCase"]
 
