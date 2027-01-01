@@ -2228,7 +2228,7 @@ function exploreCombatPlayer() {
         // Consumir segundos exactos en función de lo simulado
         afkSeconds -= simulate / 60;
     } else {
-        barProgressPlayer += 100 / ((moveTimerPlayer * (Math.pow(0.9, pkmn[team[exploreActiveMember].pkmn.id].bst.spe) * Math.pow(0.95, pkmn[team[exploreActiveMember].pkmn.id].ivs.spe) )     ) / (1000 / 60));
+        barProgressPlayer += 100 * (team[exploreActiveMember].item == item.choiceScarf.id ? item.choiceScarf.power() : 1) / ((moveTimerPlayer * (Math.pow(0.9, pkmn[team[exploreActiveMember].pkmn.id].bst.spe) * Math.pow(0.95, pkmn[team[exploreActiveMember].pkmn.id].ivs.spe) )     ) / (1000 / 60));
         barPlayer.style.width = `${barProgressPlayer}%`;
     }*/
 
@@ -2248,7 +2248,8 @@ function exploreCombatPlayer() {
     if (areas[saved.currentArea].fieldEffect?.includes(field.trickField.id)) {speedStars = 7 - speedStars}
     if (saved.weatherTimer>0 && saved.weather=="trickRoom") {speedStars = 7 - speedStars}
 
-        barProgressPlayer += 100 / ( (moveTimerPlayer * (Math.pow(0.9, speedStars) * Math.pow(0.95, speedIvs) )     ) / (1000 / 60));
+        const scarf = team[exploreActiveMember].item == item.choiceScarf.id ? item.choiceScarf.power() : 1
+        barProgressPlayer += 100 * scarf / ( (moveTimerPlayer * (Math.pow(0.9, speedStars) * Math.pow(0.95, speedIvs) )     ) / (1000 / 60));
 
     if (barProgressPlayer < 99) {
         //requestAnimationFrame(exploreCombatPlayer)
@@ -2529,6 +2530,9 @@ function exploreCombatPlayer() {
         if (team[exploreActiveMember].item == item.choiceBand.id && nextMove.split == 'physical') totalPower *= item.choiceBand.power()
 
         if (team[exploreActiveMember].item == item.lifeOrb.id) totalPower *= item.lifeOrb.power()
+        if (team[exploreActiveMember].item == item.muscleBand.id && nextMove.split == 'physical') totalPower *= item.muscleBand.power()
+        if (team[exploreActiveMember].item == item.wiseGlasses.id && nextMove.split == 'special') totalPower *= item.wiseGlasses.power()
+        if (team[exploreActiveMember].item == item.expertBelt.id && typeEffectiveness(moveType, pkmn[saved.currentPkmn].type) > 1) totalPower *= item.expertBelt.power()
         if (team[exploreActiveMember].item == item.ejectButton.id) totalPower *= item.ejectButton.power()
         if (team[exploreActiveMember].item == item.ejectPack.id) totalPower *= item.ejectPack.power()
 

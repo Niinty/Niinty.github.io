@@ -356,6 +356,26 @@ shop.shoppureIncense = {
     price: 30,
     category: `held`,
 }
+shop.shopmuscleBand = {
+    icon: item.muscleBand.id,
+    price: 30,
+    category: `held`,
+}
+shop.shopwiseGlasses = {
+    icon: item.wiseGlasses.id,
+    price: 30,
+    category: `held`,
+}
+shop.shopexpertBelt = {
+    icon: item.expertBelt.id,
+    price: 50,
+    category: `held`,
+}
+shop.shopchoiceScarf = {
+    icon: item.choiceScarf.id,
+    price: 50,
+    category: `held`,
+}
 shop.shopchoiceBand = {
     icon: item.choiceBand.id,
     price: 50,

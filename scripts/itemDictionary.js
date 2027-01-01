@@ -174,8 +174,29 @@ item.choiceSpecs = {
 
 item.lifeOrb = {
     type: "held",
-    info: function() {return `Se equipado: Aumenta o dano do usuário em x${this.power().toFixed(2)}, mas perde 1/10 do seu HP máximo por turno`},
+    info: function() {return `Se equipado: Aumenta o dano do usuário em x${this.power().toFixed(2)}, mas perde 1/12 do seu HP máximo por turno`},
     power : function() { return 1+(0.2*returnItemLevel(this.id))}
+}
+
+item.muscleBand = {
+    type: "held",
+    info: function() {return `Se equipado: Aumenta o dano de golpes físicos em x${this.power().toFixed(2)}`},
+    power : function() { return 1+(0.1*returnItemLevel(this.id))}
+}
+item.wiseGlasses = {
+    type: "held",
+    info: function() {return `Se equipado: Aumenta o dano de golpes especiais em x${this.power().toFixed(2)}`},
+    power : function() { return 1+(0.1*returnItemLevel(this.id))}
+}
+item.expertBelt = {
+    type: "held",
+    info: function() {return `Se equipado: Golpes super efetivos causam x${this.power().toFixed(2)} de dano`},
+    power : function() { return 1+(0.15*returnItemLevel(this.id))}
+}
+item.choiceScarf = {
+    type: "held",
+    info: function() {return `Se equipado: Aumenta a velocidade de ataque em x${this.power().toFixed(2)}`},
+    power : function() { return 1+(0.15*returnItemLevel(this.id))}
 }
 
 item.assaultVest = {
@@ -895,11 +916,6 @@ item.primalEarth = {
 }
 
 
-item.thunderousRock = {
-    type: "key",
-    rotation: 1,
-    info: function() {return `Pode ser usado para capturar Pokémon de evento. Expira ao final do evento`},
-}
 
 item.articRock = {
     type: "key",
@@ -932,11 +948,6 @@ item.steelKeystone = {
     info: function() {return `Pode ser usado para capturar Pokémon de evento. Expira ao final do evento`},
 }
 
-item.frozenKeystone = {
-    type: "key",
-    rotation: 3,
-    info: function() {return `Pode ser usado para capturar Pokémon de evento. Expira ao final do evento`},
-}
 
 item.aetherKeycard = {
     type: "key",
