@@ -1105,30 +1105,15 @@ frontierArray.sort((a, b) => a.data.tier - b.data.tier);
 
 
         let natureText = ""
-        if (pkmn[ttdata].nature) natureText =`<span class="nature-text">${format(pkmn[ttdata].nature)} nature</span>`
+        if (pkmn[ttdata].nature) natureText =`<span class="nature-text">Natureza <b>${format(pkmn[ttdata].nature)}</b><br>${natureSummary(pkmn[ttdata].nature).replace(" ▼", "<br>▼")}</span>`
 
 
-        let hpStars = pkmn[ttdata].bst.hp
-        if (pkmn[ttdata].nature == "quiet") hpStars++
-        if (pkmn[ttdata].nature == "bold") hpStars--
-        if (pkmn[ttdata].nature == "relaxed") hpStars++
-        let atkStars = pkmn[ttdata].bst.atk
-        if (pkmn[ttdata].nature == "adamant") atkStars++
-        if (pkmn[ttdata].nature == "modest") atkStars--
-        if (pkmn[ttdata].nature == "quiet") atkStars--
-        let satkStars = pkmn[ttdata].bst.satk
-        if (pkmn[ttdata].nature == "adamant") satkStars--
-        if (pkmn[ttdata].nature == "modest") satkStars++
-        if (pkmn[ttdata].nature == "quiet") satkStars--
-        let defStars = pkmn[ttdata].bst.def
-        if (pkmn[ttdata].nature == "jolly") defStars--
-        if (pkmn[ttdata].nature == "bold") defStars++
-        let sdefStars = pkmn[ttdata].bst.sdef
-        if (pkmn[ttdata].nature == "jolly") sdefStars--
-        if (pkmn[ttdata].nature == "bold") sdefStars++
-        let speStars = pkmn[ttdata].bst.spe
-        if (pkmn[ttdata].nature == "jolly") speStars++
-        if (pkmn[ttdata].nature == "relaxed") speStars--
+        let hpStars = natureStars(pkmn[ttdata], "hp")
+        let atkStars = natureStars(pkmn[ttdata], "atk")
+        let satkStars = natureStars(pkmn[ttdata], "satk")
+        let defStars = natureStars(pkmn[ttdata], "def")
+        let sdefStars = natureStars(pkmn[ttdata], "sdef")
+        let speStars = natureStars(pkmn[ttdata], "spe")
 
 
         document.getElementById("pkmn-editor-stats").innerHTML = `

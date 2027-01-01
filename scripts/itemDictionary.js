@@ -736,7 +736,7 @@ item.fashionCase = {
 item.neutralMint = {
     type: 'key',
     itemToUse: true,
-    info: function() {return `Uso: Remove a nature de um Pokémon`},
+    info: function() {return `Uso: Remove a natureza de um Pokémon (volta ao neutro)`},
 }
 
 

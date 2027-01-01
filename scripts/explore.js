@@ -161,8 +161,10 @@ function mulberry32(a) {
   };
 }
 
-function givePkmn(poke, level) {
+function givePkmn(poke, level, evolvedFrom) {
     const finalLevel = level ?? 1;
+    // a evolução mantém a natureza de quem evoluiu
+    if (!poke.caught) poke.nature = evolvedFrom ? evolvedFrom.nature : randomNature()
 
     poke.caught++;
     poke.movepool = poke.movepool || [];
@@ -1042,6 +1044,7 @@ function leaveCombat(){
         pkmn[hatchedPkmn].movepool.push(newMove)
         pkmn[hatchedPkmn].moves.slot1 = newMove
         pkmn[hatchedPkmn].ability = learnPkmnAbility(pkmn[hatchedPkmn].id)
+        pkmn[hatchedPkmn].nature ||= randomNature()
         divTag = `<span>New!</span>`
     }
 
@@ -1107,6 +1110,7 @@ function leaveCombat(){
         pkmn[i].movepool.push(newMove)
         pkmn[i].moves.slot1 = newMove
         pkmn[i].ability = learnPkmnAbility(pkmn[i].id)
+        pkmn[i].nature ||= randomNature()
         divTag = `<span>New!</span>`
     }
         
@@ -1799,7 +1803,7 @@ for (const i in team) {
 
         if (pkmn[ team[i].pkmn.id ].level >= pkmn[team[i].pkmn.id].evolve()[1].level && pkmn[ pkmn[team[i].pkmn.id].evolve()[1].pkmn.id ].caught===0) {
 
-                givePkmn(pkmn[ pkmn[team[i].pkmn.id].evolve()[1].pkmn.id ],1)
+                givePkmn(pkmn[ pkmn[team[i].pkmn.id].evolve()[1].pkmn.id ],1, pkmn[team[i].pkmn.id])
 
         }
 
@@ -1928,14 +1932,6 @@ function returnPkmnTypes(id){
 }
 
 
-const nature = {
-    adamant : { atk: +1, satk: -1 },
-    modest : { satk: +1, atk: -1 },
-    jolly : { spe: +1, def: -1, sdef: -1 },
-    relaxed : { spe: -1, hp: +1 },
-    quiet : { atk: -1, satk: -1, hp: +1 },
-    bold : { def: +1, sdef: +1, hp: -1 },
-}
 
 
 function returnStatDotsBase(id, stat){
@@ -1954,9 +1950,7 @@ function returnStatDots(id, stat){
 
     // Check if this stat is affected by nature
     let natureModifier = 0;
-    if (pokemonNature && nature[pokemonNature]) {
-        natureModifier = nature[pokemonNature][stat] || 0;
-    }
+    natureModifier = natureMod(pokemonNature, stat);
 
     // Apply nature modifier to display value (without modifying original bst)
     val = val + natureModifier;
@@ -2244,9 +2238,7 @@ function exploreCombatPlayer() {
         barPlayer.style.width = `${barProgressPlayer}%`;
     }
 
-    let speedStars = pkmn[team[exploreActiveMember].pkmn.id].bst.spe
-    if (pkmn[team[exploreActiveMember].pkmn.id].nature == "jolly") speedStars++
-    if (pkmn[team[exploreActiveMember].pkmn.id].nature == "relaxed") speedStars--
+    let speedStars = natureStars(pkmn[team[exploreActiveMember].pkmn.id], "spe")
     if (areas[saved.currentArea].id == areas.training.id) speedStars = returnDivisionStars(pkmn[team[exploreActiveMember].pkmn.id])
 
 
@@ -2337,10 +2329,7 @@ function exploreCombatPlayer() {
         if (nextMove.split == 'physical') {
 
 
-            let attackerStars = attacker.bst.atk
-            if (attacker.nature == "adamant") attackerStars++
-            if (attacker.nature == "modest") attackerStars--
-            if (attacker.nature == "quiet") attackerStars--
+            let attackerStars = natureStars(attacker, "atk")
             if (areas[saved.currentArea].id == areas.training.id) attackerStars = returnDivisionStars(attacker, "atk")
             if (saved.weatherTimer>0 && saved.weather=="weirdRoom") attackerStars = Math.max(defender.bst.atk-2,1)
 
@@ -2366,10 +2355,7 @@ function exploreCombatPlayer() {
 
         if (nextMove.split == 'special') {
 
-            let attackerStars = attacker.bst.satk
-            if (attacker.nature == "adamant") attackerStars--
-            if (attacker.nature == "modest") attackerStars++
-            if (attacker.nature == "quiet") attackerStars--
+            let attackerStars = natureStars(attacker, "satk")
             if (areas[saved.currentArea].id == areas.training.id) attackerStars = returnDivisionStars(attacker, "satk")
             if (saved.weatherTimer>0 && saved.weather=="weirdRoom") attackerStars = Math.max(defender.bst.satk-2,1)
 
@@ -2654,14 +2640,8 @@ function exploreCombatPlayer() {
             let zTyping = item[team[member].item].zType
 
             let zSplit = `physical`
-            let zPhysStars = zUser.bst.atk
-            if (zUser.nature == "adamant") zPhysStars++
-            if (zUser.nature == "modest") zPhysStars--
-            if (zUser.nature == "quiet") zPhysStars--
-            let zSpaStars = zUser.bst.satk
-            if (zUser.nature == "adamant") zSpaStars--
-            if (zUser.nature == "modest") zSpaStars++
-            if (zUser.nature == "quiet") zSpaStars--
+            let zPhysStars = natureStars(zUser, "atk")
+            let zSpaStars = natureStars(zUser, "satk")
 
             if (zPhysStars<zSpaStars) zSplit = `special`
             if (zPhysStars==zSpaStars) zSplit = `random`
@@ -3410,9 +3390,7 @@ function exploreCombatWild() {
             if (areas[saved.currentArea].id == areas.training.id) attackerStars = returnDivisionStars(pkmn[ saved.currentPkmn ])
             //if (saved.weatherTimer>0 && saved.weather=="weirdRoom") attackerStars = Math.max(attackerStars-3,1)
 
-            let defenderStars = pkmn[ team[exploreActiveMember].pkmn.id ].bst.def
-            if (pkmn[ team[exploreActiveMember].pkmn.id ].nature == "jolly") defenderStars--
-            if (pkmn[ team[exploreActiveMember].pkmn.id ].nature == "bold") defenderStars++
+            let defenderStars = natureStars(pkmn[ team[exploreActiveMember].pkmn.id ], "def")
             if (areas[saved.currentArea].id == areas.training.id) defenderStars = returnDivisionStars(pkmn[ saved.currentPkmn ])
             if (saved.weatherTimer>0 && saved.weather=="weirdRoom") defenderStars = Math.max(pkmn[ saved.currentPkmn ].bst.def-2,1)
 
@@ -3438,9 +3416,7 @@ function exploreCombatWild() {
             if (areas[saved.currentArea].id == areas.training.id) attackerStars = returnDivisionStars(pkmn[ saved.currentPkmn ])
             //if (saved.weatherTimer>0 && saved.weather=="weirdRoom") attackerStars = Math.max(attackerStars-3,1)
 
-            let defenderStars = pkmn[ team[exploreActiveMember].pkmn.id ].bst.sdef
-            if (pkmn[ team[exploreActiveMember].pkmn.id ].nature == "jolly") defenderStars--
-            if (pkmn[ team[exploreActiveMember].pkmn.id ].nature == "bold") defenderStars++
+            let defenderStars = natureStars(pkmn[ team[exploreActiveMember].pkmn.id ], "sdef")
             if (areas[saved.currentArea].id == areas.training.id) defenderStars = returnDivisionStars(pkmn[ saved.currentPkmn ])
             if (saved.weatherTimer>0 && saved.weather=="weirdRoom") defenderStars = Math.max(pkmn[ saved.currentPkmn ].bst.sdef-2,1)
 
@@ -5091,7 +5067,7 @@ if (document.getElementById("pokedex-search").value!="") {
 
 
             div.addEventListener("click", e => {
-                givePkmn(pkmn[ pkmn[i].evolve()[evo].pkmn.id ],1)
+                givePkmn(pkmn[ pkmn[i].evolve()[evo].pkmn.id ],1, pkmn[i])
                 item[evoItemToUse].got--
                 document.getElementById("tooltipTop").style.display = "none"
                 document.getElementById("tooltipMid").style.display = "none"
@@ -5162,7 +5138,7 @@ if (document.getElementById("pokedex-search").value!="") {
         //this really should be a function huh
         if (pkmn[ i ].evolve && pkmn[i].evolve()[1].level>0){ // if it evolves by level up
         if (pkmn[ i ].level >= pkmn[i].evolve()[1].level && pkmn[ pkmn[i].evolve()[1].pkmn.id ].caught===0) {
-        givePkmn(pkmn[ pkmn[i].evolve()[1].pkmn.id ],1)
+        givePkmn(pkmn[ pkmn[i].evolve()[1].pkmn.id ],1, pkmn[i])
         }
         }
 
@@ -8350,7 +8326,7 @@ training.level = {
         //this really should be a function huh 2.0
         if (pkmn[ saved.trainingPokemon ].evolve && pkmn[saved.trainingPokemon].evolve()[1].level>0){ // if it evolves by level up
         if (pkmn[ saved.trainingPokemon ].level >= pkmn[saved.trainingPokemon].evolve()[1].level && pkmn[ pkmn[saved.trainingPokemon].evolve()[1].pkmn.id ].caught===0) {
-        givePkmn(pkmn[ pkmn[saved.trainingPokemon].evolve()[1].pkmn.id ],1)
+        givePkmn(pkmn[ pkmn[saved.trainingPokemon].evolve()[1].pkmn.id ],1, pkmn[saved.trainingPokemon])
         }
         }
 
@@ -8593,8 +8569,8 @@ training.move = { //disapears if you have 20+ moves or smth
 }
 
 training.nature = {
-    name: `Nature Training`,
-    info: `Grants, rerolls and removes natures, which modify BST Stars: <br><br>Adamant: Atk ▲, S.Atk ▼<br>Modest: S.Atk ▲, Atk ▼<br>Jolly: Spe ▲, Def ▼, S.Def ▼<br>Relaxed: HP ▲, Spe ▼<br>Quiet: HP ▲, Atk ▼, S.Atk ▼<br>Bold: Def ▲, S.Def ▲, HP ▼<br><br>Adamant and Modest can't be rolled if they'd buff the highest offensive stat of the Pokemon, neither a nature can exceed 6 stars or result in 0 speed stars`,
+    name: `Treino de Natureza`,
+    info: `Sorteia uma nova natureza para o Pokémon. Cada natureza dá +1 estrela em um atributo e tira 1 de outro (o HP não muda). O treino nunca sorteia uma neutra, nem uma que passe de 6 estrelas ou zere um atributo.<br><br>Use a Neutral Mint para voltar ao neutro.`,
     tier: 3,
     color: `#DF7A69`,
     condition: function() { if (areas.vsLegendTrainerBrendan.defeated == true) return true },
@@ -8602,23 +8578,18 @@ training.nature = {
     effect: function() {
 
 
-        const natureList = []
-
-        if (pkmn[saved.trainingPokemon].bst.atk<=pkmn[saved.trainingPokemon].bst.satk && pkmn[saved.trainingPokemon].nature != "adamant" && pkmn[saved.trainingPokemon].bst.atk<6) natureList.push("adamant")
-        if (pkmn[saved.trainingPokemon].bst.satk<=pkmn[saved.trainingPokemon].bst.atk && pkmn[saved.trainingPokemon].nature != "modest" && pkmn[saved.trainingPokemon].bst.satk<6) natureList.push("modest")
-        if (pkmn[saved.trainingPokemon].bst.def>1 && pkmn[saved.trainingPokemon].bst.sdef>1 && pkmn[saved.trainingPokemon].nature != "jolly" && pkmn[saved.trainingPokemon].bst.spe<6) natureList.push("jolly")
-        if (pkmn[saved.trainingPokemon].bst.spe>1 && pkmn[saved.trainingPokemon].nature != "relaxed" && pkmn[saved.trainingPokemon].bst.hp<6) natureList.push("relaxed")
-        if (pkmn[saved.trainingPokemon].bst.atk>1 && pkmn[saved.trainingPokemon].bst.satk>1 && pkmn[saved.trainingPokemon].nature != "quiet" && pkmn[saved.trainingPokemon].bst.hp<6) natureList.push("quiet")
-        if (pkmn[saved.trainingPokemon].bst.def>1 && pkmn[saved.trainingPokemon].bst.sdef>1 && pkmn[saved.trainingPokemon].nature != "bold" && pkmn[saved.trainingPokemon].bst.def<6 && pkmn[saved.trainingPokemon].bst.sdef<6) natureList.push("bold")
-
-            console.log(natureList)
+        const poke = pkmn[saved.trainingPokemon]
+        const natureList = Object.keys(NATURES).filter(name => {
+            const { up, down } = NATURES[name]
+            return up && name !== poke.nature && poke.bst[up] < 6 && poke.bst[down] > 1
+        })
 
         let pickedNature = arrayPick(natureList)
         pkmn[saved.trainingPokemon].nature = pickedNature
 
         setTimeout(() => {
         const div = document.createElement("span");
-        div.innerHTML = `${format(saved.trainingPokemon)} now has a ${format(pickedNature)} nature!`
+        div.innerHTML = `${format(saved.trainingPokemon)} agora tem natureza ${format(pickedNature)}: ${natureSummary(pickedNature)}`
         document.getElementById("area-end-moves-title").appendChild(div);
         document.getElementById("area-end-moves-title").style.display = "flex"
         document.getElementById("area-end-item-title").style.display = "none"

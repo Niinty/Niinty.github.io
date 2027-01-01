@@ -535,9 +535,6 @@ function setPkmnTeamHp(){
 
 
     let hpStars = pkmn[team[i].pkmn.id].bst.hp
-    if (pkmn[team[i].pkmn.id].nature == "quiet") hpStars++
-    if (pkmn[team[i].pkmn.id].nature == "bold") hpStars--
-    if (pkmn[team[i].pkmn.id].nature == "relaxed") hpStars++
 
 
     let healthIvs = pkmn[team[i].pkmn.id].ivs.hp
