@@ -164,9 +164,6 @@ function wonderTrade() {
         systemOffer = arrayPick(novos.length ? novos : todos) || "magikarp";
     }
 
-    // divisões SS e SSS podem vir, mas nunca Shiny
-    if (["SS", "SSS"].includes(returnPkmnDivision(pkmn[systemOffer]))) chosenShiny = false;
-
     saved.wonderTradeOffered = true;
     saved.wonderTradePlayerPkmn = playerOffer;
     saved.wonderTradeSystemPkmn = systemOffer;
