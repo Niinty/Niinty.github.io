@@ -2589,8 +2589,8 @@ function exploreCombatPlayer() {
 
         if (testAbility(`active`, ability.toxicBoost.id) && team[exploreActiveMember].buffs?.poisoned>0 ) totalPower *= 1.2
         if (testAbility(`active`, ability.flareBoost.id) && team[exploreActiveMember].buffs?.burn>0 ) totalPower *= 1.2
-        if (testAbility(`active`, ability.merciless.id) == true && (team[exploreActiveMember].buffs?.burn>0 || team[exploreActiveMember].buffs?.confused>0 || team[exploreActiveMember].buffs?.paralysis>0 || team[exploreActiveMember].buffs?.poisoned>0 || team[exploreActiveMember].buffs?.frozen>0 || team[exploreActiveMember].buffs?.sleep>0 || team[exploreActiveMember].buffs?.embargo>0) ) totalPower *= 1.5
-        if (testAbility(`active`, ability.merciless.id) == "nerf" && (team[exploreActiveMember].buffs?.burn>0 || team[exploreActiveMember].buffs?.confused>0 || team[exploreActiveMember].buffs?.paralysis>0 || team[exploreActiveMember].buffs?.poisoned>0 || team[exploreActiveMember].buffs?.frozen>0 || team[exploreActiveMember].buffs?.sleep>0 || team[exploreActiveMember].buffs?.embargo>0) ) totalPower *= 1.35
+        if (testAbility(`active`, ability.merciless.id) == true && statusBuffs.some(b => wildBuffs[b] > 0) ) totalPower *= 1.5
+        if (testAbility(`active`, ability.merciless.id) == "nerf" && statusBuffs.some(b => wildBuffs[b] > 0) ) totalPower *= 1.35
 
         if (team[exploreActiveMember].item == undefined && testAbility(`active`,  ability.unburden.id )) team[exploreActiveMember].buffs.speup1 = 10
 
@@ -2624,6 +2624,7 @@ function exploreCombatPlayer() {
         for (const member in team) {
             if (team[member].pkmn==undefined) continue
             if (testAbility(member, ability.soulAsterism.id) && moveType == 'ghost') totalPower *= 1.1
+            if (testAbility(member, ability.darkAura.id) && moveType == 'dark') totalPower *= 1.1
 
 
             if (team[member].item && item[team[member].item].zType) {
@@ -2873,8 +2874,8 @@ function exploreCombatPlayer() {
 
             if (team[exploreActiveMember].item == item.luckyPunch.id && nextMove.affectedBy?.includes(ability.ironFist.id)) nextMove.hitEffect("wild")
 
-            if (testAbility(`active`, ability.sereneGrace.id && !nextMove.unaffectedBy?.includes(ability.sereneGrace.id) ) && nextMove.hitEffect) nextMove.hitEffect("wild")
-            if (testAbility(`active`, ability.parentalBond.id && !nextMove.unaffectedBy?.includes(ability.parentalBond.id) ) && nextMove.hitEffect) nextMove.hitEffect("wild")
+            if (testAbility(`active`, ability.sereneGrace.id) && !nextMove.unaffectedBy?.includes(ability.sereneGrace.id) && nextMove.hitEffect) nextMove.hitEffect("wild")
+            if (testAbility(`active`, ability.parentalBond.id) && !nextMove.unaffectedBy?.includes(ability.parentalBond.id) && nextMove.hitEffect) nextMove.hitEffect("wild")
 
 
         }
@@ -3203,16 +3204,16 @@ function returnTypeMultipliers(pkmn) {
                  if (wildBuffs.satkup1 > 0) totalPower *=1.5
                  if (wildBuffs.satkup2 > 0) totalPower *=2
                  if (wildBuffs.poisoned > 0) totalPower /=1.5
-                 if (team[exploreActiveMember].sdefup1 > 0) totalPower /=1.5
-                 if (team[exploreActiveMember].sdefup2 > 0) totalPower /=2
+                 if (team[exploreActiveMember].buffs?.sdefup1 > 0) totalPower /=1.5
+                 if (team[exploreActiveMember].buffs?.sdefup2 > 0) totalPower /=2
                  }
 
                  if (move[nextMove].split == 'physical') {
                  if (wildBuffs.atkup1 > 0) totalPower *=1.5
                  if (wildBuffs.atkup2 > 0) totalPower *=2
                  if (wildBuffs.burn > 0) totalPower /=1.5
-                 if (team[exploreActiveMember].defup1 > 0) totalPower /=1.5
-                 if (team[exploreActiveMember].defup2 > 0) totalPower /=2
+                 if (team[exploreActiveMember].buffs?.defup1 > 0) totalPower /=1.5
+                 if (team[exploreActiveMember].buffs?.defup2 > 0) totalPower /=2
                  }
 
 
@@ -3462,11 +3463,11 @@ function exploreCombatWild() {
             if (wildBuffs.poisoned > 0) totalPower /=1.5
 
 
-            if (team[exploreActiveMember].sdefup1 > 0) totalPower /=1.5
-            if (team[exploreActiveMember].sdefup2 > 0) totalPower /=2
+            if (team[exploreActiveMember].buffs?.sdefup1 > 0) totalPower /=1.5
+            if (team[exploreActiveMember].buffs?.sdefup2 > 0) totalPower /=2
 
-            if (team[exploreActiveMember].sdefdown1 > 0) totalPower *=1.5
-            if (team[exploreActiveMember].sdefdown2 > 0) totalPower *=2
+            if (team[exploreActiveMember].buffs?.sdefdown1 > 0) totalPower *=1.5
+            if (team[exploreActiveMember].buffs?.sdefdown2 > 0) totalPower *=2
         }
 
         if (move[nextMoveWild].split == 'physical') {
@@ -3479,11 +3480,11 @@ function exploreCombatWild() {
             if (wildBuffs.burn > 0) totalPower /=1.5
 
 
-            if (team[exploreActiveMember].defup1 > 0) totalPower /=1.5
-            if (team[exploreActiveMember].defup2 > 0) totalPower /=2
+            if (team[exploreActiveMember].buffs?.defup1 > 0) totalPower /=1.5
+            if (team[exploreActiveMember].buffs?.defup2 > 0) totalPower /=2
 
-            if (team[exploreActiveMember].defdown1 > 0) totalPower *=1.5
-            if (team[exploreActiveMember].defdown2 > 0) totalPower *=2
+            if (team[exploreActiveMember].buffs?.defdown1 > 0) totalPower *=1.5
+            if (team[exploreActiveMember].buffs?.defdown2 > 0) totalPower *=2
         }
 
 
@@ -3563,6 +3564,7 @@ function exploreCombatWild() {
         if (testAbility(`active`,  ability.rockGuard.id ) && move[nextMoveWild].type == 'rock') totalPower /= 2
         if (testAbility(`active`,  ability.groundGuard.id ) && move[nextMoveWild].type == 'ground') totalPower /= 2
         if (testAbility(`active`,  ability.flyingGuard.id ) && move[nextMoveWild].type == 'flying') totalPower /= 2
+        if (testAbility(`active`,  ability.bugGuard.id ) && move[nextMoveWild].type == 'bug') totalPower /= 2
 
         let nullified = false
 
@@ -7183,7 +7185,7 @@ function updateTeamBuffs(){
         if (testAbility(slot, ability.bigPecks.id ) && (i == "defdown1" || i == "defdown2" || i == "sdefdown1" || i == "sdefdown2")) {team[slot].buffs.defdown1 = 0; team[slot].buffs.defdown2 = 0; team[slot].buffs.sdefdown1 = 0; team[slot].buffs.sdefdown2 = 0; continue}
 
 
-        if (testAbility(slot, ability.fullMetalBody.id) && /atkdown1|atkdown2|defdown1|defdown2|stakdown1|satkdown2|sdefdown1|sdefdown2|spedown1|spedown2/.test(i) ) team[slot].buffs[i] = 0
+        if (testAbility(slot, ability.fullMetalBody.id) && /atkdown1|atkdown2|defdown1|defdown2|satkdown1|satkdown2|sdefdown1|sdefdown2|spedown1|spedown2/.test(i) ) team[slot].buffs[i] = 0
 
         const div = document.createElement("span");
         div.className = "buff-tag";
@@ -7342,8 +7344,8 @@ function moveBuff(target,buff,mod,turnOverride){
 
     if (target==="wild" && mod=="team") { //player to team
 
-        if (team[exploreActiveMember].item == item.mentalHerb.id && /atkdown1|atkdown2|defdown1|defdown2|stakdown1|satkdown2|sdefdown1|sdefdown2|spedown1|spedown2|burn|freeze|confused|paralysis|poisoned|sleep/.test(buff) ) affectedTurns--
-        if (team[exploreActiveMember].item == item.clearAmulet.id && /atkdown1|atkdown2|defdown1|defdown2|stakdown1|satkdown2|sdefdown1|sdefdown2|spedown1|spedown2|burn|freeze|confused|paralysis|poisoned|sleep/.test(buff) ) affectedTurns-= Math.max( Math.floor(item.clearAmulet.power()) ,0)
+        if (team[exploreActiveMember].item == item.mentalHerb.id && /atkdown1|atkdown2|defdown1|defdown2|satkdown1|satkdown2|sdefdown1|sdefdown2|spedown1|spedown2|burn|freeze|confused|paralysis|poisoned|sleep/.test(buff) ) affectedTurns--
+        if (team[exploreActiveMember].item == item.clearAmulet.id && /atkdown1|atkdown2|defdown1|defdown2|satkdown1|satkdown2|sdefdown1|sdefdown2|spedown1|spedown2|burn|freeze|confused|paralysis|poisoned|sleep/.test(buff) ) affectedTurns-= Math.max( Math.floor(item.clearAmulet.power()) ,0)
 
         if (testAbility(`active`, ability.hydratation.id ) && saved.weather == "rainy" && saved.weatherTimer>0 && /burn|freeze|confused|paralysis|poisoned|sleep/.test(buff)) {return}
         if (testAbility(`active`, ability.sandVeil.id ) && saved.weather == "sandstorm" && saved.weatherTimer>0 && /burn|freeze|confused|paralysis|poisoned|sleep/.test(buff)) {return}
@@ -7355,7 +7357,7 @@ function moveBuff(target,buff,mod,turnOverride){
         if (testAbility(`active`, ability.fieryPelt.id ) && saved.weather == "sunny" && saved.weatherTimer>0 && /burn|freeze|confused|paralysis|poisoned|sleep|defdown1|defdown2|atkdown1|atkdown2|sdefdown1|sdefdown2|satkdown1|satkdown2|spedown1|spedown2/.test(buff)) {return}
         if (testAbility(`active`, ability.pixiePelt.id ) && saved.weather == "mistyTerrain" && saved.weatherTimer>0 && /burn|freeze|confused|paralysis|poisoned|sleep|defdown1|defdown2|atkdown1|atkdown2|sdefdown1|sdefdown2|satkdown1|satkdown2|spedown1|spedown2/.test(buff)) {return}
         if (testAbility(`active`, ability.icyPelt.id ) && saved.weather == "hail" && saved.weatherTimer>0 && /burn|freeze|confused|paralysis|poisoned|sleep|defdown1|defdown2|atkdown1|atkdown2|sdefdown1|sdefdown2|satkdown1|satkdown2|spedown1|spedown2/.test(buff)) {return}
-        if (testAbility(`active`, ability.blackPelt.id ) && saved.weather == "fog" && saved.weatherTimer>0 && /burn|freeze|confused|paralysis|poisoned|sleep|defdown1|defdown2|atkdown1|atkdown2|sdefdown1|sdefdown2|satkdown1|satkdown2|spedown1|spedown2/.test(buff)) {return}
+        if (testAbility(`active`, ability.blackPelt.id ) && saved.weather == "foggy" && saved.weatherTimer>0 && /burn|freeze|confused|paralysis|poisoned|sleep|defdown1|defdown2|atkdown1|atkdown2|sdefdown1|sdefdown2|satkdown1|satkdown2|spedown1|spedown2/.test(buff)) {return}
         if (testAbility(`active`, ability.spikyPelt.id ) && saved.weather == "electricTerrain" && saved.weatherTimer>0 && /burn|freeze|confused|paralysis|poisoned|sleep|defdown1|defdown2|atkdown1|atkdown2|sdefdown1|sdefdown2|satkdown1|satkdown2|spedown1|spedown2/.test(buff)) {return}
 
         if (saved.weatherTimer>0 && saved.weather=="safeguard" && saved.weatherTimer>0 && /burn|freeze|confused|paralysis|poisoned|sleep|defdown1|defdown2|atkdown1|atkdown2|sdefdown1|sdefdown2|satkdown1|satkdown2|spedown1|spedown2/.test(buff)) {return}
@@ -7422,11 +7424,11 @@ function moveBuff(target,buff,mod,turnOverride){
         if (testAbility(`active`, ability.synchronize.id ) && /burn|freeze|confused|paralysis|poisoned|sleep/.test(buff)) { moveBuff("wild",buff); updateWildBuffs()}
         if (testAbility(`active`, ability.wonderSkin.id ) && /burn|freeze|confused|paralysis|poisoned|sleep/.test(buff) && rng(0.5)) return
         if (testAbility(`active`, ability.stoned.id ) === true && /atkup1|atkup2|defup1|defup2|satkup1|satkup2|sdefup1|sdefup2|speup1|speup2/.test(buff) ) affectedTurns*=3
-        if (testAbility(`active`, ability.stoned.id ) === "nerf" && /atkup1|atkup2|defup1|defup2|satkup1|satkup2|sdefup1|sdefup2|speup1|speup2/.test(buff) ) affectedTurns*=3
+        if (testAbility(`active`, ability.stoned.id ) === "nerf" && /atkup1|atkup2|defup1|defup2|satkup1|satkup2|sdefup1|sdefup2|speup1|speup2/.test(buff) ) affectedTurns*=2
 
         if (team[exploreActiveMember].item == item.lightClay.id && /atkup1|atkup2|defup1|defup2|satkup1|satkup2|sdefup1|sdefup2|speup1|speup2/.test(buff) ) affectedTurns++
-        if (team[exploreActiveMember].item == item.mentalHerb.id && /atkdown1|atkdown2|defdown1|defdown2|stakdown1|satkdown2|sdefdown1|sdefdown2|spedown1|spedown2|burn|freeze|confused|paralysis|poisoned|sleep/.test(buff) ) affectedTurns--
-        if (team[exploreActiveMember].item == item.clearAmulet.id && /atkdown1|atkdown2|defdown1|defdown2|stakdown1|satkdown2|sdefdown1|sdefdown2|spedown1|spedown2|burn|freeze|confused|paralysis|poisoned|sleep/.test(buff) ) affectedTurns-= Math.max( Math.floor(item.clearAmulet.power()) ,0)
+        if (team[exploreActiveMember].item == item.mentalHerb.id && /atkdown1|atkdown2|defdown1|defdown2|satkdown1|satkdown2|sdefdown1|sdefdown2|spedown1|spedown2|burn|freeze|confused|paralysis|poisoned|sleep/.test(buff) ) affectedTurns--
+        if (team[exploreActiveMember].item == item.clearAmulet.id && /atkdown1|atkdown2|defdown1|defdown2|satkdown1|satkdown2|sdefdown1|sdefdown2|spedown1|spedown2|burn|freeze|confused|paralysis|poisoned|sleep/.test(buff) ) affectedTurns-= Math.max( Math.floor(item.clearAmulet.power()) ,0)
 
         //if (pkmn[team[exploreActiveMember].pkmn.id].ability == ability.hydratation.id && saved.weather == "rainy" && saved.weatherTimer>0 && /burn|freeze|confused|paralysis|poisoned|sleep|defdown1|defdown2|atkdown1|atkdown2|sdefdown1|sdefdown2|satkdown1|satkdown2|spedown1|spedown2/.test(buff)) {return}
         if (testAbility(`active`, ability.hydratation.id ) && saved.weather == "rainy" && saved.weatherTimer>0 && /burn|freeze|confused|paralysis|poisoned|sleep/.test(buff)) {return}
@@ -7439,7 +7441,7 @@ function moveBuff(target,buff,mod,turnOverride){
         if (testAbility(`active`, ability.fieryPelt.id ) && saved.weather == "sunny" && saved.weatherTimer>0 && /burn|freeze|confused|paralysis|poisoned|sleep|defdown1|defdown2|atkdown1|atkdown2|sdefdown1|sdefdown2|satkdown1|satkdown2|spedown1|spedown2/.test(buff)) {return}
         if (testAbility(`active`, ability.pixiePelt.id ) && saved.weather == "mistyTerrain" && saved.weatherTimer>0 && /burn|freeze|confused|paralysis|poisoned|sleep|defdown1|defdown2|atkdown1|atkdown2|sdefdown1|sdefdown2|satkdown1|satkdown2|spedown1|spedown2/.test(buff)) {return}
         if (testAbility(`active`, ability.icyPelt.id ) && saved.weather == "hail" && saved.weatherTimer>0 && /burn|freeze|confused|paralysis|poisoned|sleep|defdown1|defdown2|atkdown1|atkdown2|sdefdown1|sdefdown2|satkdown1|satkdown2|spedown1|spedown2/.test(buff)) {return}
-        if (testAbility(`active`, ability.blackPelt.id ) && saved.weather == "fog" && saved.weatherTimer>0 && /burn|freeze|confused|paralysis|poisoned|sleep|defdown1|defdown2|atkdown1|atkdown2|sdefdown1|sdefdown2|satkdown1|satkdown2|spedown1|spedown2/.test(buff)) {return}
+        if (testAbility(`active`, ability.blackPelt.id ) && saved.weather == "foggy" && saved.weatherTimer>0 && /burn|freeze|confused|paralysis|poisoned|sleep|defdown1|defdown2|atkdown1|atkdown2|sdefdown1|sdefdown2|satkdown1|satkdown2|spedown1|spedown2/.test(buff)) {return}
         if (testAbility(`active`, ability.spikyPelt.id ) && saved.weather == "electricTerrain" && saved.weatherTimer>0 && /burn|freeze|confused|paralysis|poisoned|sleep|defdown1|defdown2|atkdown1|atkdown2|sdefdown1|sdefdown2|satkdown1|satkdown2|spedown1|spedown2/.test(buff)) {return}
 
         if (saved.weatherTimer>0 && saved.weather=="safeguard" && saved.weatherTimer>0 && /burn|freeze|confused|paralysis|poisoned|sleep|defdown1|defdown2|atkdown1|atkdown2|sdefdown1|sdefdown2|satkdown1|satkdown2|spedown1|spedown2/.test(buff)) {return}
