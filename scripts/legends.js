@@ -24,7 +24,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -52,7 +52,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -80,7 +80,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -108,7 +108,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -138,7 +138,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -165,7 +165,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -192,7 +192,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -219,7 +219,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -246,7 +246,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -275,7 +275,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -302,7 +302,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -329,7 +329,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -356,7 +356,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -383,7 +383,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -410,7 +410,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -437,7 +437,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -464,7 +464,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -493,7 +493,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -520,7 +520,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -547,7 +547,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -574,7 +574,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -601,7 +601,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -628,7 +628,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -655,7 +655,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -683,7 +683,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -710,7 +710,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -738,7 +738,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -760,7 +760,7 @@ const LEGENDS_LIST = [
         hpMultiplier: 1.5,
         damageMultiplier: 2.5,
         battleLevel: 200,
-        difficulty: 500,
+        difficulty: 200,
         catchRate: 0.01,
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
@@ -778,7 +778,7 @@ const LEGENDS_LIST = [
         hpMultiplier: 1.5,
         damageMultiplier: 2.5,
         battleLevel: 200,
-        difficulty: 500,
+        difficulty: 200,
         catchRate: 0.01,
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
@@ -796,7 +796,7 @@ const LEGENDS_LIST = [
         hpMultiplier: 1.5,
         damageMultiplier: 2.5,
         battleLevel: 200,
-        difficulty: 500,
+        difficulty: 200,
         catchRate: 0.01,
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
@@ -814,7 +814,7 @@ const LEGENDS_LIST = [
         hpMultiplier: 1.5,
         damageMultiplier: 2.5,
         battleLevel: 200,
-        difficulty: 500,
+        difficulty: 200,
         catchRate: 0.01,
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
@@ -832,7 +832,7 @@ const LEGENDS_LIST = [
         hpMultiplier: 1.5,
         damageMultiplier: 2.5,
         battleLevel: 200,
-        difficulty: 500,
+        difficulty: 200,
         catchRate: 0.01,
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
@@ -850,7 +850,7 @@ const LEGENDS_LIST = [
         hpMultiplier: 1.5,
         damageMultiplier: 2.5,
         battleLevel: 200,
-        difficulty: 500,
+        difficulty: 200,
         catchRate: 0.01,
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
@@ -868,7 +868,7 @@ const LEGENDS_LIST = [
         hpMultiplier: 1.5,
         damageMultiplier: 2.5,
         battleLevel: 200,
-        difficulty: 500,
+        difficulty: 200,
         catchRate: 0.01,
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
@@ -886,7 +886,7 @@ const LEGENDS_LIST = [
         hpMultiplier: 1.5,
         damageMultiplier: 2.5,
         battleLevel: 200,
-        difficulty: 500,
+        difficulty: 200,
         catchRate: 0.01,
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
@@ -910,7 +910,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -937,7 +937,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -964,7 +964,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -990,7 +990,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1018,7 +1018,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1045,7 +1045,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1072,7 +1072,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1099,7 +1099,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1126,7 +1126,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1153,7 +1153,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1180,7 +1180,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1207,7 +1207,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1234,7 +1234,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1262,7 +1262,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1289,7 +1289,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1316,7 +1316,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1343,7 +1343,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1370,7 +1370,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1397,7 +1397,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1424,7 +1424,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1451,7 +1451,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1478,7 +1478,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1505,7 +1505,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1532,7 +1532,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1559,7 +1559,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1587,7 +1587,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1615,7 +1615,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1642,7 +1642,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1669,7 +1669,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1696,7 +1696,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1723,7 +1723,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1750,7 +1750,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1777,7 +1777,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1804,7 +1804,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1831,7 +1831,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1858,7 +1858,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1885,7 +1885,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1912,7 +1912,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1939,7 +1939,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
@@ -1966,7 +1966,7 @@ const LEGENDS_LIST = [
         // Nível com que o lendário aparece na batalha
         battleLevel: 200,
         // Dificuldade da área (usa constantes do areasDictionary)
-        difficulty: 500, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
+        difficulty: 200, // tier4difficulty — será sobrescrito se as constantes estiverem disponíveis
         // Taxa de captura ao vencer (1.0 = 100%)
         catchRate: 0.01,
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
