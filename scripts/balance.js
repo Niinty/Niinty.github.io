@@ -21,12 +21,18 @@ function auraFactor(attackerId, defenderId) {
 function campaignFactor(level) {
     if (level <= 10) return 1;
     if (level < 60) return 1 + 0.35 * (level - 10) / 50;
-    if (level <= 120) return 1.35;
-    return 1.15; // o fim de jogo já era difícil
+    if (level <= 100) return 1.35;
+    return 1; // o fim de jogo já era difícil
 }
 
 // chefes que ficavam impossíveis com o multiplicador cheio
-const AJUSTE_CHEFE = { vsPokemonProfessorOak: 0.65 };
+const AJUSTE_CHEFE = {
+    vsTeamLeaderCyrus: 0.52, vsTeamLeaderGhetsis: 0.5,
+    vsMasterTrainerGeeta: 0.5, vsMasterTrainerAlder: 0.5, vsMasterTrainerWallace: 0.5,
+    vsUltraEntityLusamine: 0.4,
+    vsLegendTrainerLillie: 0.3, vsLegendTrainerDawn: 0.18, vsLegendTrainerSilver: 0.4, vsLegendTrainerBrendan: 0.45,
+    vsLegendTrainerAZ: 0.25, vsLegendTrainerAsh: 0.45, vsLegendTrainerBlue: 0.14, vsPokemonProfessorOak: 0.16,
+};
 
 function enemyDamageFactor(area) {
     if (area === areas.vsPokemonProfessorOak) return 0.88;
