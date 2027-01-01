@@ -31,7 +31,7 @@ const LEGENDS_LIST = [
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
             { itemId: "neverMeltIce", amount: 1, chance: 0.1 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "iceCave",
@@ -59,7 +59,7 @@ const LEGENDS_LIST = [
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
             { itemId: "magnet", amount: 1, chance: 0.1 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "trench",
@@ -87,7 +87,7 @@ const LEGENDS_LIST = [
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
             { itemId: "charcoal", amount: 1, chance: 0.1 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "volcano",
@@ -114,7 +114,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
             { itemId: "mewtwoniteX", amount: 1, chance: 0.001 },
             { itemId: "mewtwoniteY", amount: 1, chance: 0.001 },
         ],
@@ -144,7 +144,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "exploreHead1",
@@ -171,7 +171,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "exploreHead1",
@@ -198,7 +198,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "exploreHead1",
@@ -225,7 +225,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "tower",
@@ -252,7 +252,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "tower",
@@ -281,7 +281,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "mountain",
@@ -308,7 +308,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "iceCave",
@@ -335,7 +335,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "cave",
@@ -362,7 +362,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "empty",
@@ -389,7 +389,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "empty",
@@ -416,7 +416,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "sea",
@@ -443,7 +443,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "volcano",
@@ -470,7 +470,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "trench",
@@ -499,7 +499,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "dimension",
@@ -526,7 +526,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "dimension",
@@ -553,7 +553,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "dimension",
@@ -580,7 +580,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "dimension",
@@ -607,7 +607,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "dimension",
@@ -634,7 +634,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "dimension",
@@ -661,7 +661,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
             { itemId: "heatranite", amount: 1, chance: 0.001 },
         ],
         // Background da área de batalha
@@ -689,7 +689,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "forest",
@@ -716,7 +716,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "night",
@@ -744,7 +744,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "cave",
@@ -764,7 +764,7 @@ const LEGENDS_LIST = [
         catchRate: 0.01,
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         background: "mountain",
         giveLevel: 1,
@@ -782,7 +782,7 @@ const LEGENDS_LIST = [
         catchRate: 0.01,
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         background: "forest",
         giveLevel: 1,
@@ -800,7 +800,7 @@ const LEGENDS_LIST = [
         catchRate: 0.01,
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         background: "sky",
         giveLevel: 1,
@@ -818,7 +818,7 @@ const LEGENDS_LIST = [
         catchRate: 0.01,
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         background: "sky",
         giveLevel: 1,
@@ -836,7 +836,7 @@ const LEGENDS_LIST = [
         catchRate: 0.01,
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         background: "desert",
         giveLevel: 1,
@@ -854,7 +854,7 @@ const LEGENDS_LIST = [
         catchRate: 0.01,
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         background: "cave", // Ou outro cenário imponente que combine com a Dragonspiral Tower / N's Castle
         giveLevel: 1,
@@ -872,7 +872,7 @@ const LEGENDS_LIST = [
         catchRate: 0.01,
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         background: "cave", 
         giveLevel: 1,
@@ -890,7 +890,7 @@ const LEGENDS_LIST = [
         catchRate: 0.01,
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         background: "cave", // Referência à Giant Chasm
         giveLevel: 1,
@@ -916,7 +916,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "forest",
@@ -943,7 +943,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "night",
@@ -970,7 +970,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "space",
@@ -996,7 +996,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "forest",
@@ -1024,7 +1024,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "night",
@@ -1051,7 +1051,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "night",
@@ -1078,7 +1078,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "forest",
@@ -1105,7 +1105,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "night",
@@ -1132,7 +1132,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "space",
@@ -1159,7 +1159,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "exploreHead1",
@@ -1186,7 +1186,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "exploreHead1",
@@ -1213,7 +1213,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "exploreHead1",
@@ -1240,7 +1240,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "exploreHead1",
@@ -1268,7 +1268,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "forest",
@@ -1295,7 +1295,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "dimension",
@@ -1322,7 +1322,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "dimension",
@@ -1349,7 +1349,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "dimension",
@@ -1376,7 +1376,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "dimension",
@@ -1403,7 +1403,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "dimension",
@@ -1430,7 +1430,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "dimension",
@@ -1457,7 +1457,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "dimension",
@@ -1484,7 +1484,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "snow",
@@ -1511,7 +1511,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "night",
@@ -1538,7 +1538,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "gym",
@@ -1565,7 +1565,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "gym",
@@ -1593,7 +1593,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "forest",
@@ -1621,7 +1621,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "forest",
@@ -1648,7 +1648,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "forest",
@@ -1675,7 +1675,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "forest",
@@ -1702,7 +1702,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "snow",
@@ -1729,7 +1729,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "mountain",
@@ -1756,7 +1756,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "volcano",
@@ -1783,7 +1783,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "forest",
@@ -1810,7 +1810,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "sea",
@@ -1837,7 +1837,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "volcano",
@@ -1864,7 +1864,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "exploreHead2",
@@ -1891,7 +1891,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "night",
@@ -1918,7 +1918,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "night",
@@ -1945,7 +1945,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "dimension1",
@@ -1972,7 +1972,7 @@ const LEGENDS_LIST = [
         // Drops ao vencer: [{ itemId, amount, chance }] (chance 1.0 = sempre)
         drops: [
             { itemId: "goldenBottleCap", amount: 1, chance: 0.75 },
-            { itemId: "blackApricorn", amount: 1, chance: 0.05 },
+            { itemId: "blackApricorn", amount: 1, chance: 0.10 },
         ],
         // Background da área de batalha
         background: "dimension",
@@ -2093,13 +2093,16 @@ function _onLegendDefeated(legendId) {
     var saveData = saved[LEGENDS_SAVE_KEY][legendId];
     saveData.defeatCount = (saveData.defeatCount || 0) + 1;
 
-    // Captura o Pokémon se taxa de captura for atingida
+    // Captura o Pokémon se taxa de captura for atingida; cada derrota sem captura aumenta a chance
     // O leaveCombat detecta newPokemon=true e decide o que exibir (New!/IVs Up!/etc)
-    if (Math.random() < legend.catchRate) {
+    if (Math.random() < _legendCatchChance(legend)) {
+        saveData.misses = -1;
         if (pkmn[legendId]) {
             pkmn[legendId].newPokemon = true;
         }
     }
+
+    saveData.misses = (saveData.misses || 0) + 1;
 
     // Drops de itens
     legend.drops.forEach(function(drop) {
@@ -2288,11 +2291,17 @@ function _buildLegendCard(legend) {
     '</div>';
 }
 
+// 1% na primeira vitória, +1% a cada vitória sem captura (garantida na 100ª)
+function _legendCatchChance(legend) {
+    var data = saved[LEGENDS_SAVE_KEY] && saved[LEGENDS_SAVE_KEY][legend.id];
+    return Math.min(1, legend.catchRate + 0.01 * ((data && data.misses) || 0));
+}
+
 function _buildDropsPreview(legend) {
     var parts = legend.drops.map(function(drop) {
         return '<span><img src="img/items/' + drop.itemId + '.png">' + (drop.chance < 1 ? +(drop.chance * 100).toFixed(drop.chance < 0.01 ? 2 : 0) + '%' : '×' + drop.amount) + '</span>';
     });
-    parts.push('<span>Catch ' + Math.round(legend.catchRate * 100) + '%</span>');
+    parts.push('<span>Captura ' + Math.round(_legendCatchChance(legend) * 100) + '%</span>');
     return parts.join('');
 }
 

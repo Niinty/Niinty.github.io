@@ -690,8 +690,7 @@ function dropItem(){
     if (areas[saved.currentArea].drops?.rare && rng(rareDropChance)) drop = arrayPick(areas[saved.currentArea].drops?.rare).id
 
     // A SUA NOVA CATEGORIA AQUI!
-    // rng(0.01) significa 1% de chance de dropar. Você pode mudar para 0.005 (0.5%) etc.
-    if (areas[saved.currentArea].drops?.epic && rng(0.00005)) drop = arrayPick(areas[saved.currentArea].drops?.epic).id
+    if (areas[saved.currentArea].drops?.epic && rng(0.002)) drop = arrayPick(areas[saved.currentArea].drops?.epic).id
 
     if (drop == undefined) return
     if (drop == "nothing") return
@@ -1495,7 +1494,7 @@ for (let i = activeBars; i < hpBars.length; i++) {
 
     // Loot ao derrotar inimigo: itens do mapa (regras antigas) + pokebolas míticas (exceto Treino)
     if (saved.currentArea && areas[saved.currentArea]) {
-        if (rng(0.20) && !areas[saved.currentArea]?.trainer && saved.currentArea != areas.frontierSpiralingTower.id && saved.currentArea != areas.training.id) {
+        if (rng(0.30) && !areas[saved.currentArea]?.trainer && saved.currentArea != areas.frontierSpiralingTower.id && saved.currentArea != areas.training.id) {
             dropItem()
         }
         if (tryDropMythicBall()) updateItemsGot()
