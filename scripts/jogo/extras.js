@@ -241,8 +241,8 @@ function wonderTrade() {
 
     document.getElementById("tooltipBottom").innerHTML = `
         <div class="trade-buttons">
-            <div onclick="performTrade('${playerOffer}', '${systemOffer}', ${chosenShiny})" class="custom-challenge-button" style="background:#60BE58">Aceitar</div>
-            <div onclick="fecharEGuardar()" class="custom-challenge-button" style="background:#D3425F">Recusar</div>
+            <div onclick="performTrade('${playerOffer}', '${systemOffer}', ${chosenShiny})" class="custom-challenge-button" style="background:#60BE58">Accept</div>
+            <div onclick="fecharEGuardar()" class="custom-challenge-button" style="background:#D3425F">Decline</div>
         </div>
     `;
 
@@ -501,14 +501,14 @@ function updateDailyCatchMenu(){
         document.getElementById(`daily-catch-pkmn-rank`).textContent = ``
     }
 
-    //const defaultMessage = available ? `Escolha uma Poké Bola. ${triesLeft} tentativa${triesLeft == 1 ? `` : `s`} restante${triesLeft == 1 ? `` : `s`}.` : `Daily Catch cooldown: ${getDailyCatchRemainingText()}`
+    //const defaultMessage = available ? `Escolha uma Poké Bola. ${triesLeft} ${triesLeft == 1 ? `try` : `tries`} left.` : `Daily Catch cooldown: ${getDailyCatchRemainingText()}`
     
     // DEPOIS:
     const alreadyCaught = dailyCatchPokemon && pkmn[dailyCatchPokemon]?.caught > 0
     const defaultMessage = available
         ? alreadyCaught
-            ? `You already have ${format(dailyCatchPokemon)}! Using Poké Balls will improve one of its IVs. ${triesLeft} tentativa${triesLeft == 1 ? `` : `s`} restante${triesLeft == 1 ? `` : `s`}.`
-            : `Choose a Poké Ball. ${triesLeft} tentativa${triesLeft == 1 ? `` : `s`} restante${triesLeft == 1 ? `` : `s`}.`
+            ? `You already have ${format(dailyCatchPokemon)}! Using Poké Balls will improve one of its IVs. ${triesLeft} ${triesLeft == 1 ? `try` : `tries`} left.`
+            : `Choose a Poké Ball. ${triesLeft} ${triesLeft == 1 ? `try` : `tries`} left.`
         : `Daily Catch cooldown: ${getDailyCatchRemainingText()}`
     
     
@@ -545,7 +545,7 @@ function attemptDailyCatch(ballId){
     dailyCatchAttempts = saved.dailyCatchAttempts ?? 0
 
     if (dailyCatchAttempts >= DAILY_CATCH_MAX_ATTEMPTS){
-        document.getElementById(`daily-catch-message`).textContent = `Sem tentativas restantes. Aguarde ${getDailyCatchRemainingText()}`
+        document.getElementById(`daily-catch-message`).textContent = `No tries left. Wait ${getDailyCatchRemainingText()}`
         return
     }
     const ballItem = item[ballId]
@@ -598,7 +598,7 @@ function attemptDailyCatch(ballId){
         saved.dailyCatchAttempts = 0
         dailyCatchStatusMessage = `Not this time! You used every attempt. Come back in ${getDailyCatchRemainingText()}.`
     } else {
-        dailyCatchStatusMessage = `Not this time! ${DAILY_CATCH_MAX_ATTEMPTS - dailyCatchAttempts} tentativa${dailyCatchAttempts == 1 ? `` : `s`} restante${dailyCatchAttempts == 1 ? `` : `s`}.`
+        dailyCatchStatusMessage = `Not this time! Tries left: ${DAILY_CATCH_MAX_ATTEMPTS - dailyCatchAttempts}.`
     }
     updateItemBag()
     updateDailyCatchMenu()

@@ -90,7 +90,7 @@ function listaDeMarcos() {
         const fim = r + 1 < REGIOES_DEX.length ? ids.indexOf(REGIOES_DEX[r + 1][1]) : ids.length
         const daRegiao = obtidos(ids.slice(inicio, fim))
         for (const [n, premio] of [[30, { goldenBottleCap: 5 }], [80, { blackApricorn: 3, goldenBottleCap: 10 }]]) {
-            marcos.push({ id: `${nome}${n}`, texto: `${nome}: obtenha ${n} Pokémon`, feito: daRegiao, meta: n, premio })
+            marcos.push({ id: `${nome}${n}`, texto: `${nome}: catch ${n} Pokémon`, feito: daRegiao, meta: n, premio })
         }
     })
     return marcos
@@ -154,5 +154,5 @@ function mostrarCacada() {
     const vale = area && !area.trainer && saved.currentArea !== areas.training.id && saved.currentArea !== areas.frontierSpiralingTower.id
     el.style.display = vale ? "block" : "none"
     const m = multiplicadorCacada()
-    if (vale) el.textContent = `✦ Corrente ${saved.cacada?.area === saved.currentArea ? saved.cacada.n : 0}${m > 1 ? ` · ${m} sorteios` : ""}`
+    if (vale) el.textContent = `✦ Chain ${saved.cacada?.area === saved.currentArea ? saved.cacada.n : 0}${m > 1 ? ` · ${m} rolls` : ""}`
 }

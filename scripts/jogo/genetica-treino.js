@@ -231,10 +231,10 @@ if (mod==="end"){
     const sampleAbility = pkmn[saved.geneticSample].ability
     pkmn[saved.geneticHost].ability = sampleAbility
     pkmn[saved.geneticSample].ability = hostAbility
-    summaryTags += `<div style="filter:hue-rotate(-50deg)">★ Habilidades trocadas!</div>`
+    summaryTags += `<div style="filter:hue-rotate(-50deg)">★ Abilities swapped!</div>`
     } else {
     const newAbility = learnPkmnAbility(saved.geneticHost,10) //boosted chance
-    if (itemUsed=="everstone") {pkmn[saved.geneticHost].ability = newAbility; summaryTags += `<div style="filter:hue-rotate(-50deg)">★ Nova habilidade: ${format(newAbility)}!</div>`}
+    if (itemUsed=="everstone") {pkmn[saved.geneticHost].ability = newAbility; summaryTags += `<div style="filter:hue-rotate(-50deg)">★ New ability: ${format(newAbility)}!</div>`}
     }
 
     pkmn[saved.geneticHost].movepool = []

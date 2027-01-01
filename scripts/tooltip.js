@@ -81,8 +81,8 @@ function tooltipData(category, ttdata){
         let tag = "";
 
         if (listName === "uncommon") { tag = `<span>Uncommon</span>`; }
-        if (listName === "rare") { tag = `<span>Raro!</span>`; }
-        if (listName === "epic") { tag = `<span>Épico!</span>`; }
+        if (listName === "rare") { tag = `<span>Rare!</span>`; }
+        if (listName === "epic") { tag = `<span>Epic!</span>`; }
 
         if (pkmn[item.id].shiny && areas[ttdata].uncatchable!=true && areas[ttdata].type != "dungeon") tag += `<div class="wild-shiny-tag">✦</div>`
 
@@ -109,9 +109,9 @@ function tooltipData(category, ttdata){
         document.getElementById("tooltipMid").style.display = "inline";
         div.dataset.item = item.id
         let tag = "";
-        if (listName === "rare") { tag = `<span>Raro!</span>`; }
+        if (listName === "rare") { tag = `<span>Rare!</span>`; }
         if (listName === "uncommon") { tag = `<span>Uncommon</span>`; }
-        if (listName === "epic") { tag = `<span>Épico!</span>`; }
+        if (listName === "epic") { tag = `<span>Epic!</span>`; }
         div.className = "area-preview";
         if (item.type!=="tm") div.innerHTML = `<img style="scale:2" src="img/items/${item.id}.png">` + tag;
         if (item.type=="tm") div.innerHTML = `<img style="scale:2" src="img/items/tm${format(move[item.move].type)}.png">` + tag;
@@ -1115,7 +1115,7 @@ frontierArray.sort((a, b) => a.data.tier - b.data.tier);
 
 
         let natureText = ""
-        if (pkmn[ttdata].nature) natureText =`<span class="nature-text">Natureza <b>${format(pkmn[ttdata].nature)}</b><br>${natureSummary(pkmn[ttdata].nature).replace(" ▼", "<br>▼")}</span>`
+        if (pkmn[ttdata].nature) natureText =`<span class="nature-text">Nature <b>${format(pkmn[ttdata].nature)}</b><br>${natureSummary(pkmn[ttdata].nature).replace(" ▼", "<br>▼")}</span>`
 
 
         let hpStars = natureStars(pkmn[ttdata], "hp")
@@ -1446,7 +1446,7 @@ const sortedMovepool = movepool
 
         document.getElementById("tooltipTop").style.display = "none"
         document.getElementById("tooltipBottom").style.display = "none"
-        document.getElementById("tooltipTitle").innerHTML = `Moveset restrito`
+        document.getElementById("tooltipTitle").innerHTML = `Restricted moveset`
         document.getElementById("tooltipMid").innerHTML = `Restricted movesets can't be changed during battle`
         openTooltip()
         return

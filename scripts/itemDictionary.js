@@ -150,25 +150,25 @@ item.mentalHerb = {
 
 item.flameOrb = {
     type: "held",
-    info: function() {return `If equipped: Boosts the user's damage by x${this.power().toFixed(2)}, mas causa ${tagBurn}`},
+    info: function() {return `If equipped: Boosts the user's damage by x${this.power().toFixed(2)}, but causes ${tagBurn}`},
     power : function() { return 1+(0.15*returnItemLevel(this.id))}
 }
 
 item.toxicOrb = {
     type: "held",
-    info: function() {return `If equipped: Boosts the user's damage by x${this.power().toFixed(2)}, mas causa ${tagPoisoned}`},
+    info: function() {return `If equipped: Boosts the user's damage by x${this.power().toFixed(2)}, but causes ${tagPoisoned}`},
     power : function() { return 1+(0.15*returnItemLevel(this.id))}
 }
 
 item.choiceBand = {
     type: "held",
-    info: function() {return `If equipped: Boosts the user's Attack by x${this.power().toFixed(2)}, mas impede a troca`},
+    info: function() {return `If equipped: Boosts the user's Attack by x${this.power().toFixed(2)}, but prevents switching`},
     power : function() { return 1+(0.15*returnItemLevel(this.id))}
 }
 
 item.choiceSpecs = {
     type: "held",
-    info: function() {return `If equipped: Boosts the user's Sp. Atk by x${this.power().toFixed(2)}, mas impede a troca`},
+    info: function() {return `If equipped: Boosts the user's Sp. Atk by x${this.power().toFixed(2)}, but prevents switching`},
     power : function() { return 1+(0.15*returnItemLevel(this.id))}
 }
 
@@ -207,7 +207,7 @@ item.assaultVest = {
 
 item.clearAmulet = {
     type: "held",
-    info: function() {return `If equipped: Shortens debuffs received by ${Math.floor(this.power())} turnos`},
+    info: function() {return `If equipped: Shortens debuffs received by ${Math.floor(this.power())} turns`},
     power : function() { return 0.5+(0.5*returnItemLevel(this.id))}
 }
 
@@ -581,55 +581,55 @@ item.roseliBerry = {
 
 item.terrainExtender = {
     type: "held",
-    info: function() {return `If equipped: Extends the duration of ${tagTrickRoom}, ${tagWeirdRoom}, ${tagCrossRoom}, ${tagLightScreen} e ${tagSafeguard} by ${this.power()} turnos`},
+    info: function() {return `If equipped: Extends the duration of ${tagTrickRoom}, ${tagWeirdRoom}, ${tagCrossRoom}, ${tagLightScreen} and ${tagSafeguard} by ${this.power()} turns`},
     power : function() { return 5+(2*returnItemLevel(this.id))}
 }
 
 item.dampRock = {
     type: "held",
-    info: function() {return `If equipped: Extends the weather duration of ${tagRainy} by ${this.power()} turnos`},
+    info: function() {return `If equipped: Extends the weather duration of ${tagRainy} by ${this.power()} turns`},
     power : function() { return 5+(2*returnItemLevel(this.id))}
 }
 
 item.heatRock = {
     type: "held",
-    info: function() {return `If equipped: Extends the weather duration of ${tagSunny} by ${this.power()} turnos`},
+    info: function() {return `If equipped: Extends the weather duration of ${tagSunny} by ${this.power()} turns`},
     power : function() { return 5+(2*returnItemLevel(this.id))}
 }
 
 item.icyRock = {
     type: "held",
-    info: function() {return `If equipped: Extends the weather duration of ${tagHail} by ${this.power()} turnos`},
+    info: function() {return `If equipped: Extends the weather duration of ${tagHail} by ${this.power()} turns`},
     power : function() { return 5+(2*returnItemLevel(this.id))}
 }
 
 item.smoothRock = {
     type: "held",
-    info: function() {return `If equipped: Extends the weather duration of ${tagSandstorm} by ${this.power()} turnos`},
+    info: function() {return `If equipped: Extends the weather duration of ${tagSandstorm} by ${this.power()} turns`},
     power : function() { return 5+(2*returnItemLevel(this.id))}
 }
 
 item.electricSeed = {
     type: "held",
-    info: function() {return `If equipped: Extends the duration of ${tagElectricTerrain} by ${this.power()} turnos`},
+    info: function() {return `If equipped: Extends the duration of ${tagElectricTerrain} by ${this.power()} turns`},
     power : function() { return 5+(2*returnItemLevel(this.id))}
 }
 
 item.grassySeed = {
     type: "held",
-    info: function() {return `If equipped: Extends the duration of ${tagGrassyTerrain} by ${this.power()} turnos`},
+    info: function() {return `If equipped: Extends the duration of ${tagGrassyTerrain} by ${this.power()} turns`},
     power : function() { return 5+(2*returnItemLevel(this.id))}
 }
 
 item.mistySeed = {
     type: "held",
-    info: function() {return `If equipped: Extends the duration of ${tagMistyTerrain} by ${this.power()} turnos`},
+    info: function() {return `If equipped: Extends the duration of ${tagMistyTerrain} by ${this.power()} turns`},
     power : function() { return 5+(2*returnItemLevel(this.id))}
 }
 
 item.foggySeed = {
     type: "held",
-    info: function() {return `If equipped: Extends the weather duration of ${tagFoggy} by ${this.power()} turnos`},
+    info: function() {return `If equipped: Extends the weather duration of ${tagFoggy} by ${this.power()} turns`},
     power : function() { return 5+(2*returnItemLevel(this.id))}
 }
 
@@ -737,7 +737,7 @@ item.fashionCase = {
         document.getElementById("tooltipTop").innerHTML = `<img src="img/decor/icon/${pickedDecor}.png" style="scale:2">`
         document.getElementById("tooltipMid").innerHTML = `
         <div class="genetics-overview-tags" >
-        <div style="filter:hue-rotate(100deg)" >${format(pickedDecor)} Decor obtido!</div>
+        <div style="filter:hue-rotate(100deg)" >${format(pickedDecor)} Decor obtained!</div>
         </div>
         `
 
@@ -772,7 +772,7 @@ item.autoRefightTicket = {
 item.gymBadgeBrock = {
     type: "key",
     itemIcon: "gymBadgeBrock",
-    rename: "Rocha",
+    rename: "Boulder",
     subtitle: "(Gym)",
     info: function() {
         return `Get it by defeating Brock (rematch). Trade at the Poke-Mart for 1 Auto-Refight Ticket. (Owned: ${this.got})`
@@ -781,7 +781,7 @@ item.gymBadgeBrock = {
 item.gymBadgeMisty = {
     type: "key",
     itemIcon: "gymBadgeMisty",
-    rename: "Cascata",
+    rename: "Cascade",
     subtitle: "(Gym)",
     info: function() {
         return `Chance drop from Misty (rematch). Trade at the Poke-Mart for 1 Auto-Refight Ticket. (Owned: ${this.got})`
@@ -790,7 +790,7 @@ item.gymBadgeMisty = {
 item.gymBadgeLtsurge = {
     type: "key",
     itemIcon: "gymBadgeLtsurge",
-    rename: "Trovao",
+    rename: "Thunder",
     subtitle: "(Gym)",
     info: function() {
         return `Chance drop from Lt. Surge (rematch). Trade at the Poke-Mart for 1 Auto-Refight Ticket. (Owned: ${this.got})`
@@ -799,7 +799,7 @@ item.gymBadgeLtsurge = {
 item.gymBadgeErika = {
     type: "key",
     itemIcon: "gymBadgeErika",
-    rename: "Arco-Iris",
+    rename: "Rainbow",
     subtitle: "(Gym)",
     info: function() {
         return `Chance drop from Erika (rematch). Trade at the Poke-Mart for 1 Auto-Refight Ticket. (Owned: ${this.got})`
@@ -808,7 +808,7 @@ item.gymBadgeErika = {
 item.gymBadgeKoga = {
     type: "key",
     itemIcon: "gymBadgeKoga",
-    rename: "Alma",
+    rename: "Soul",
     subtitle: "(Gym)",
     info: function() {
         return `Chance drop from Koga (rematch). Trade at the Poke-Mart for 1 Auto-Refight Ticket. (Owned: ${this.got})`
@@ -817,7 +817,7 @@ item.gymBadgeKoga = {
 item.gymBadgeSabrina = {
     type: "key",
     itemIcon: "gymBadgeSabrina",
-    rename: "Pantano",
+    rename: "Marsh",
     subtitle: "(Gym)",
     info: function() {
         return `Chance drop from Sabrina (rematch). Trade at the Poke-Mart for 1 Auto-Refight Ticket. (Owned: ${this.got})`
@@ -826,7 +826,7 @@ item.gymBadgeSabrina = {
 item.gymBadgeBlaine = {
     type: "key",
     itemIcon: "gymBadgeBlaine",
-    rename: "Vulcao",
+    rename: "Volcano",
     subtitle: "(Gym)",
     info: function() {
         return `Chance drop from Blaine (rematch). Trade at the Poke-Mart for 1 Auto-Refight Ticket. (Owned: ${this.got})`
@@ -835,7 +835,7 @@ item.gymBadgeBlaine = {
 item.gymBadgeGiovanni = {
     type: "key",
     itemIcon: "gymBadgeGiovanni",
-    rename: "Terra",
+    rename: "Earth",
     subtitle: "(Gym)",
     info: function() {
         return `Chance drop from Giovanni (rematch). Trade at the Poke-Mart for 1 Auto-Refight Ticket. (Owned: ${this.got})`
@@ -879,7 +879,7 @@ item.whiteApricorn = {
 
 item.blackApricorn = {
     type: "key",
-    info: function() {return `Obtida durante suas aventuras e batalhas!`},
+    info: function() {return `Earned through your adventures and battles!`},
 }
 
 
@@ -2300,7 +2300,7 @@ for (const i in item){
         item[i].move = i.slice(0, -2); 
         item[i].type = "tm";
         
-        item[i].info = function () { return `Uso: Ensina o golpe <span data-move="${move[item[i].move].id}" ><span  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor(move[item[i].move].type)}">${format(move[item[i].move].id)}</span></span> for Pokémon ${joinWithOr(move[item[i].move].moveset)}`}        
+        item[i].info = function () { return `Use: Teaches the move <span data-move="${move[item[i].move].id}" ><span  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor(move[item[i].move].type)}">${format(move[item[i].move].id)}</span></span> for Pokémon ${joinWithOr(move[item[i].move].moveset)}`}        
     }
 
     if (i.endsWith("Memory")) {
@@ -2313,8 +2313,8 @@ for (const i in item){
         if (item[i].typings && item[i].typings[0]!="normal") item[i].image = item[i].typings[0]
         else if (item[i].typings== undefined && ability[item[i].ability].type[0]!="all" && ability[item[i].ability].type[0]!="normal") item[i].image = ability[item[i].ability].type[0]
 
-        if (item[i].typings!=undefined) item[i].info = function () { return `Uso: Ensina a habilidade <span data-ability="${ability[item[i].ability].id}" ><span  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor(item[i].image)}">${format(ability[item[i].ability].id)}</span></span> for Pokémon ${joinWithOr(item[i].typings)}`}        
-        else item[i].info = function () { return `Uso: Ensina a habilidade <span data-ability="${ability[item[i].ability].id}" ><span  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor(item[i].image)}">${format(ability[item[i].ability].id)}</span></span> for Pokémon ${joinWithOr(ability[item[i].ability].type)}`}        
+        if (item[i].typings!=undefined) item[i].info = function () { return `Use: Teaches the ability <span data-ability="${ability[item[i].ability].id}" ><span  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor(item[i].image)}">${format(ability[item[i].ability].id)}</span></span> for Pokémon ${joinWithOr(item[i].typings)}`}        
+        else item[i].info = function () { return `Use: Teaches the ability <span data-ability="${ability[item[i].ability].id}" ><span  style="color:white;cursor:help;padding: 0.1rem 0.7rem; border-radius: 0.2rem; font-size:1.1rem; width: auto; background: ${returnTypeColor(item[i].image)}">${format(ability[item[i].ability].id)}</span></span> for Pokémon ${joinWithOr(ability[item[i].ability].type)}`}        
     }
 
     if (item[i].type == "decor") {
@@ -2325,7 +2325,7 @@ for (const i in item){
 }
 
 function joinWithOr(list) {
-    if (list.includes("all")) return "todos";
+    if (list.includes("all")) return "all";
 
     const formatted = list.map(x => format(x));
     const len = formatted.length;
@@ -2338,7 +2338,7 @@ function joinWithOr(list) {
 }
 
 function joinWithAnd(list) {
-    if (list.includes("all")) return "todos";
+    if (list.includes("all")) return "all";
 
     const formatted = list.map(x => format(x));
     const len = formatted.length;

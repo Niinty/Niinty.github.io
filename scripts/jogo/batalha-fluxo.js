@@ -1705,7 +1705,7 @@ document.addEventListener("contextmenu", (e) => {
 function returnPkmnTypes(id){
     let html = pkmn[id].type.filter(t => t != undefined).map(t => `<div style="background:${returnTypeColor(t)}">${format(t)}</div>`).join("")
     const aura = AURA[pkmn[id].rarity]
-    if (aura) html += `<div class="aura-chip aura-${pkmn[id].rarity}" title="Causa ${Math.round((aura.deals-1)*100)}% more damage and takes ${Math.round((1-aura.takes)*100)}% menos">✦ ${aura.name}</div>`
+    if (aura) html += `<div class="aura-chip aura-${pkmn[id].rarity}" title="Deals ${Math.round((aura.deals-1)*100)}% more damage and takes ${Math.round((1-aura.takes)*100)}% less">✦ ${aura.name}</div>`
     return html
 }
 

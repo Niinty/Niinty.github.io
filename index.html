@@ -204,7 +204,7 @@
 
         <div id="dictionary-filters">
             <div onclick='dictionaryFilter="pokemon"; document.getElementById("dictionary-search").value=""; searchedDictionary = [] ;  updateDictionary() '>Pokemon</div>
-            <div onclick='dictionaryFilter="ability"; document.getElementById("dictionary-search").value=""; searchedDictionary = [] ;  updateDictionary() '>Habilidades</div>
+            <div onclick='dictionaryFilter="ability"; document.getElementById("dictionary-search").value=""; searchedDictionary = [] ;  updateDictionary() '>Abilities</div>
             <div onclick='dictionaryFilter="move"; document.getElementById("dictionary-search").value=""; searchedDictionary = [] ;  updateDictionary() '>Moves</div>
             <div onclick='dictionaryFilter="item"; document.getElementById("dictionary-search").value=""; searchedDictionary = [] ;  updateDictionary() '>Items</div>
         </div>
@@ -313,35 +313,35 @@
             </select>
 
             <select id="pokedex-filter-ability">
-                <option value="all">habilidade</option>
-                <option value=1>comum</option>
-                <option value=2>incomum</option>
-                <option value=3>raro</option>
-                <option value=4>HA bloqueada</option>
+                <option value="all">ability</option>
+                <option value=1>common</option>
+                <option value=2>uncommon</option>
+                <option value=3>rare</option>
+                <option value=4>HA locked</option>
             </select>
 
             <select id="pokedex-filter-shiny">
                 <option value="all">shiny</option>
                 <option value=true>is shiny</option>
                 <option value=false>is not shiny</option>
-                <option value="sign">tem star sign</option>
-                <option value="signall">todas star sign</option>
+                <option value="sign">has star sign</option>
+                <option value="signall">all star signs</option>
             </select>
 
             <select id="pokedex-filter-signature">
                 <option value="all">signature</option>
-                <option value=false>tem signature</option>
-                <option value="egg">tem egg move</option>
+                <option value=false>has signature</option>
+                <option value="egg">has egg move</option>
             </select>
 
             <select id="pokedex-filter-ribbon">
                 <option value="all">ribbon</option>
-                <option value=true>tem ribbon</option>
+                <option value=true>has ribbon</option>
             </select>
 
             <select id="pokedex-filter-pokerus" onchange="updatePokedex()">
                 <option value="all">pokerus</option>
-                <option value="true">tem pokerus</option>
+                <option value="true">has pokerus</option>
             </select>
 
               <select id="pokedex-filter-tag" style="display: none;">
@@ -383,7 +383,7 @@
                 <option value="speIv">spe IV's</option>
             </select>
            
-            <div class="clear-filters" onClick="resetPokedexFilters(); updatePokedex()" style="background: rgb(155, 102, 77); cursor: pointer;">Limpar filtros</div>
+            <div class="clear-filters" onClick="resetPokedexFilters(); updatePokedex()" style="background: rgb(155, 102, 77); cursor: pointer;">Clear filters</div>
             <div class="clear-filters" onClick="tagMenu()" style="background: rgb(77, 117, 155); cursor: pointer;">
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M5.5 7A1.5 1.5 0 0 1 4 5.5A1.5 1.5 0 0 1 5.5 4A1.5 1.5 0 0 1 7 5.5A1.5 1.5 0 0 1 5.5 7m15.91 4.58l-9-9C12.05 2.22 11.55 2 11 2H4c-1.11 0-2 .89-2 2v7c0 .55.22 1.05.59 1.41l8.99 9c.37.36.87.59 1.42.59s1.05-.23 1.41-.59l7-7c.37-.36.59-.86.59-1.41c0-.56-.23-1.06-.59-1.42"/></svg>    
             Tags</div>
@@ -392,7 +392,7 @@
             </div>
 
             <div class="pokedex-search" data-help="searchPokedex">
-            <input style="cursor: help;" id="pokedex-search" type="text" placeholder="Right Click to see keywords">
+            <input style="cursor: help;" id="pokedex-search" type="text" placeholder="Search...">
             <div style="background: rgb(90, 133, 113); color: white; cursor: default;" id="pokedex-total">caught</div>
             </div>
             
@@ -430,13 +430,13 @@
             </select></div>
 
             <div data-help="settingsNewPkmn" style="cursor: help;">Hide already caught Pokémon in summary: <select id="settings-hide-got">
-                <option value="false">desabilitado</option>
-                <option value="true">habilitado</option>
+                <option value="false">disabled</option>
+                <option value="true">enabled</option>
             </select></div>
 
             <div data-help="settingsAlternateWild" style="cursor: help;">Subtract 1 from the current Wild Area rotation: <select id="settings-alternate-rotation">
-                <option value="false">desabilitado</option>
-                <option value="true">habilitado</option>
+                <option value="false">disabled</option>
+                <option value="true">enabled</option>
             </select></div>
 
             <!--<div>Tutorials: <select id="settings-tutorial">
@@ -568,28 +568,28 @@ Game Guide
 
         <div class="training-module">
             <span>IV Training</span>
-            <strong>Dificuldade: ★</strong>
+            <strong>Difficulty: ★</strong>
         </div>
 
         <div class="training-module">
             <span>EXP Training</span>
-            <strong>Dificuldade: ★★★</strong>
+            <strong>Difficulty: ★★★</strong>
         </div>
 
 
         <div class="training-module">
             <span>Signature Move Training</span>
-            <strong>Dificuldade: ★★★★</strong>
+            <strong>Difficulty: ★★★★</strong>
         </div>
 
         <div class="training-module">
             <span>Ability Training</span>
-            <strong>Dificuldade: ★★</strong>
+            <strong>Difficulty: ★★</strong>
         </div>
 
         <div class="training-module">
             <span>Hidden Ability Training</span>
-            <strong>Dificuldade: ★★★★</strong>
+            <strong>Difficulty: ★★★★</strong>
         </div>
 
     </div>

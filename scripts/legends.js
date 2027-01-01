@@ -2250,7 +2250,7 @@ function _buildRegionTickets() {
             '<span class="hitbox"></span>' +
             '<div class="explore-ticket-left">' +
                 '<span class="legends-name">' + region.name + '</span>' +
-                '<strong>' + (soon ? 'Coming soon' : list.length + ' Legends' + (active ? ' · ' + active + (active > 1 ? ' liberados' : ' liberado') : '')) + '</strong>' +
+                '<strong>' + (soon ? 'Coming soon' : list.length + ' Legends' + (active ? ' · ' + active + (active > 1 ? ' unlocked' : ' unlocked') : '')) + '</strong>' +
             '</div>' +
             '<div class="explore-ticket-right legends-ticket-right">' +
                 (soon ? '' : '<div class="explore-ticket-bg"></div><img class="explore-ticket-sprite sprite-trim" src="' + _legendSprite(list[0].id) + '">') +

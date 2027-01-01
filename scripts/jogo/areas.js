@@ -191,7 +191,7 @@ function setWildAreas() {
 
 
     let seasonFim = saved.temporalSeason?.end || season[i].end
-    let seasonTimer = `Until ${String(seasonFim.day).padStart(2,"0")}/${String(seasonFim.month).padStart(2,"0")}`
+    let seasonTimer = `Until ${new Date(2000, seasonFim.month - 1, seasonFim.day).toLocaleDateString("en-US", { month: "short", day: "numeric" })}`
 
 
     div.innerHTML = `

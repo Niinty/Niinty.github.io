@@ -91,7 +91,7 @@ function conferirAusencia() {
     const partes = []
     const dif = k => depois[k] - _fora.antes[k]
     if (dif("derrotas") > 0) partes.push(`${dif("derrotas")} Pokémon defeated`)
-    if (dif("itens") > 0) partes.push(`+${dif("itens")} itens`)
+    if (dif("itens") > 0) partes.push(`+${dif("itens")} items`)
     if (dif("capturas") > 0) partes.push(`+${dif("capturas")} Pokémon`)
     const min = Math.round(_fora.segundos / 60)
     const tempo = min >= 60 ? `${Math.floor(min / 60)}h ${min % 60}min` : `${min} min`

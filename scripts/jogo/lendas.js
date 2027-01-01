@@ -123,8 +123,8 @@ function cartaoAparicao() {
     const usada = saved.aparicao.usada
     return `<div class="aparicao">
         <img class="sprite-trim${pkmn[legend.id].caught > 0 ? "" : " legends-silhouette"}" src="img/pkmn/sprite/${legend.id}.png" alt="">
-        <div><strong>Um rastro apareceu: ${format(legend.id)}</strong><p>${LENDAS[legend.id] || ""}</p>
-        <button type="button" data-rastro ${usada ? "disabled" : ""}>${usada ? "Rastro seguido" : "Follow the trail (free until midnight)"}</button></div></div>`
+        <div><strong>A trail appeared: ${format(legend.id)}</strong><p>${LENDAS[legend.id] || ""}</p>
+        <button type="button" data-rastro ${usada ? "disabled" : ""}>${usada ? "Trail followed" : "Follow the trail (free until midnight)"}</button></div></div>`
 }
 
 const _cartaoLendaBase = _buildLegendCard

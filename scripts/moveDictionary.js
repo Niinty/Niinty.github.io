@@ -13,19 +13,19 @@ ability.hydratation = {
     rename: `hydration`,
     type: [`water`,`grass`],
     rarity: 1,
-    info: function() {return `Avoids negative status effects while ${tagRainy} estiver ativo`},
+    info: function() {return `Avoids negative status effects while ${tagRainy} is active`},
 }
 
 ability.sandVeil = {  
     type: [`ground`],
     rarity: 1,
-    info: function() {return `Avoids negative status effects while ${tagSandstorm} estiver ativo`},
+    info: function() {return `Avoids negative status effects while ${tagSandstorm} is active`},
 }
 
 ability.snowCloak = {  
     type: [`ice`],
     rarity: 1,
-    info: function() {return `Avoids negative status effects while ${tagHail} estiver ativo`},
+    info: function() {return `Avoids negative status effects while ${tagHail} is active`},
 }
 
 ability.grabGuard = {
@@ -133,37 +133,37 @@ ability.flyingGuard = {
 ability.insomnia = {
     type: [`all`],
     rarity: 1,
-    info: function() {return `Garante imunidade a ${tagSleep}`},
+    info: function() {return `Grants immunity to ${tagSleep}`},
 }
 
 ability.immunity = {
     type: [`all`],
     rarity: 1,
-    info: function() {return `Garante imunidade a ${tagPoisoned}`},
+    info: function() {return `Grants immunity to ${tagPoisoned}`},
 }
 
 ability.limber = {
     type: [`all`],
     rarity: 1,
-    info: function() {return `Garante imunidade a ${tagParalysis}`},
+    info: function() {return `Grants immunity to ${tagParalysis}`},
 }
 
 ability.ownTempo = {
     type: [`all`],
     rarity: 1,
-    info: function() {return `Garante imunidade a ${tagConfused}`},
+    info: function() {return `Grants immunity to ${tagConfused}`},
 }
 
 ability.magmaArmor = {
     type: [`fire`],
     rarity: 1,
-    info: function() {return `Garante imunidade a ${tagFreeze}`},
+    info: function() {return `Grants immunity to ${tagFreeze}`},
 }
 
 ability.waterVeil = {
     type: [`water`, `ice`],
     rarity: 1,
-    info: function() {return `Garante imunidade a ${tagBurn}`},
+    info: function() {return `Grants immunity to ${tagBurn}`},
 }
 
 ability.marvelScale = {
@@ -305,25 +305,25 @@ ability.synchronize = {
 ability.solarPower = {  
     type: [`fire`,`grass`],
     rarity: 2,
-    info: function() {return `Raises Special Attack by 50% while ${tagSunny} estiver ativo`},
+    info: function() {return `Raises Special Attack by 50% while ${tagSunny} is active`},
 }
 
 ability.iceBody = {  
     type: [`ice`],
     rarity: 2,
-    info: function() {return `Raises Defense by 50% while ${tagHail} estiver ativo`},
+    info: function() {return `Raises Defense by 50% while ${tagHail} is active`},
 }
 
 ability.rainDish = {  
     type: [`water`, `grass`],
     rarity: 2,
-    info: function() {return `Raises Special Attack by 50% while ${tagRainy} estiver ativo`},
+    info: function() {return `Raises Special Attack by 50% while ${tagRainy} is active`},
 }
 
 ability.sandForce = {  
     type: [`ground`],
     rarity: 2,
-    info: function() {return `Raises Attack by 50% while ${tagSandstorm} estiver ativo`},
+    info: function() {return `Raises Attack by 50% while ${tagSandstorm} is active`},
 }
 
 ability.static = {
@@ -505,50 +505,50 @@ ability.chlorophyll  = {
 ability.grassyPelt = {  
     type: [`grass`],
     rarity: 3,
-    info: function() {return `Prevents stat drops and status problems while the terrain is ${tagGrassyTerrain} estiver ativo`},
+    info: function() {return `Prevents stat drops and status problems while the terrain is ${tagGrassyTerrain} is active`},
 }
 
 ability.sandyPelt = {  
     type: [`rock`],
     rarity: 3,
-    info: function() {return `Prevents stat drops and status problems while the weather is ${tagSandstorm} estiver ativo`},
+    info: function() {return `Prevents stat drops and status problems while the weather is ${tagSandstorm} is active`},
 }
 
 ability.icyPelt = {  
     type: [`ice`],
     rarity: 3,
-    info: function() {return `Prevents stat drops and status problems while the weather is ${tagHail} estiver ativo`},
+    info: function() {return `Prevents stat drops and status problems while the weather is ${tagHail} is active`},
 }
 
 ability.moistPelt = {  
     type: [`water`],
     rarity: 3,
-    info: function() {return `Prevents stat drops and status problems while the weather is ${tagRainy} estiver ativo`},
+    info: function() {return `Prevents stat drops and status problems while the weather is ${tagRainy} is active`},
 }
 
 ability.fieryPelt = {  
     type: [`fire`],
     rarity: 3,
-    info: function() {return `Prevents stat drops and status problems while the weather is ${tagSunny} estiver ativo`},
+    info: function() {return `Prevents stat drops and status problems while the weather is ${tagSunny} is active`},
 }
 
 ability.pixiePelt = {  
     rename: `fuzzyPelt`,
     type: [`psychic`],
     rarity: 3,
-    info: function() {return `Prevents stat drops and status problems while the terrain is ${tagMistyTerrain} estiver ativo`},
+    info: function() {return `Prevents stat drops and status problems while the terrain is ${tagMistyTerrain} is active`},
 }
 
 ability.blackPelt = {  
     type: [`ghost`],
     rarity: 3,
-    info: function() {return `Prevents stat drops and status problems while the weather is ${tagFoggy} estiver ativo`},
+    info: function() {return `Prevents stat drops and status problems while the weather is ${tagFoggy} is active`},
 }
 
 ability.spikyPelt = {  
     type: [`electric`],
     rarity: 3,
-    info: function() {return `Prevents stat drops and status problems while the terrain is ${tagElectricTerrain} estiver ativo`},
+    info: function() {return `Prevents stat drops and status problems while the terrain is ${tagElectricTerrain} is active`},
 }
 
 ability.climaTact  = {  
