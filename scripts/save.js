@@ -59,7 +59,7 @@ function saveGame() {
     data[i].movepool = pkmn[i].movepool;
     data[i].level = pkmn[i].level;
     data[i].moves = pkmn[i].moves;
-    data[i].newmoves = pkmn[i].newmoves;
+    data[i].newMoves = pkmn[i].newMoves;
     data[i].ivs = pkmn[i].ivs;
     data[i].exp = pkmn[i].exp;
     data[i].newEvolution = pkmn[i].newEvolution;
@@ -148,7 +148,7 @@ function loadGame() {
       pkmn[i].movepool = data[i].movepool;
       pkmn[i].level = data[i].level;
       pkmn[i].moves = data[i].moves;
-      pkmn[i].newmoves = data[i].newmoves;
+      pkmn[i].newMoves = data[i].newMoves || [];
       pkmn[i].ivs = data[i].ivs;
       pkmn[i].exp = data[i].exp;
       pkmn[i].newEvolution = data[i].newEvolution;

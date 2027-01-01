@@ -7940,7 +7940,7 @@ function assignPokerus(){
     // pick 1 per 100 pokes you have
     const pickCount = Math.max(1, Math.floor(eligiblePokemon.length / 100));
 
-    const selectedPokemon= arrayPick(eligiblePokemon, pickCount)
+    const selectedPokemon = [].concat(arrayPick(eligiblePokemon, pickCount)) // arrayPick devolve um valor solto quando pickCount é 1
 
     if (selectedPokemon.length==0) return
 

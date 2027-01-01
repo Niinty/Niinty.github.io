@@ -1478,6 +1478,14 @@ item.lucarionite = {
     heldBonusPkmn: function() { return pkmn.megaLucario.id },
 }
 
+item.lucarioniteZ = {
+
+    evo: true,
+    info: function() {return `Uso: Evolui um certo Pokémon<br>Se equipado: Aumenta o dano causado por ${format(this.heldBonusPkmn())} em x${this.heldBonusPower().toFixed(2)}`},
+    heldBonusPower: function() { return 1.15+(0.1*returnItemLevel(this.id)) },
+    heldBonusPkmn: function() { return pkmn.megaLucarioZ.id },
+}
+
 item.manectite = {
     
     evo: true,
@@ -1932,7 +1940,6 @@ item.playRoughTm = {}
 
 
 item.tackleTm = {}
-item.quickAttackTm = {}
 item.leerTm = {}
 
 
@@ -1960,7 +1967,6 @@ item.ironDefenseTm = {}
 item.feintAttackTm = {}
 item.chillingWaterTm = {}
 item.silverWindTm = {}
-item.avalancheTm = {}
 item.knockOffTm = {}
 item.ominousWindTm = {}
 item.flameChargeTm = {}
@@ -2036,7 +2042,6 @@ item.pickPocketMemory = {}
 item.blueBarrette = { type: "decor", rarity: `common`} 
 item.pinkBarrette = { type: "decor", rarity: `common`} 
 item.greenBarrette = { type: "decor", rarity: `common`} 
-item.blueBarrette = { type: "decor", rarity: `common`} 
 
 item.blueFlower = { type: "decor", rarity: `common` } 
 item.purpleFlower = { type: "decor", rarity: `common` } 

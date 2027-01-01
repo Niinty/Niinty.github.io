@@ -8440,7 +8440,7 @@ pkmn.torkoal = {
         spe: 20,
     },
     hiddenAbility: ability.drought,
-    eggMove: ability.weatherBall,
+    eggMove: move.weatherBall,
     lore: `Ele queima carvão dentro de sua concha para gerar fumaça espessa, usada tanto para se propelir quanto para confundir predadores.`,
 }
 
@@ -9319,7 +9319,7 @@ pkmn.clamperl = {
         } 
     },
     hiddenAbility: ability.drizzle,
-    eggMove: ability.weatherBall,
+    eggMove: move.weatherBall,
     lore: `Ele se prende a rochas no fundo do oceano usando seu corpo em forma de concha, esperando pacientemente por décadas antes de evoluir.`,
 }
 
@@ -9349,7 +9349,7 @@ pkmn.gorebyss = {
         spe: 52,
     },
     hiddenAbility: ability.drizzle,
-    eggMove: ability.weatherBall,
+    eggMove: move.weatherBall,
     lore: `Seu focinho fino e elegante permite que ela perfure e sugue fluidos corporais de presas com extrema precisão.`,
 }
 
@@ -9365,7 +9365,7 @@ pkmn.relicanth = {
         spe: 55,
     },
     hiddenAbility: ability.metalhead,
-    eggMove: ability.rockWrecker,
+    eggMove: move.rockWrecker,
     lore: `Praticamente inalterado por cem milhões de anos, ele é considerado um fóssil vivo, sobrevivendo nas profundezas desde tempos ancestrais.`,
 }
 
@@ -10187,7 +10187,7 @@ pkmn.shieldon = {
     },
     evolve: function() { return { 1: { pkmn: pkmn.bastiodon, level: evolutionLevel2 } } },
     hiddenAbility: ability.metalhead,
-    eggMove: ability.rockWrecker,
+    eggMove: move.rockWrecker,
     lore: `Seu rosto era protegido por uma placa óssea extremamente resistente, usada para se defender de predadores nas florestas antigas.`,
 }
 
@@ -10202,7 +10202,7 @@ pkmn.bastiodon = {
         spe: 30,
     },
     hiddenAbility: ability.metalhead,
-    eggMove: ability.rockWrecker,
+    eggMove: move.rockWrecker,
     lore: `Grupos deles formavam uma parede viva usando seus rostos blindados para proteger seus filhotes de predadores maiores.`,
 }
 
@@ -10981,7 +10981,6 @@ pkmn.carnivine = {
         sdef: 72,
         spe: 46,
     },
-    signature : move.reckless,
     eggMove : move.frenzyPlant,
     hiddenAbility: ability.chlorophyll,
     lore: `Ele se pendura de árvores usando sua cauda e espera pacientemente, atraindo presas com um aroma doce antes de prendê-las em sua boca.`,
@@ -16316,7 +16315,7 @@ pkmn.amaura = {
   },
     evolve: function() { return { 1: { pkmn: pkmn.aurorus, item: item.iceStone } } },
     hiddenAbility: ability.snowWarning,
-    eggMove: ability.weatherBall,
+    eggMove: move.weatherBall,
     lore: `Revivida a partir de um fóssil congelado, ela emite um brilho fraco de seu corpo, lembrando as auroras de sua era natal.`,
 }
 
@@ -16331,7 +16330,7 @@ pkmn.aurorus = {
     spe: 58,
   },
     hiddenAbility: ability.snowWarning,
-    eggMove: ability.weatherBall,
+    eggMove: move.weatherBall,
     lore: `Ela pode congelar tudo ao redor apenas expondo o pescoço, uma habilidade que a ajudava a sobreviver em climas extremamente frios.`,
 }
 
@@ -17127,7 +17126,7 @@ pkmn.megaCrabominable = {
     sdef: 107*1.2,
     spe: 33*1.2,
   },
-    hiddenAbility: ability.refrigerate,
+    hiddenAbility: ability.glaciate,
     signature : move.glaciate,
     lore: `Seus pelos cresceram por todo o corpo devido à Megaevolução. Ele usa os punhos gigantescos para esmagar qualquer obstáculo que encontre pelo caminho.`,
 }

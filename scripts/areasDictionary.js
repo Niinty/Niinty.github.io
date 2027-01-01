@@ -989,8 +989,9 @@ areas.strangeSpace = {
 
 //rotation 9
 
-areas.chargestoneCave  = {
+areas.chargestoneCaveEntrance = {
     rotation : 9,
+    name: `Chargestone Cave`,
     level : wildAreaLevel1,
     type: `wild`,
     background : `cave`,
@@ -4112,7 +4113,7 @@ areas.eventMegaDiancie = {
 
         // Mega Tyranitar: 2,5% de chance (0.02)
         if (Math.random() < 0.025) {
-            nishLoot.push(pkmn.diancite);
+            nishLoot.push(item.diancite);
         }
         
         return nishLoot;
@@ -4195,7 +4196,7 @@ areas.fierySummit = {
     },
     drops: {
         common : [item.nothing],
-        uncommon : [item.fieryRock]
+        uncommon : [item.heatRock]
     },
 }
 
@@ -11564,7 +11565,7 @@ areas.vsLegendTrainerAsh = {
         slot3Moves : [move.crabhammer.id, move.machPunk.id, move.xScissor.id],
         slot4 : pkmn.charizardGmax,
         slot4Moves : [move.ironDefense.id, move.ironTail.id, move.flamethrower.id],
-        slot5 : pkmn.ax,
+        slot5 : pkmn.pikachuAsh,
         slot5Moves : [move.extremeSpeed.id, move.ironTail.id, move.voltTackle.id],
         slot6 : pkmn.greninjaAsh,
         slot6Moves : [move.waterShuriken.id, move.darkPulse.id, move.hydroCannon.id],
@@ -11662,7 +11663,7 @@ pkmn.meltan
 ]
 
 let rotationFrontierMax = 3;
-areas.frontierMorty = { //rock
+areas.frontierHiker = { //rock
     sprite : `hiker`,
     league: 1,
     typing: `rock`,
@@ -12507,22 +12508,6 @@ areas.dimensionPalkia = {
     reward : [pkmn.palkia, item.whiteApricorn],
     fieldEffect : [field.noMercy.id, field.stealthRocks.id, field.reverseField.id],
     skills : {3 : skill.ironSpirit.id}
-}
-
-areas.dimensionPikachuGmax = {
-    type: `dimensionBlueprint`,
-    icon: pkmn.pikachuGmax,
-    tier: 2,
-    rotation: 1,
-    difficulty: tier4difficulty,
-    level : 100,
-    team : {
-        slot1 : pkmn.pikachuGmax,
-        slot1Moves : [move.voltTackle.id,move.gigaImpact.id, move.earthquake.id, move.ironTail.id],
-    },
-    reward : [pkmn.pikachuGmax, item.whiteApricorn],
-    fieldEffect : [field.noMercy.id, field.stealthRocks.id, field.weakeningCurse.id ],
-    skills : {3 : skill.ironWill.id, 2 : skill.electroblast.id}
 }
 
 areas.dimensionPikachuGmax = {

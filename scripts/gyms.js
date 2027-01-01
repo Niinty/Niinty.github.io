@@ -1027,7 +1027,7 @@ const GYMS_LEADERS = [
         description: "Especialista em Pokémon do tipo Rock.",
         team: {
             slot1: pkmn.tyranitar, slot1Moves: [move.clangingScales.id, move.ruination.id, move.fieryWrath.id, move.dragonDarts.id],
-            slot2: pkmn.lycanroc, slot2Moves: [move.meteorBeam.id, move.powerGem.id, move.rockSlide.id, move.smackDown.id],
+            slot2: pkmn.lycanrocMidnight, slot2Moves: [move.meteorBeam.id, move.powerGem.id, move.rockSlide.id, move.smackDown.id],
             slot3: pkmn.rhyperior, slot3Moves: [move.stoneEdge.id, move.rockTomb.id, move.thunder.id, move.earthquake.id],
             slot4: pkmn.onix, slot4Moves: [move.rockWrecker.id, move.stoneEdge.id, move.powerGem.id, move.rockSlide.id],
             slot5: pkmn.aerodactyl, slot5Moves: [move.rockPolish.id, move.smackDown.id, move.fly.id, move.ancientPower.id],
