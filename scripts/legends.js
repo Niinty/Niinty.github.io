@@ -1547,7 +1547,7 @@ const LEGENDS_LIST = [
     },  
 
     {
-        id: "urshifu",
+        id: "urshifuSingle",
         region: "galar",
         // Custo em Black Apricorns para desbloquear
         unlockCost: 2,

@@ -7366,3 +7366,5 @@ transform: translateY(-1rem);
 #resumo-fora { position: fixed; inset: 0; background: rgba(0,0,0,.65); z-index: 380; display: flex; align-items: center; justify-content: center; }
 #resumo-fora > div { background: #26241f; color: #fff; border: 2px solid #e7c65a; border-radius: .8rem; padding: 1rem 1.4rem; text-align: center; max-width: 85vw; }
 #resumo-fora button { font: inherit; border: 0; border-radius: .4rem; padding: .5rem 1.4rem; background: #eaddb2; color: #222; cursor: pointer; }
+.vs-libera { position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; background: rgba(0,0,0,.72); color: #ffe27a; font-size: .75rem; text-align: center; padding: .1rem .3rem; pointer-events: none; }
+.vs-card:has(.vs-libera) { height: 9rem; align-items: flex-start; flex-shrink: 0; }

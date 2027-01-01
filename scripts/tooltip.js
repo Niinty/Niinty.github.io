@@ -133,7 +133,7 @@ function tooltipData(category, ttdata){
         document.getElementById("tooltipTitle").style.display = "none";
         document.getElementById("tooltipMid").style.display = "none";
         document.getElementById("tooltipBottom").style.display = "inline";
-        document.getElementById("tooltipBottom").innerHTML = `<div id="area-preview-spawns"><strong>Team Preview</strong></div><div id="preview-field-effects"></div>`;
+        document.getElementById("tooltipBottom").innerHTML = `<div id="area-preview-spawns"><strong>Time do treinador</strong></div><div id="preview-field-effects"></div>`;
 
         const spawns = [];
         if (areas[ttdata].team.slot1) spawns.push(areas[ttdata].team.slot1.id)
@@ -157,7 +157,7 @@ function tooltipData(category, ttdata){
         }
 
         if (areas[ttdata].reward !== undefined) {
-        document.getElementById("tooltipMid").innerHTML = `<div id="area-preview-items"><strong>Victory Rewards</strong></div>`;
+        document.getElementById("tooltipMid").innerHTML = `<div id="area-preview-items"><strong>Prêmios pela vitória</strong></div>`;
         const rewards = areas[ttdata].reward;
         for (const i of rewards) {
         const div = document.createElement("div");
@@ -175,7 +175,8 @@ function tooltipData(category, ttdata){
         
         if (areas[ttdata].itemReward) { //new reward function ill eventually have to convert the rest of the code but for now im quite lazy
             const tooltipMid = document.getElementById("tooltipMid");
-            tooltipMid.innerHTML = `<div id="area-preview-items"><strong>Victory Rewards</strong></div>`;
+            // junta com os prêmios de cima, sem apagar
+            if (areas[ttdata].reward === undefined) tooltipMid.innerHTML = `<div id="area-preview-items"><strong>Prêmios pela vitória</strong></div>`;
             tooltipMid.style.display = "inline";
             
             const itemsContainer = document.getElementById("area-preview-items");

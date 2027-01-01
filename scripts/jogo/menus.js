@@ -556,6 +556,7 @@ function updateVS() {
         `;
 
 
+        if (firstOne && typeof LIBERA_VS !== "undefined" && LIBERA_VS[i]) divAreas.insertAdjacentHTML("beforeend", `<div class="vs-libera">Libera: ${LIBERA_VS[i].join(" · ")}</div>`)
         document.getElementById(`vs-listing`).appendChild(divAreas)
 
             if (!firstOne) {
