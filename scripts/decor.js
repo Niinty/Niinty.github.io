@@ -24,7 +24,11 @@ function openDecor(){
     document.getElementById("pkmn-decor-dress").src = `img/pkmn/sprite/${currentDecorPokemon}.png`
     if (pkmn[currentEditedPkmn].shiny && !pkmn.piloswine.shinyDisabled) document.getElementById("pkmn-decor-dress").src = `img/pkmn/shiny/${currentDecorPokemon}.png`
 
-    document.getElementById("pkmn-decor-item").src = ``
+    // mostra o enfeite que o Pokémon já usa, no lugar onde foi salvo
+    const salvo = pkmn[currentDecorPokemon].decor
+    document.getElementById("pkmn-decor-item").src = salvo?.decor ? `img/decor/${salvo.decor}.png` : ``
+    decorElement.style.left = (salvo?.x || 0) + "px"
+    decorElement.style.top = (salvo?.y || 0) + "px"
 
     document.getElementById("decor-list").innerHTML = `
     <div onclick="pkmn.${currentEditedPkmn}.decor = undefined; document.getElementById('pkmn-decor-item').src = ''; document.getElementById('pkmn-edit-decor').src = ''; if (saved.currentArea==undefined){updatePreviewTeam();}  "><span>
@@ -44,6 +48,11 @@ function openDecor(){
             div.addEventListener("click", e => { 
                 document.getElementById("pkmn-decor-item").src = `img/decor/${i}.png`
                 currentDecor = i
+                // enfeite novo começa no meio; dali é só arrastar
+                if (pkmn[currentDecorPokemon].decor?.decor == undefined) {
+                    const peca = document.getElementById("pkmn-decor-item")
+                    peca.decode().then(() => { const p = getCenteredPosition(); peca.style.left = p.x + "px"; peca.style.top = p.y + "px" }).catch(() => {})
+                }
 
             })
     }
@@ -191,4 +200,17 @@ function endDragDecor(e) {
 
 
     }
+}
+
+// "Save Changes" grava o enfeite escolhido mesmo que ele não tenha sido arrastado
+function salvarEnfeite() {
+    if (currentDecor !== undefined && document.getElementById("pkmn-decor-item").getAttribute("src")) {
+        pkmn[currentDecorPokemon].decor = { decor: currentDecor, x: parseFloat(decorElement.style.left) || 0, y: parseFloat(decorElement.style.top) || 0 }
+        const vista = document.getElementById("pkmn-edit-decor")
+        vista.src = `img/decor/${currentDecor}.png`
+        vista.style = `position: absolute; left: ${pkmn[currentDecorPokemon].decor.x}px; top: ${pkmn[currentDecorPokemon].decor.y}px; pointer-events: none;`
+    }
+    if (saved.currentArea == undefined) updatePreviewTeam()
+    document.getElementById("decor-menu").style.display = "none"
+    saveGame()
 }
