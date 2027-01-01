@@ -2204,7 +2204,7 @@ function openLegendsRegion(regionId) {
 }
 
 function _openLegendsScreen(title, listHTML) {
-    closeLegendsMenu();
+    navHideAll();
     if (document.getElementById("menu-button").classList.contains("menu-button-open")) openMenu();
 
     var count = _getApricornCount();
@@ -2214,14 +2214,14 @@ function _openLegendsScreen(title, listHTML) {
     screen.innerHTML =
         '<div id="legends-menu-header">' +
             '<span class="legends-title">' +
-                (_legendsCurrentRegion ? '<b class="legends-back" onclick="openLegendsMenu()">&#8249;</b>' : '') +
                 title +
             '</span>' +
             '<div class="rotation-timer"><strong><img src="img/items/' + LEGENDS_APRICORN_ID + '.png">Black Apricorns</strong>' +
             '<div id="legends-apricorn-display">' + count + '</div></div>' +
         '</div>' +
         '<div id="legends-listing">' + listHTML + '</div>';
-    document.body.appendChild(screen);
+    // mesmo contêiner das outras telas, para o botão do menu ficar por cima
+    document.getElementById("menu-button-parent").parentElement.appendChild(screen);
 }
 
 function closeLegendsMenu() {
@@ -2232,9 +2232,6 @@ function closeLegendsMenu() {
         _legendsTimerInterval = null;
     }
 }
-
-// Escolher outra opção no menu principal fecha esta tela
-document.getElementById("menu-items")?.addEventListener("click", closeLegendsMenu, true);
 
 function _legendSprite(id) { return "img/pkmn/sprite/" + id + ".png"; }
 
@@ -2346,9 +2343,7 @@ function _showLegendUnlockConfirm(legendId) {
         return;
     }
 
-    // Fecha o modal antes de abrir o tooltip, evitando conflito de z-index
-    closeLegendsMenu();
-
+    // A tela continua aberta por baixo: fechar o aviso devolve para a região
     document.getElementById("tooltipTop").style.display = "none";
     document.getElementById("tooltipTitle").innerHTML = "Legends";
     document.getElementById("tooltipMid").innerHTML = `
@@ -2367,7 +2362,7 @@ function _showLegendUnlockConfirm(legendId) {
                  class="custom-challenge-button" style="background:#60BE58; flex:1; cursor:pointer">
                 Confirm
             </div>
-            <div onclick="closeTooltip(); openLegendsMenu();" 
+            <div onclick="closeTooltip()" 
                  class="custom-challenge-button" style="background:#D3425F; flex:1; cursor:pointer">
                 Cancel
             </div>
@@ -2381,8 +2376,8 @@ function _confirmLegendUnlock(legendId) {
     var pkmnName = (pkmn[legendId] && pkmn[legendId].rename) ? pkmn[legendId].rename : format(legendId);
     var success = tryUnlockLegend(legendId);
     if (success) {
-        closeLegendsMenu();
-        openLegendsMenu();
+        if (_legendsCurrentRegion) openLegendsRegion(_legendsCurrentRegion);
+        else openLegendsMenu();
         _showLegendToast(pkmnName + " unlocked for 72 hours!", "success");
     } else {
         _showLegendToast("Could not unlock. Check your Black Apricorns.", "error");

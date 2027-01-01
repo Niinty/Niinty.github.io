@@ -6079,6 +6079,8 @@ function switchMenu(id){
 
     */
 
+    closeLegendsMenu()
+    if (id!=="dictionary") document.getElementById(`dictionary-menu`).style.display = "none"
     if (id!=="items") document.getElementById(`item-menu`).style.display = "none"
     if (id!=="dex") document.getElementById(`pokedex-menu`).style.display = "none"
     if (id!=="travel") document.getElementById(`explore-menu`).style.display = "none"

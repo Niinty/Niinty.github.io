@@ -7254,3 +7254,25 @@ transform: translateY(-1rem);
 /* selo de aura dos Lendários e Míticos */
 .aura-chip { color: #3a2600 !important; background: linear-gradient(90deg, #ffe58a, #ffb938) !important; }
 .aura-mythical { color: #2d0a3d !important; background: linear-gradient(90deg, #f7b8ff, #9fd8ff) !important; }
+
+#nav-back{
+    display: none;
+    position: fixed;
+    right: 0.8rem;
+    bottom: 0.8rem;
+    bottom: calc(0.8rem + env(safe-area-inset-bottom));
+    z-index: 210;
+    padding: 0.6rem 1.1rem;
+    font: inherit;
+    font-size: 1.2rem;
+    color: var(--light2);
+    background: var(--dark1);
+    border: 2px solid var(--light2);
+    border-radius: 2rem;
+    box-shadow: rgba(0, 0, 0, 0.4) 0 3px 8px;
+    cursor: pointer;
+}
+@media (min-width: 1001px) { #nav-back { right: calc(25% + 0.8rem); } }
+
+/* espaço para o botão Voltar não cobrir o último item */
+#shop-listing, #explore-listing, #item-menu-list, #team-preview, #pokedex-menu, #dictionary-menu, #guide-menu{ padding-bottom: 4.5rem; }
