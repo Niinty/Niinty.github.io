@@ -1673,11 +1673,11 @@ const sortedMovepool = movepool
         if (wildSpawn != "") spawnLocation += `<span>Found in the wild area ${format(wildSpawn)} (Rotation ${areas[wildSpawn].rotation})</span>`
         if ( wildlifePoolCommon.includes(ttdata) || wildlifePoolUncommon.includes(ttdata) || wildlifePoolRare.includes(ttdata) ) spawnLocation += `<span>Found randomly in the Wildlife Park area</span>`
         if ( exclusiveFrontierPkmn.includes(pkmn[ttdata]) ) spawnLocation += `<span>Obtained randomly as a Battle Frontier reward</span>`
-        if (encounterSpawn != "") spawnLocation += `<span>Obtido no evento ${format(areas[encounterSpawn].name)} (Rotation ${areas[encounterSpawn].rotation})</span>`
-        if (eventSpawn != "") spawnLocation += `<span>Obtido no evento ${format(eventSpawn)} (Rotation ${areas[eventSpawn].rotation})</span>`
+        if (encounterSpawn != "") spawnLocation += `<span>Obtained in the event ${format(areas[encounterSpawn].name)} (Rotation ${areas[encounterSpawn].rotation})</span>`
+        if (eventSpawn != "") spawnLocation += `<span>Obtained in the event ${format(eventSpawn)} (Rotation ${areas[eventSpawn].rotation})</span>`
         if (spawnLocation == "") spawnLocation = `This Pokemon can't be caught at the current stage`
         if (pkmn[ttdata].tagObtainedIn == "unobtainable") spawnLocation = `How could this Pokemon ever be caught...`
-        if (pkmn[ttdata].tagObtainedIn == "mart") spawnLocation = `Pode ser obtido no Poke-Mart`
+        if (pkmn[ttdata].tagObtainedIn == "mart") spawnLocation = `Can be obtained at the Poke-Mart`
         if (pkmn[ttdata].tagObtainedIn == "arceus") spawnLocation = `Unlocked once every other Pokemon has been caught`
 
         document.getElementById("tooltipMid").innerHTML = `
@@ -1725,7 +1725,7 @@ const sortedMovepool = movepool
 
 
         const tooltipInfo = item[ttdata].info()
-        const tooltipCount = tooltipInfo.includes("(You have") || tooltipInfo.includes("(Possui")
+        const tooltipCount = tooltipInfo.includes("(You have") || tooltipInfo.includes("(Owned")
             ? ""
             : `<br>(You have ${item[ttdata].got})`
         document.getElementById("tooltipMid").innerHTML = `${tooltipInfo}${tooltipCount}`
@@ -1745,7 +1745,7 @@ const sortedMovepool = movepool
 
             if (areas[i].type=="event") {
             if (areas[i].drops?.common?.includes(item[ttdata]) || areas[i].drops?.uncommon?.includes(item[ttdata]) || areas[i].drops?.rare?.includes(item[ttdata])){
-                obtainText += `<span>Pode ser dropado no evento ${format(i)} (Rotation ${areas[i].rotation})</span>`
+                obtainText += `<span>Can drop in the event ${format(i)} (Rotation ${areas[i].rotation})</span>`
             }
             }
 
@@ -1758,21 +1758,21 @@ const sortedMovepool = movepool
 
             if (areas[i].encounter) {
             if ((areas[i].displayReward || areas[i].reward)?.includes(item[ttdata])){
-                obtainText += `<span>Recompensa do evento ${format(areas[i].name)} (Rotation ${areas[i].rotation})</span>`
+                obtainText += `<span>Reward of the event ${format(areas[i].name)} (Rotation ${areas[i].rotation})</span>`
             }
             }
         }
 
-        if ([item.hpUp.id, item.protein.id, item.iron.id, item.calcium.id, item.zinc.id, item.carbos.id, item.timeCandy.id].includes(ttdata)) obtainText += `<span>Obtido via Export Reward</span>`
+        if ([item.hpUp.id, item.protein.id, item.iron.id, item.calcium.id, item.zinc.id, item.carbos.id, item.timeCandy.id].includes(ttdata)) obtainText += `<span>Obtained from Export Reward</span>`
 
         for (const i in spiralingRewards) if (spiralingRewards[i].item==ttdata) obtainText += `<span>Spiraling Tower reward</span>`
 
 
         for (const i in shop) {
-            if (shop[i].icon == ttdata) obtainText += `<span>Pode ser comprado no Poke-Mart</span>`
+            if (shop[i].icon == ttdata) obtainText += `<span>Can be bought at the Poke-Mart</span>`
         }
 
-        if (item[ttdata].type=="decor" && item[ttdata].rarity) obtainText += `<span>Pode ser comprado no Poke-Mart</span>`
+        if (item[ttdata].type=="decor" && item[ttdata].rarity) obtainText += `<span>Can be bought at the Poke-Mart</span>`
 
 
 

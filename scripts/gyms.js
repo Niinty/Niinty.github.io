@@ -1691,7 +1691,7 @@ function updateGyms() {
             <img class="sprite-trim" src="img/trainers/${gym.sprite}.png" alt="">
             <div><strong>${aberto ? gym.name : "???"}</strong><span>${gym.city || ""}</span>
             <small>Level ${st.nivel} · ${st.time} Pokémon</small></div>
-            <b>${ganho ? "🏅" : aberto ? "Lutar" : "🔒"}</b></div>`
+            <b>${ganho ? "🏅" : aberto ? "Fight" : "🔒"}</b></div>`
     }).join("")
 
     const premio = saved.premiosRegiao?.[_regiaoAberta] ? "Region prize claimed ✔"
@@ -1699,7 +1699,7 @@ function updateGyms() {
 
     listing.innerHTML = `<div class="gym-mapa">
         <div class="gym-abas">${abas}</div>
-        <div class="gym-resumo"><strong>${feitas}/${lista.length} badges</strong> <span>(${total}/${GYMS_LEADERS.length} no total)</span>
+        <div class="gym-resumo"><strong>${feitas}/${lista.length} badges</strong> <span>(${total}/${GYMS_LEADERS.length} total)</span>
             <div class="meta-barra"><i style="width:${100 * feitas / lista.length}%"></i></div><small>${premio}</small></div>
         ${regiaoAberta(_regiaoAberta) ? "" : `<div class="gym-resumo">Complete the previous region to open this one.</div>`}
         ${cartoes}</div>`

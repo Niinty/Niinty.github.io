@@ -58,7 +58,7 @@ const LENDAS = {
     necrozma: "It lost its own light and looks for it in others.",
     tapuKoko: "Mischievous guardian of Melemele. It loves to challenge newcomers.",
     tapuLele: "It scatters healing dust, not knowing when to stop.",
-    tapuBulu: "Prefere cochilar, mas a floresta cresce por onde anda.",
+    tapuBulu: "It would rather nap, but the forest grows wherever it walks.",
     tapuFini: "It wraps Poni in mist to test who won't get lost.",
     zacian: "The sword of the kingdom. One cut from it ended a dark age.",
     zamazenta: "The shield that endured the impossible beside its sister.",

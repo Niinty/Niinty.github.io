@@ -14,7 +14,7 @@ const NATURES = {
     sassy: { up: "sdef", down: "spe" },   careful: { up: "sdef", down: "satk" },
 }
 
-const NATURE_STAT_NAMES = { atk: "Attack", def: "Defense", satk: "At. Especial", sdef: "Def. Especial", spe: "Velocidade" }
+const NATURE_STAT_NAMES = { atk: "Attack", def: "Defense", satk: "At. Especial", sdef: "Def. Especial", spe: "Speed" }
 
 // +1, -1 ou 0 estrelas que a natureza dá ao atributo
 function natureMod(name, stat) {

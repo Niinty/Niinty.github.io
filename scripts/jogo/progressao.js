@@ -1,7 +1,7 @@
 // Chillmoon: o que cada treinador do VS libera (fonte única para os avisos e os cartões).
 // Ao mudar um requisito em areasDictionary/areas.js, atualize aqui também.
 const LIBERA_VS = {
-    vsBugCatcherMilo: ["Level 30 wild areas", "Masmorras Sinnoh Underground e Beginner Dojo"],
+    vsBugCatcherMilo: ["Level 30 wild areas", "Sinnoh Underground and Beginner Dojo dungeons"],
     vsSchoolKidAaron: ["Level 50 wild areas", "Advanced Dojo dungeon"],
     vsVeteranToshiro: ["Level 70 wild areas"],
     vsSwimmerDan: ["Expert Dojo dungeon"],
@@ -17,7 +17,7 @@ const LIBERA_VS = {
 function mostrarLiberacao(id) {
     for (const parte of ["tooltipTop", "tooltipBottom"]) document.getElementById(parte).style.display = "none"
     document.getElementById("tooltipTitle").style.display = "block"
-    document.getElementById("tooltipTitle").innerHTML = "Novidades liberadas!"
+    document.getElementById("tooltipTitle").innerHTML = "New unlocks!"
     document.getElementById("tooltipMid").style.display = "block"
     document.getElementById("tooltipMid").innerHTML =
         `<div class="genetics-overview-tags">${LIBERA_VS[id].map(t => `<div>${t}</div>`).join("")}</div>`

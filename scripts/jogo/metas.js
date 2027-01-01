@@ -28,7 +28,7 @@ const MISSOES = [
     { id: "obter", tipo: "obter", meta: 10, texto: "Obtain 10 Pokémon (repeats count)", premio: { bottleCap: 4 } },
     { id: "treinador", tipo: "treinador", meta: 3, texto: "Win 3 trainer battles", premio: { goldenBottleCap: 3 } },
     { id: "insignia", tipo: "ginasio", meta: 1, texto: "Beat 1 gym leader", premio: { autoRefightTicket: 2 } },
-    { id: "treino", tipo: "treino", meta: 1, texto: "Conclua 1 treino", premio: { goldenBottleCap: 3 }, se: () => areas.vsGymLeaderMisty.defeated },
+    { id: "treino", tipo: "treino", meta: 1, texto: "Complete 1 training", premio: { goldenBottleCap: 3 }, se: () => areas.vsGymLeaderMisty.defeated },
     { id: "genetica", tipo: "genetica", meta: 1, texto: "Complete 1 genetics operation", premio: { goldenBottleCap: 5 }, se: () => areas.vsEliteFourLance.defeated },
     { id: "torre", tipo: "torre", meta: 10, texto: "Climb 10 Tower floors", premio: { blackApricorn: 1 }, se: () => areas.vsTeamLeaderGiovanni.defeated },
 ]
@@ -82,7 +82,7 @@ function listaDeMarcos() {
     const ids = Object.keys(pkmn)
     const total = obtidos(ids)
     const marcos = [10, 25, 50, 100, 200, 300, 500, 750, 1000].map(n => ({
-        id: "total" + n, texto: `Tenha ${n} Pokémon in the Pokédex`, feito: total, meta: n,
+        id: "total" + n, texto: `Own ${n} Pokémon in the Pokédex`, feito: total, meta: n,
         premio: n < 100 ? { bottleCap: Math.ceil(n / 5) } : n < 500 ? { goldenBottleCap: n / 20 } : { goldenBottleCap: 30, blackApricorn: 5 },
     }))
     REGIOES_DEX.forEach(([nome, primeiro], r) => {
@@ -118,7 +118,7 @@ function torreSubiu(andar) {
     if (andar % 10 === 0 && andar > (saved.torrePremiada || 0)) {
         saved.torrePremiada = andar
         darPremio({ goldenBottleCap: 5, blackApricorn: 1 })
-        aviso(`Andar ${andar} of the Tower! +5 Golden Bottle Caps and +1 Black Apricorn`)
+        aviso(`Floor ${andar} of the Tower! +5 Golden Bottle Caps and +1 Black Apricorn`)
     }
 }
 

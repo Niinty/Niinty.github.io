@@ -18,4 +18,4 @@ function escolherInicial(id) {
 }
 
 document.getElementById("starter-opcoes").innerHTML = INICIAIS.map(([regiao, ...ids]) => `<h3>${regiao}</h3><section>${ids.map(id =>
-    `<div data-pkmn="${id}" onclick="escolherInicial('${id}')"><img class="sprite-trim" src="img/pkmn/sprite/${id}.png" alt="">${format(id)}<br><small>Tipo ${format(pkmn[id].type[0])}</small></div>`).join("")}</section>`).join("")
+    `<div data-pkmn="${id}" onclick="escolherInicial('${id}')"><img class="sprite-trim" src="img/pkmn/sprite/${id}.png" alt="">${format(id)}<br><small>${format(pkmn[id].type[0])} type</small></div>`).join("")}</section>`).join("")

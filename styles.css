@@ -7387,3 +7387,6 @@ transform: translateY(-1rem);
 #starter-opcoes section { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; }
 .starter-list #starter-opcoes section div { min-width: 0; width: auto; cursor: pointer; font-size: .9rem; }
 .starter-list #starter-opcoes section img { width: 4rem; height: 4rem; object-fit: contain; image-rendering: pixelated; }
+
+/* cartões dos iniciais com folga das bordas */
+#starter-menu .starter-list { width: 100%; padding: 0 0.9rem; box-sizing: border-box; }

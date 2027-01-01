@@ -58,7 +58,7 @@ function registerMythicBallItems() {
             rename: trade.ballLabel,
             subtitle: "(Epic)",
             info: function() {
-                return `Dropped by winning battles (except Training). Trade ${MYTHIC_BALL_TRADE_COST} ${ballLabel} por ${pkmnName} at the Poke-Mart (Pokemon). (Owned: ${this.got})`
+                return `Dropped by winning battles (except Training). Trade ${MYTHIC_BALL_TRADE_COST} ${ballLabel} for ${pkmnName} at the Poke-Mart (Pokemon). (Owned: ${this.got})`
             }
         }
     }

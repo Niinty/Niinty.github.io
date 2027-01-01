@@ -395,55 +395,55 @@ ability.magicGuard = {
 ability.voltAbsorb = {
     type: [`electric`],
     rarity: 2,
-    info: function() {return `Anula o dano do tipo Electric`},
+    info: function() {return `Nullifies Electric-type damage`},
 }
 
 ability.waterAbsorb = {
     type: [`water`],
     rarity: 2,
-    info: function() {return `Anula o dano do tipo Water`},
+    info: function() {return `Nullifies Water-type damage`},
 }
 
 ability.flareAbsorb = {
     type: [`fire`],
     rarity: 2,
-    info: function() {return `Anula o dano do tipo Fire`},
+    info: function() {return `Nullifies Fire-type damage`},
 }
 
 ability.curseAbsorb = {
     type: [`dark`],
     rarity: 2,
-    info: function() {return `Anula o dano do tipo Ghost`},
+    info: function() {return `Nullifies Ghost-type damage`},
 }
 
 ability.poisonAbsorb = {
     type: [`poison`],
     rarity: 2,
-    info: function() {return `Anula o dano do tipo Poison`},
+    info: function() {return `Nullifies Poison-type damage`},
 }
 
 ability.frostAbsorb = {
     type: [`ice`],
     rarity: 2,
-    info: function() {return `Anula o dano do tipo Ice`},
+    info: function() {return `Nullifies Ice-type damage`},
 }
 
 ability.psychicAbsorb = {
     type: [`psychic`],
     rarity: 2,
-    info: function() {return `Anula o dano do tipo Psychic`},
+    info: function() {return `Nullifies Psychic-type damage`},
 }
 
 ability.lightAbsorb = {
     type: [`fairy`],
     rarity: 2,
-    info: function() {return `Anula o dano do tipo Fairy`},
+    info: function() {return `Nullifies Fairy-type damage`},
 }
 
 ability.growthAbsorb = {
     type: [`grass`],
     rarity: 2,
-    info: function() {return `Anula o dano do tipo Grass`},
+    info: function() {return `Nullifies Grass-type damage`},
 }
 
 ability.strongJaw = {
@@ -638,7 +638,7 @@ ability.sheerForce = {
 ability.levitate = {
     type: [`electric`, `steel`],
     rarity: 3,
-    info: function() {return `Concede imunidade a golpes do tipo Ground`},
+    info: function() {return `Grants immunity to Ground-type moves`},
 }
 
 ability.thickFat = {
@@ -662,7 +662,7 @@ ability.ambidextrous = {
 ability.noGuard = {
     type: [`all`],
     rarity: 3,
-    info: function() {return `Os golpes sempre acertam, independentemente do tipo.`},
+    info: function() {return `Moves always hit, regardless of type.`},
 }
 
 ability.multiscale = {

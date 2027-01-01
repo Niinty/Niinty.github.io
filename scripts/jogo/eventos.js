@@ -16,18 +16,18 @@ const daPascoa = soma => ano => diaMes(domingoDePascoa(ano), soma)
 
 // a ordem define quem ganha se dois períodos se encostarem
 const CALENDARIO = [
-    { id: "anoNovo", nome: "Ano Novo", inicio: fixo(12, 28), fim: fixo(1, 7), especial: fixo(1, 1), cor: 200, fundo: "night", icone: "jirachi",
+    { id: "anoNovo", nome: "New Year", inicio: fixo(12, 28), fim: fixo(1, 7), especial: fixo(1, 1), cor: 200, fundo: "night", icone: "jirachi",
       comuns: ["cleffa", "clefairy", "staryu", "minior"], raros: ["ralts", "beldum", "dreepy"] },
-    { id: "carnaval", nome: "Carnaval", inicio: daPascoa(-52), fim: daPascoa(-46), especial: daPascoa(-47), cor: 290, fundo: "town", icone: "ludicolo",
+    { id: "carnaval", nome: "Carnival", inicio: daPascoa(-52), fim: daPascoa(-46), especial: daPascoa(-47), cor: 290, fundo: "town", icone: "ludicolo",
       comuns: ["lotad", "spinda", "chatot", "sunflora"], raros: ["ludicolo", "toxel", "hawlucha"] },
     { id: "pokemonDay", nome: "Pokémon Day", inicio: fixo(2, 20), fim: fixo(2, 28), especial: fixo(2, 27), cor: 40, fundo: "route", icone: "pikachu",
       comuns: ["pikachu", "eevee", "jigglypuff", "psyduck"], raros: ["munchlax", "riolu", "zorua"] },
     { id: "pascoa", nome: "Easter", inicio: daPascoa(-10), fim: daPascoa(3), especial: daPascoa(0), cor: 320, fundo: "forest", icone: "togepi",
       comuns: ["buneary", "bunnelby", "togepi", "exeggcute"], raros: ["happiny", "scorbunny", "togetic"] },
-    { id: "festaJunina", nome: "Festa Junina", inicio: fixo(6, 10), fim: fixo(6, 30), especial: fixo(6, 24), cor: 20, fundo: "night", icone: "volbeat",
+    { id: "festaJunina", nome: "June Festival", inicio: fixo(6, 10), fim: fixo(6, 30), especial: fixo(6, 24), cor: 20, fundo: "night", icone: "volbeat",
       comuns: ["sunkern", "volbeat", "illumise", "litleo"], raros: ["fletchinder", "larvesta", "charcadet"] },
     { id: "halloween", nome: "Halloween", inicio: fixo(10, 20), fim: fixo(11, 5), especial: fixo(10, 31), cor: 140, fundo: "night", icone: "marshadow" },
-    { id: "natal", nome: "Natal", inicio: fixo(12, 15), fim: fixo(12, 27), especial: fixo(12, 25), cor: 180, fundo: "snow", icone: "delibird",
+    { id: "natal", nome: "Christmas", inicio: fixo(12, 15), fim: fixo(12, 27), especial: fixo(12, 25), cor: 180, fundo: "snow", icone: "delibird",
       comuns: ["swinub", "snorunt", "snover", "cubchoo"], raros: ["delibird", "snom", "eiscue"] },
 ]
 
@@ -59,7 +59,7 @@ for (const e of CALENDARIO) {
     Object.defineProperty(area, "level", { get: nivelDoEvento, configurable: true, enumerable: true })
 }
 
-const NOME_AREA_EVENTO = { trickyForest: "Floresta Assombrada" }
+const NOME_AREA_EVENTO = { trickyForest: "Haunted Forest" }
 const areaDoEvento = id => id === "halloween" ? "trickyForest" : "evento_" + id
 
 // datas do período atual ou do próximo, para mostrar no Diário

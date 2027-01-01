@@ -33,7 +33,7 @@ function cartaoMeta(texto, feito, meta, premio, pego, acao) {
     const pronto = feito >= meta
     return `<div class="meta-cartao${pego ? " pego" : ""}">
         <div><strong>${texto}</strong>${barra(feito, meta)}<small>${Math.min(feito, meta)}/${meta}</small><div class="meta-premio">${textoPremio(premio)}</div></div>
-        ${pego ? "<b>✔</b>" : `<button type="button" ${pronto ? acao : "disabled"}>Pegar</button>`}</div>`
+        ${pego ? "<b>✔</b>" : `<button type="button" ${pronto ? acao : "disabled"}>Claim</button>`}</div>`
 }
 
 const EXTRAS = [
@@ -58,11 +58,11 @@ const ABAS = {
     shiny() {
         const ids = Object.keys(pkmn).filter(i => pkmn[i].shiny && pkmn[i].caught > 0)
         const cacada = saved.cacada && areas[saved.cacada.area]
-            ? `<p class="hub-nota">Corrente atual: ${format(saved.cacada.area)} · ${saved.cacada.n} wins</p>`
+            ? `<p class="hub-nota">Current chain: ${format(saved.cacada.area)} · ${saved.cacada.n} wins</p>`
             : ""
         const grade = ids.length
             ? `<div class="album">${ids.map(i => `<div data-pkmn-editor="${i}"><img class="sprite-trim" src="img/pkmn/shiny/${i}.png" alt=""><small>${format(i)}</small></div>`).join("")}</div>`
-            : `<p class="hub-nota">Nenhum Shiny ainda.</p>`
+            : `<p class="hub-nota">No Shiny yet.</p>`
         return `<p class="hub-nota"><strong>${ids.length}</strong> Shiny in your collection. The chance is 1/4096. Winning 100 times in a row in the same area gives a second roll, and 300 times a third. Leaving or being defeated breaks the chain.</p>${cacada}${grade}`
     },
     extras() {
@@ -81,7 +81,7 @@ function desenharHub() {
             <button type="button" class="hub-grande" data-lab="training">Training<small>Strengthen a Pokémon: level, IVs, moves and Hidden Ability</small></button>
             <button type="button" class="hub-grande" data-lab="genetics">${genetica ? "" : "🔒 "}Genetics<small>${genetica ? "Combine two Pokémon to improve one of them" : "Unlocks by beating Elite Four Lance in VS"}</small></button></div>`
     } else {
-        const nomes = { eventos: "Events", missoes: "Missions", conquistas: "Achievements", marcos: "Milestones", shiny: "Álbum Shiny", extras: "Extras" }
+        const nomes = { eventos: "Events", missoes: "Missions", conquistas: "Achievements", marcos: "Milestones", shiny: "Shiny Album", extras: "Extras" }
         el.innerHTML = `<div class="hub-titulo">Journal</div>
             <div class="hub-abas">${Object.entries(nomes).map(([id, n]) => `<button type="button" data-aba="${id}"${id === _hubAba ? ` class="ativa"` : ""}>${n}</button>`).join("")}</div>
             <div class="hub-lista">${ABAS[_hubAba]()}</div>`
@@ -100,7 +100,7 @@ function desenharHub() {
 
 // ---- Menu: só aparece o que já foi liberado ----
 const LIBERACOES = [
-    { id: "menu-item-shop", nome: "Loja", livre: () => areas.vsGymLeaderBrock.defeated, como: "beat Leader Brock in Gyms" },
+    { id: "menu-item-shop", nome: "Poke-Mart", livre: () => areas.vsGymLeaderBrock.defeated, como: "beat Leader Brock in Gyms" },
     { id: "menu-item-lab", nome: "Lab", livre: () => areas.vsGymLeaderMisty.defeated, como: "beat Leader Misty in Gyms" },
     { id: "menu-item-legends", nome: "Legends", livre: () => regiaoCompleta("kanto") || item.blackApricorn.got > 0 || Object.values(saved.legendsData || {}).some(l => l.unlockedAt || l.defeatCount > 0), como: "complete the Kanto badges" },
 ]
@@ -116,11 +116,11 @@ function atualizarLiberacoes() {
         if (!saved.liberados.includes(l.id)) {
             saved.liberados.push(l.id)
             // save antigo: não avisa o que o jogador já tinha
-            if (jaVistos) aviso(`Novo no menu: ${l.nome}!`)
+            if (jaVistos) aviso(`New in the menu: ${l.nome}!`)
         }
     }
     const dica = document.getElementById("menu-proximo")
-    dica.textContent = proxima ? `Para liberar ${proxima.nome}: ${proxima.como}` : ""
+    dica.textContent = proxima ? `To unlock ${proxima.nome}: ${proxima.como}` : ""
     const pendentes = premiosParaPegar()
     document.getElementById("menu-diario-aviso").textContent = pendentes ? String(pendentes) : ""
 }

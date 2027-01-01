@@ -226,7 +226,7 @@ function wonderTrade() {
                     <span>${format(systemOffer)}</span>
                 </div>
             </div>
-            <p>Trocar <strong>${format(playerOffer)}</strong> por <strong>${format(systemOffer)}</strong>?</p>
+            <p>Trade <strong>${format(playerOffer)}</strong> for <strong>${format(systemOffer)}</strong>?</p>
         </div>
     `;
 
@@ -501,7 +501,7 @@ function updateDailyCatchMenu(){
         document.getElementById(`daily-catch-pkmn-rank`).textContent = ``
     }
 
-    //const defaultMessage = available ? `Escolha uma Poké Bola. ${triesLeft} tentativa${triesLeft == 1 ? `` : `s`} restante${triesLeft == 1 ? `` : `s`}.` : `Cooldown do Daily Catch: ${getDailyCatchRemainingText()}`
+    //const defaultMessage = available ? `Escolha uma Poké Bola. ${triesLeft} tentativa${triesLeft == 1 ? `` : `s`} restante${triesLeft == 1 ? `` : `s`}.` : `Daily Catch cooldown: ${getDailyCatchRemainingText()}`
     
     // DEPOIS:
     const alreadyCaught = dailyCatchPokemon && pkmn[dailyCatchPokemon]?.caught > 0
@@ -509,7 +509,7 @@ function updateDailyCatchMenu(){
         ? alreadyCaught
             ? `You already have ${format(dailyCatchPokemon)}! Using Poké Balls will improve one of its IVs. ${triesLeft} tentativa${triesLeft == 1 ? `` : `s`} restante${triesLeft == 1 ? `` : `s`}.`
             : `Choose a Poké Ball. ${triesLeft} tentativa${triesLeft == 1 ? `` : `s`} restante${triesLeft == 1 ? `` : `s`}.`
-        : `Cooldown do Daily Catch: ${getDailyCatchRemainingText()}`
+        : `Daily Catch cooldown: ${getDailyCatchRemainingText()}`
     
     
     document.getElementById(`daily-catch-message`).textContent = dailyCatchStatusMessage || defaultMessage
