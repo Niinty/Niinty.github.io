@@ -1581,17 +1581,19 @@ const temInsignia = gym => areas[gym.areaId]?.defeated === true
 const regiaoCompleta = regiao => gymsDaRegiao(regiao).every(temInsignia)
 const regioesComGym = () => GYM_REGIONS.filter(r => gymsDaRegiao(r.id).length > 0)
 
+// Sempre em ordem: só abre o próximo líder depois de todos os anteriores.
+// (Saves antigos, do tempo do líder sorteado, podem ter insígnias salteadas: elas ficam,
+// mas não liberam nada fora da ordem.)
 function regiaoAberta(regiao) {
     const lista = regioesComGym()
     const i = lista.findIndex(r => r.id === regiao)
-    return i <= 0 || regiaoCompleta(lista[i - 1].id) || gymsDaRegiao(regiao).some(temInsignia)
+    return lista.slice(0, Math.max(0, i)).every(r => regiaoCompleta(r.id))
 }
 
 function gymAberto(gym) {
     if (temInsignia(gym)) return true
     const lista = gymsDaRegiao(gym.region)
-    const i = lista.indexOf(gym)
-    return regiaoAberta(gym.region) && (i === 0 || temInsignia(lista[i - 1]))
+    return regiaoAberta(gym.region) && lista.slice(0, lista.indexOf(gym)).every(temInsignia)
 }
 
 function darPremio(premio) {
